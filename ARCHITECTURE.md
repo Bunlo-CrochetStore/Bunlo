@@ -9,37 +9,37 @@ BUNLO is architected as a **decoupled, zero-trust commerce platform**. The user-
 ```mermaid
 flowchart LR
     subgraph Vercel ["Storefront Tier (Vercel)"]
-        NextWeb["Next.js 15 App Router<br/>(SSR, RSC, Static Assets)"]
-        EdgeBFF["BFF Route Handlers<br/>(/api/proxy, Session Cache)"]
+        NextWeb["Next.js 15 App Router (SSR, RSC, Static Assets)"]
+        EdgeBFF["BFF Route Handlers (BFF Proxy, Session Cache)"]
     end
 
     subgraph Railway ["Commerce Core (Railway)"]
-        ExpressCore["Express.js API Service<br/>(TypeScript, Zod, Helmet)"]
-        WorkerPool["Background Workers<br/>(Webhooks, Resend Mailer)"]
+        ExpressCore["Express.js API Service (TypeScript, Zod, Helmet)"]
+        WorkerPool["Background Workers (Webhooks, Resend Mailer)"]
     end
 
     subgraph Supabase ["Data Tier (Supabase)"]
-        PostgresDB[(PostgreSQL Database<br/>RLS Enabled on All Tables)]
-        StorageBucket[("Supabase Storage<br/>(Product Assets, Signed URLs)")]
-        AuthEngine["Supabase Auth<br/>(JWT, Refresh Tokens, MFA)"]
+        PostgresDB[("PostgreSQL Database (RLS Enabled on All Tables)")]
+        StorageBucket["Supabase Storage (Product Assets, Signed URLs)"]
+        AuthEngine["Supabase Auth (JWT, Refresh Tokens, MFA)"]
     end
 
     subgraph ThirdParty ["External Cloud Ecosystem"]
-        RazorpayAPI["Razorpay API & Webhooks"]
+        RazorpayAPI["Razorpay API and Webhooks"]
         ResendAPI["Resend Email API"]
         SentryCloud["Sentry Error Hub"]
         OpenReplayHub["OpenReplay Stream"]
     end
 
     NextWeb --> EdgeBFF
-    EdgeBFF -->|HTTPS / TLS 1.3| ExpressCore
-    ExpressCore -->|pg Pool / Connection String| PostgresDB
+    EdgeBFF --> ExpressCore
+    ExpressCore --> PostgresDB
     ExpressCore --> AuthEngine
     ExpressCore --> StorageBucket
-    ExpressCore -->|Razorpay SDK| RazorpayAPI
-    RazorpayAPI -->|Signed Webhook Event| WorkerPool
+    ExpressCore --> RazorpayAPI
+    RazorpayAPI --> WorkerPool
     WorkerPool --> PostgresDB
-    WorkerPool -->|Email Delivery| ResendAPI
+    WorkerPool --> ResendAPI
     NextWeb -.-> SentryCloud
     ExpressCore -.-> SentryCloud
     NextWeb -.-> OpenReplayHub
@@ -100,7 +100,7 @@ erDiagram
         uuid auth_user_id UK
         string email UK
         string full_name
-        string role "customer | admin"
+        string role "customer, admin"
         timestamp created_at
         timestamp updated_at
     }
@@ -111,7 +111,7 @@ erDiagram
         string title
         string subtitle
         text description
-        string category "sweaters | shawls | mufflers | gloves | charms"
+        string category "sweaters, shawls, mufflers, gloves, charms"
         integer base_price_cents
         boolean is_made_to_order
         integer lead_time_days
@@ -126,7 +126,7 @@ erDiagram
         uuid product_id FK
         string sku UK
         string title
-        string size "S | M | L | XL | One Size"
+        string size "S, M, L, XL, One Size"
         string color
         integer price_adjustment_cents
         integer inventory_count
@@ -170,7 +170,7 @@ erDiagram
         string customer_phone
         jsonb shipping_address
         jsonb billing_address
-        string status "pending | paid | processing | shipped | delivered | cancelled"
+        string status "pending, paid, processing, shipped, delivered, cancelled"
         integer subtotal_cents
         integer shipping_cents
         integer tax_cents
@@ -201,7 +201,7 @@ erDiagram
         string event_id UK
         string event_type
         jsonb payload
-        string status "processing | succeeded | failed"
+        string status "processing, succeeded, failed"
         text error_message
         timestamp processed_at
     }
@@ -355,41 +355,41 @@ sequenceDiagram
     participant Razorpay as Razorpay Gateway
     participant Resend as Resend Email Service
 
-    Customer->>Vercel: Clicks "CHECKOUT WITH RAZORPAY" in Cart Drawer
+    Customer->>Vercel: Clicks Checkout in Cart Drawer
     Vercel->>Railway: POST /api/checkout/create-order (items: variant_id, qty)
     Note over Railway: Validates payload with Zod strict()
-    Railway->>Supabase: Fetch canonical prices in paise & lock inventory (FOR UPDATE)
-    Supabase-->>Railway: Return verified unit_price_cents & stock
+    Railway->>Supabase: Fetch canonical prices in paise and lock inventory (FOR UPDATE)
+    Supabase-->>Railway: Return verified unit_price_cents and stock
     Note over Railway: Calculates total in paise (zero client trust)
-    Railway->>Razorpay: razorpay.orders.create({ amount, currency: 'INR', receipt, notes })
-    Razorpay-->>Railway: Return { id: razorpay_order_id, amount, currency }
-    Railway->>Supabase: Insert orders (status: 'pending', razorpay_order_id)
-    Railway-->>Vercel: Return { orderId, razorpayOrderId, amount, currency, keyId }
-    Vercel->>Customer: Dynamically load checkout.js & launch Razorpay Modal
-    Customer->>Razorpay: Pays via UPI (QR / Intent), Card, or Netbanking
-    Razorpay-->>Vercel: Modal success handler: { razorpay_order_id, razorpay_payment_id, razorpay_signature }
+    Railway->>Razorpay: razorpay.orders.create(amount, currency, receipt, notes)
+    Razorpay-->>Railway: Return razorpay_order_id, amount, currency
+    Railway->>Supabase: Insert orders (status: pending, razorpay_order_id)
+    Railway-->>Vercel: Return orderId, razorpayOrderId, amount, currency, keyId
+    Vercel->>Customer: Dynamically load checkout.js and launch Razorpay Modal
+    Customer->>Razorpay: Pays via UPI, Card, or Netbanking
+    Razorpay-->>Vercel: Modal returns payment credentials
     
     par Synchronous Client Verification
         Vercel->>Railway: POST /api/checkout/verify (order_id, payment_id, signature)
-        Note over Railway: Compute HMAC-SHA256 & verify with crypto.timingSafeEqual
-        Railway->>Supabase: Update orders (status: 'paid', razorpay_payment_id, signature)
-        Railway-->>Vercel: Return { success: true, orderId }
-        Vercel->>Customer: Show success state & trigger cart clear
+        Note over Railway: Compute HMAC-SHA256 and verify with crypto.timingSafeEqual
+        Railway->>Supabase: Update orders (status: paid, razorpay_payment_id, signature)
+        Railway-->>Vercel: Return verification status (success: true)
+        Vercel->>Customer: Show success state and trigger cart clear
     and Asynchronous Signed Webhook
         Razorpay->>Railway: POST /api/webhooks/razorpay (rawBody, x-razorpay-signature)
         Note over Railway: Verify signature with RAZORPAY_WEBHOOK_SECRET (timingSafeEqual)
-        Railway->>Supabase: Check webhook_events for event/payment ID (Idempotency)
+        Railway->>Supabase: Check webhook_events for event or payment ID (Idempotency)
         alt Event already processed
             Railway-->>Razorpay: 200 OK (Skip duplicate)
-        else Fresh Event (order.paid / payment.captured)
+        else Fresh Event (order.paid or payment.captured)
             Railway->>Supabase: Begin DB Transaction
-            Railway->>Supabase: Insert webhook_events (status: 'processing')
+            Railway->>Supabase: Insert webhook_events (status: processing)
             Railway->>Supabase: Decrement inventory for RTS items (atomic lock)
-            Railway->>Supabase: Update orders (status: 'paid', paid_at: now())
-            Railway->>Supabase: Update webhook_events (status: 'succeeded')
+            Railway->>Supabase: Update orders (status: paid, paid_at: now())
+            Railway->>Supabase: Update webhook_events (status: succeeded)
             Railway->>Supabase: Commit Transaction
             Railway->>Resend: Dispatch Order Confirmation Email
-            Resend-->>Customer: Deliver branded receipt & artisan details
+            Resend-->>Customer: Deliver branded receipt and artisan details
             Railway-->>Razorpay: 200 OK
         end
     end

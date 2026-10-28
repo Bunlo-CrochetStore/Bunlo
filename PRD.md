@@ -80,26 +80,12 @@ BUNLO Catalog
 ## 4. Detailed User Journeys & Screen Specifications
 
 ```mermaid
-journey
-    title Customer Shopping & Checkout Journey
-    section Discovery & Inspiration
-      Visit Homepage & view Radial Hero Dispersion: 5: Customer
-      Explore Full-screen Menu (01 Shop, 02 Wool, 03 Contact): 5: Customer
-      Browse 3-Column Collection Grid: 5: Customer
-    section Evaluation & Selection
-      Click Product Card to open dedicated PDP View: 5: Customer
-      Select Size & Quantity Stepper: 5: Customer
-      Click ADD TO CART & verify Toast Notification: 5: Customer
-    section Cart & Checkout
-      Open 420px Right Cart Drawer: 5: Customer
-      Verify Item Subtotal and Shipping: 5: Customer
-      Click CHECKOUT -> Trigger Razorpay Modal (UPI / QR / Cards / Netbanking): 5: Customer
-    section Payment & Fulfillment
-      Complete Payment on Razorpay modal: 5: Customer
-      Backend verifies HMAC-SHA256 signature with timingSafeEqual: 5: System
-      Razorpay signed webhook updates Supabase: 5: System
-      Resend sends branded order confirmation email: 5: System
-      Display order success toast / confirmation state: 5: Customer
+flowchart LR
+    A["1. Discovery: Radial Hero and 3-Col Grid"] --> B["2. Evaluation: Two-Column PDP and Size Pills"]
+    B --> C["3. Cart Drawer: 420px Drawer and Quantity Stepper"]
+    C --> D["4. Checkout: Razorpay Modal (UPI, Cards, Netbanking)"]
+    D --> E["5. Verification: Server HMAC-SHA256 Check"]
+    E --> F["6. Fulfillment: Supabase Order Paid and Resend Receipt"]
 ```
 
 ### 4.1 Screen 1: The Sticky Radial Blur Dispersion Hero

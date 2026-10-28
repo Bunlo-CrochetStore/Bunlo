@@ -30,39 +30,39 @@ BUNLO is architected to bring editorial high fashion and physical tactile warmth
 
 ```mermaid
 flowchart TD
-    subgraph Client ["Client Browser (Desktop & Mobile)"]
-        UI["BUNLO Next.js UI<br/>(Radial Blur Hero, Grid, PDP, Drawer)"]
-        RZPModal["Razorpay Standard Checkout<br/>(UPI QR / Intent, Cards, Netbanking)"]
-        OR["OpenReplay SDK<br/>(Masked Session Tracking)"]
-        SentryFE["Sentry Frontend SDK<br/>(Crash & Web Vitals)"]
+    subgraph Client ["Client Browser (Desktop and Mobile)"]
+        UI["BUNLO Next.js UI (Hero, Grid, PDP, Drawer)"]
+        RZPModal["Razorpay Standard Checkout (UPI, Cards, Netbanking)"]
+        OR["OpenReplay SDK (Masked Session Tracking)"]
+        SentryFE["Sentry Frontend SDK (Crash and Web Vitals)"]
     end
 
     subgraph EdgeFrontend ["Frontend Hosting (Vercel)"]
-        NextRSC["Next.js 15 App Router<br/>(React Server Components & SSR)"]
-        NextAPI["Edge Route Handlers<br/>(BFF Proxy & Session Cache)"]
+        NextRSC["Next.js 15 App Router (SSR, RSC)"]
+        NextAPI["Edge Route Handlers (BFF Proxy)"]
     end
 
-    subgraph BackendAPI ["Core API & Workers (Railway)"]
-        ExpressApp["Express / TypeScript API<br/>(Zod Validated, Helmet, CORS)"]
-        RateLimiter["Memory / Token Bucket<br/>(Tiered Rate Limiter)"]
-        OrderCreator["Order Creator Service<br/>(Server Price Lookup & Order Binding)"]
-        SigVerifier["HMAC Signature Verifier<br/>(timingSafeEqual Defense)"]
-        RazorpayHandler["Razorpay Webhook Worker<br/>(Raw Body Verification & Idempotency)"]
-        EmailWorker["Resend Notification Worker<br/>(Order Confirmations & Receipts)"]
-        SentryBE["Sentry Backend SDK<br/>(Trace & Exception Pipeline)"]
+    subgraph BackendAPI ["Core API and Workers (Railway)"]
+        ExpressApp["Express TypeScript API (Zod Validated, Helmet, CORS)"]
+        RateLimiter["Token Bucket (Tiered Rate Limiter)"]
+        OrderCreator["Order Creator Service (Price Lookup and Order Binding)"]
+        SigVerifier["HMAC Signature Verifier (timingSafeEqual)"]
+        RazorpayHandler["Razorpay Webhook Worker (Signature and Idempotency)"]
+        EmailWorker["Resend Notification Worker (Receipts and Notices)"]
+        SentryBE["Sentry Backend SDK (Trace and Exception Pipeline)"]
     end
 
-    subgraph DataLayer ["Data & Storage (Supabase)"]
-        PG["PostgreSQL Database<br/>(UUIDv7, RLS on 100% Tables)"]
-        Storage["Supabase Storage<br/>(Private Buckets, CDN Signed URLs)"]
-        Auth["Supabase Auth<br/>(JWT, MFA, Secure Cookies)"]
+    subgraph DataLayer ["Data and Storage (Supabase)"]
+        PG[("PostgreSQL Database (RLS on 100% Tables)")]
+        Storage["Supabase Storage (Product Assets, Signed URLs)"]
+        Auth["Supabase Auth (JWT, MFA, Secure Cookies)"]
     end
 
     subgraph External ["External Third-Party Services"]
-        Razorpay["Razorpay Payments<br/>(Orders API & Webhooks)"]
-        Resend["Resend API<br/>(Transactional Mail Delivery)"]
-        SentryCloud["Sentry.io<br/>(Issue & Alert Management)"]
-        OpenReplayCloud["OpenReplay<br/>(Replay Streams)"]
+        Razorpay["Razorpay Payments (Orders API and Webhooks)"]
+        Resend["Resend API (Transactional Mail Delivery)"]
+        SentryCloud["Sentry.io (Issue and Alert Management)"]
+        OpenReplayCloud["OpenReplay (Replay Streams)"]
     end
 
     UI --> NextRSC
@@ -72,9 +72,9 @@ flowchart TD
     ExpressApp --> OrderCreator
     OrderCreator --> PG
     OrderCreator --> Razorpay
-    OrderCreator -->> UI
+    OrderCreator --> UI
     UI --> RZPModal
-    RZPModal -->> UI
+    RZPModal --> UI
     UI --> SigVerifier
     SigVerifier --> PG
     Razorpay --> RazorpayHandler
