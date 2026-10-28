@@ -1428,9 +1428,9 @@
     "semantic_hash": ""
   },
   "ARCHITECTURE.md": {
-    "mtime": 1793121731.1583958,
-    "seen": 1793122137.5614357,
-    "ast_hash": "8de47c1aeb8d6e54780ecbad0b79359c",
+    "mtime": 1793208338.9350383,
+    "seen": 1793208568.470158,
+    "ast_hash": "c580a1bb02a8b8e29e0a264148107574",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -1446,21 +1446,21 @@
     "semantic_hash": ""
   },
   "Explanation.md": {
-    "mtime": 1793122080.543932,
-    "seen": 1793122137.5616412,
-    "ast_hash": "93094ce0afae1967c0adc5cc00752f96",
+    "mtime": 1793203490.494082,
+    "seen": 1793208568.4705904,
+    "ast_hash": "f91c02b89f96c38c53dd176689278141",
     "semantic_hash": ""
   },
   "PRD.md": {
-    "mtime": 1793121564.0672326,
-    "seen": 1793122137.5616438,
-    "ast_hash": "f0ddfc3b228d5a3d38656381a79c223a",
+    "mtime": 1793208485.712107,
+    "seen": 1793208568.470593,
+    "ast_hash": "9083a8648377febf094e6a3a3ccac43e",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1793121461.3691528,
-    "seen": 1793122137.561646,
-    "ast_hash": "94168383b9b88e96299e3bd9fbe9ec3c",
+    "mtime": 1793208244.87591,
+    "seen": 1793208568.4705954,
+    "ast_hash": "a21bd178c33be046eb546f394772c89a",
     "semantic_hash": ""
   },
   "SECURITY.md": {
@@ -1659,12 +1659,6 @@
     "mtime": 1793006364.106558,
     "seen": 1793009592.744636,
     "ast_hash": "9c5ea67443ca11b29575e8cd8ec9202c",
-    "semantic_hash": ""
-  },
-  "apps/web/next-env.d.ts": {
-    "mtime": 1793007770.5729241,
-    "seen": 1793009592.7446377,
-    "ast_hash": "90426577ad8f38459f3e566411c85589",
     "semantic_hash": ""
   },
   "apps/web/next.config.mjs": {
