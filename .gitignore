@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production & Build outputs
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Testing & Coverage
+coverage/
+*.lcov
+.nyc_output
+
+# Environment & Local Secrets (Security Control 2 & 5)
+.env
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# System & OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Antigravity agent internal runtime
+.system_generated/
+graphify-out/cache/
