@@ -102,6 +102,16 @@
 
 ---
 
+### 1.6 `.gitignore`
+* **File Path & Name**: `D:\Bunno\.gitignore`
+* **Why This File Exists**: Enforces repository hygiene and prevents accidental leakage of build artifacts, dependencies, local cache files, or environment secrets to git.
+* **What It Does**:
+  * Excludes `node_modules/`, `.next/`, `dist/`, build artifacts, and coverage reports.
+  * Enforces Security Controls 2 & 5 by ignoring all `.env` and `.env*.local` secret files while tracking safe `.env.example` templates.
+  * Excludes local Antigravity runtime directories and Graphify cache files (`graphify-out/cache/`).
+
+---
+
 ## 2. Agent Skills, Rules & Knowledge Graph Configuration
 
 ### 2.1 `skills-lock.json`
