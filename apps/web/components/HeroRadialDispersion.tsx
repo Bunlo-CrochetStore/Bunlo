@@ -61,18 +61,32 @@ export const HeroRadialDispersion: React.FC<HeroRadialDispersionProps> = ({ onSh
                 ? 1.0
                 : Math.max(0, 1.0 - (progress - 0.2) / 0.75);
 
+                        const leftPercent = (50 + rxPercent).toFixed(3);
+            const topPercent = (50 + ryPercent).toFixed(3);
+            const isScrolling = progress > 0;
+
             return (
               <div
                 key={photo.id}
-                className="absolute top-1/2 left-1/2 will-change-transform"
+                className="absolute -translate-x-1/2 -translate-y-1/2 will-change-transform"
                 style={{
-                  transform: `translate3d(calc(-50% + ${rxPercent}vw + ${dx}px), calc(-50% + ${ryPercent}vh + ${dy}px), 0) scale(${scale})`,
-                  filter: `blur(${blur}px)`,
-                  opacity: opacity,
-                  transition: 'opacity 0.05s linear',
+                  left: `${leftPercent}%`,
+                  top: `${topPercent}%`,
                 }}
               >
-                <div className="w-24 sm:w-32 md:w-40 lg:w-44 aspect-[4/5] relative overflow-hidden bg-neutral-100 shadow-sm border border-black/5">
+                <div
+                  className="w-24 sm:w-32 md:w-40 lg:w-44 aspect-[4/5] relative overflow-hidden bg-neutral-100 shadow-sm border border-black/5"
+                  style={
+                    isScrolling
+                      ? {
+                          transform: `translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0px) scale(${scale.toFixed(4)})`,
+                          filter: `blur(${blur.toFixed(2)}px)`,
+                          opacity,
+                          transition: 'opacity 0.05s linear',
+                        }
+                      : undefined
+                  }
+                >
                   <Image
                     src={photo.url}
                     alt={photo.alt}

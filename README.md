@@ -7,7 +7,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.5_Strict-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v3.4-38bdf8?logo=tailwind-css)](https://tailwindcss.com/)
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL_%2B_RLS-3ecf8e?logo=supabase)](https://supabase.com/)
-[![Railway](https://img.shields.io/badge/Railway-Express_Backend-0B0D0E?logo=railway)](https://railway.app/)
+[![Vercel](https://img.shields.io/badge/Vercel-Full_Stack_Serverless-black?logo=vercel)](https://vercel.com/)
 [![Razorpay](https://img.shields.io/badge/Razorpay-Standard_Checkout_%2B_Webhooks-0C2340?logo=razorpay)](https://razorpay.com/)
 [![Resend](https://img.shields.io/badge/Resend-Transactional_Email-000000?logo=resend)](https://resend.com/)
 [![Security Hardened](https://img.shields.io/badge/Security-66--Point_Hardened-darkgreen)](#security-architecture)
@@ -20,7 +20,7 @@ BUNLO is architected to bring editorial high fashion and physical tactile warmth
 
 1. **Physical Motion & Kinetic Polish**: A flagship **Scroll-Driven Radial Blur Dispersion** hero animation where 12 perimeter photographs drift along radial vectors $(dx, dy)$, scale up ($1.0 \to 1.18$), blur ($0\text{px} \to 22\text{px}$), and fade out while the central typography remains razor-sharp before seamlessly revealing the product collection.
 2. **Editorial Typography & Hierarchy**: Strict dual-type system pairing the organic geometric warmth of **Plus Jakarta Sans** with the mechanical utilitarian precision of **IBM Plex Mono** for numbering, SKUs, and pricing.
-3. **Decoupled Architecture with Zero Client-Trust**: Next.js App Router deployed on Vercel handling client interaction and server rendering, communicating with a hardened Node.js / Express API service on Railway backed by Supabase PostgreSQL with 100% Row-Level Security (RLS).
+3. **Unified Full-Stack Architecture with Zero Client-Trust**: Unified Next.js 15 App Router deployment on Vercel handling both client interaction / server rendering and secure serverless commerce API Route Handlers (`app/api/*`), backed by Supabase PostgreSQL with 100% Row-Level Security (RLS).
 4. **Resilient Commerce Pipeline**: Canonical server-side price lookup on Razorpay Order creation (`razorpay.orders.create`), client-side signature verification (`crypto.timingSafeEqual`), signed idempotency-checked webhook ingestion (`x-razorpay-signature`), atomic inventory decrementing with Postgres row-level locks, and automated transactional email dispatch via Resend.
 5. **Privacy-Preserving Telemetry**: Frontend session replay via OpenReplay with strict PII and payment input masking, paired with Sentry end-to-end exception tracking and performance tracing.
 
@@ -37,23 +37,15 @@ flowchart TD
         SentryFE["Sentry Frontend SDK (Crash and Web Vitals)"]
     end
 
-    subgraph EdgeFrontend ["Frontend Hosting (Vercel)"]
+    subgraph VercelApp ["Unified Full-Stack Deployment (Vercel)"]
         NextRSC["Next.js 15 App Router (SSR, RSC)"]
-        NextAPI["Edge Route Handlers (BFF Proxy)"]
-    end
-
-    subgraph BackendAPI ["Core API and Workers (Railway)"]
-        ExpressApp["Express TypeScript API (Zod Validated, Helmet, CORS)"]
-        RateLimiter["Token Bucket (Tiered Rate Limiter)"]
-        OrderCreator["Order Creator Service (Price Lookup and Order Binding)"]
-        SigVerifier["HMAC Signature Verifier (timingSafeEqual)"]
-        RazorpayHandler["Razorpay Webhook Worker (Signature and Idempotency)"]
-        EmailWorker["Resend Notification Worker (Receipts and Notices)"]
-        SentryBE["Sentry Backend SDK (Trace and Exception Pipeline)"]
+        EdgeMW["Edge Security Middleware (CSP, HSTS, X-Frame-Options)"]
+        RouteHandlers["Serverless Route Handlers (app/api/*)"]
+        ServerCore["Server-Only Core (lib/server/*, server-only)"]
     end
 
     subgraph DataLayer ["Data and Storage (Supabase)"]
-        PG[("PostgreSQL Database (RLS on 100% Tables)")]
+        PG[("PostgreSQL Database (RLS on 100% Tables, HTTPS / Pooler)")]
         Storage["Supabase Storage (Product Assets, Signed URLs)"]
         Auth["Supabase Auth (JWT, MFA, Secure Cookies)"]
     end
@@ -66,27 +58,20 @@ flowchart TD
     end
 
     UI --> NextRSC
-    NextRSC --> NextAPI
-    NextAPI --> ExpressApp
-    ExpressApp --> RateLimiter
-    ExpressApp --> OrderCreator
-    OrderCreator --> PG
-    OrderCreator --> Razorpay
-    OrderCreator --> UI
+    NextRSC --> EdgeMW
+    EdgeMW --> RouteHandlers
+    RouteHandlers --> ServerCore
+    ServerCore --> PG
+    ServerCore --> Razorpay
+    ServerCore --> Resend
     UI --> RZPModal
     RZPModal --> UI
-    UI --> SigVerifier
-    SigVerifier --> PG
-    Razorpay --> RazorpayHandler
-    RazorpayHandler --> PG
-    RazorpayHandler --> EmailWorker
-    EmailWorker --> Resend
+    Razorpay --> RouteHandlers
     UI -.-> OR
     UI -.-> SentryFE
-    ExpressApp -.-> SentryBE
+    RouteHandlers -.-> SentryCloud
     OR -.-> OpenReplayCloud
     SentryFE -.-> SentryCloud
-    SentryBE -.-> SentryCloud
 ```
 
 ---
@@ -188,13 +173,12 @@ D:\Bunno\
 ## 5. Environment Variable Matrix
 
 Security Rule: **Never prefix server-side secrets with `NEXT_PUBLIC_`.**  
-Below is the strict isolation matrix between the Frontend (Vercel) and Backend (Railway):
+Under the unified Vercel Full-Stack deployment, client-accessible variables are strictly prefixed with `NEXT_PUBLIC_`, while private keys are restricted to server-side execution via `import 'server-only'`.
 
-### A. Frontend Environment (`apps/web/.env.local` / Vercel Dashboard)
+### A. Public Client Environment (`apps/web/.env.local` / Vercel Dashboard)
 | Variable Name | Required | Description | Example / Target |
 | :--- | :--- | :--- | :--- |
 | `NEXT_PUBLIC_APP_URL` | **Yes** | Canonical web address of the storefront | `https://bunlo.com` (or `http://localhost:3000`) |
-| `NEXT_PUBLIC_API_URL` | **Yes** | Address of the Railway backend API | `https://api.bunlo.com` (or `http://localhost:4000`) |
 | `NEXT_PUBLIC_SUPABASE_URL` | **Yes** | Supabase project endpoint | `https://xyzproject.supabase.co` |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | **Yes** | Public Supabase anonymous client key | `eyJhbGciOi...` (Safe for public reads with RLS) |
 | `NEXT_PUBLIC_RAZORPAY_KEY_ID` | **Yes** | Public Razorpay Key ID for client modal | `rzp_live_...` / `rzp_test_...` |
@@ -202,23 +186,18 @@ Below is the strict isolation matrix between the Frontend (Vercel) and Backend (
 | `NEXT_PUBLIC_OPENREPLAY_PROJECT_KEY`| **Yes** | OpenReplay public tracker key | `abc123xyz` |
 | `SENTRY_AUTH_TOKEN` | *Build* | Private token for uploading source maps | Secret (Vercel Build Environment Only) |
 
-### B. Backend Environment (`apps/api/.env` / Railway Dashboard)
+### B. Serverless Commerce Secrets (Vercel Server Environment / `server-only`)
 | Variable Name | Required | Description | Security Classification |
 | :--- | :--- | :--- | :--- |
-| `PORT` | **Yes** | Server listening port | Standard (Default: `4000`) |
-| `NODE_ENV` | **Yes** | Environment mode | `production` / `development` |
-| `ALLOWED_ORIGIN` | **Yes** | CORS authorized frontend domain | `https://bunlo.com` (strict, no wildcard) |
-| `DATABASE_URL` | **Yes** | Direct PostgreSQL pooling connection string | **CRITICAL SECRET** (Server-only) |
-| `SUPABASE_URL` | **Yes** | Supabase project API URL | Standard Server URL |
-| `SUPABASE_SERVICE_ROLE_KEY` | **Yes** | Bypass-RLS internal admin service key | **CRITICAL SECRET** (Never expose to client) |
-| `SUPABASE_JWT_SECRET` | **Yes** | JWT secret for verifying auth session tokens| **HIGH SECRET** |
+| `NODE_ENV` | **Yes** | Environment mode | `production` / `development` / `test` |
+| `DATABASE_URL` | **Yes** | PostgreSQL connection pooler (Port 6543) | **CRITICAL SECRET** (Server-only) |
+| `SUPABASE_URL` | **Yes** | Supabase project API URL (HTTPS) | Standard Server URL |
+| `SUPABASE_SERVICE_ROLE_KEY` | **Yes** | Bypass-RLS internal admin service key | **CRITICAL SECRET** (Enforced `server-only`) |
 | `RAZORPAY_KEY_ID` | **Yes** | Razorpay Key ID for server API requests | Standard Server ID |
-| `RAZORPAY_KEY_SECRET` | **Yes** | Razorpay Key Secret for HMAC verification | **CRITICAL SECRET** (Server-only) |
-| `RAZORPAY_WEBHOOK_SECRET` | **Yes** | Webhook signature verification secret | **CRITICAL SECRET** (`sec_...` / custom string) |
-| `RESEND_API_KEY` | **Yes** | Transactional email provider token | **HIGH SECRET** (`re_...`) |
+| `RAZORPAY_KEY_SECRET` | **Yes** | Razorpay Key Secret for HMAC verification | **CRITICAL SECRET** (Enforced `server-only`) |
+| `RAZORPAY_WEBHOOK_SECRET` | **Yes** | Webhook signature verification secret | **CRITICAL SECRET** (Enforced `server-only`) |
+| `RESEND_API_KEY` | **Yes** | Transactional email provider token | **HIGH SECRET** (`re_...`, `server-only`) |
 | `EMAIL_FROM_ADDRESS` | **Yes** | Verified sender email address | `orders@bunlo.com` |
-| `SENTRY_DSN` | **Yes** | Sentry backend exception ingestion DSN | Server URL |
-| `REDIS_URL` | Optional| Distributed rate limiting and cache store | Connection string |
 
 ---
 
@@ -299,22 +278,17 @@ graphify update .
 3. Verify that Row-Level Security (RLS) is active on 100% of tables: `SELECT tablename, rowsecurity FROM pg_tables WHERE schemaname = 'public';`.
 4. Ensure the `product-images` storage bucket is public for reads, and private/authenticated for uploads.
 
-### B. Railway (Backend API Service)
-1. Deploy from the root repository targeting `apps/api/Dockerfile`.
-2. Set environment variables in the Railway dashboard using the Backend Matrix above.
-3. Configure the Railway private network link to Supabase if using self-hosted instances.
-4. Set health check path to `/api/health` with a 5-second interval.
+### B. Vercel (Unified Full-Stack Deployment)
+1. Link GitHub repository to Vercel targeting the `apps/web` root directory (or root with `apps/web` root build setting).
+2. Configure environment variables in the Vercel dashboard using the Matrices above.
+3. Private server keys (`SUPABASE_SERVICE_ROLE_KEY`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`, `RESEND_API_KEY`) are protected by `import 'server-only'` to prevent bundling into client chunks.
+4. Verify that `productionBrowserSourceMaps` is disabled to prevent leaking source maps publicly.
+5. `middleware.ts` automatically applies Content-Security-Policy (CSP), HSTS, and X-Frame-Options: DENY across all edge routes.
 
-### C. Vercel (Next.js Storefront)
-1. Link GitHub repository to Vercel targeting the `apps/web` root directory.
-2. Configure environment variables in the Vercel dashboard using the Frontend Matrix above.
-3. Verify that `productionBrowserSourceMaps` is disabled to prevent leaking source maps publicly.
-4. Ensure domain headers enforce strict Content-Security-Policy (CSP), HSTS, and Frame Denial.
-
-### D. Razorpay Webhooks Configuration
+### C. Razorpay Webhooks Configuration
 1. In the Razorpay Dashboard, navigate to **Settings > Webhooks > Add New Webhook**.
-2. Set Webhook URL to `https://api.bunlo.com/api/webhooks/razorpay` (or your Railway backend URL).
-3. Set Secret: Enter a strong random secret and copy it into Railway's `RAZORPAY_WEBHOOK_SECRET`.
+2. Set Webhook URL to `https://bunlo.com/api/webhooks/razorpay` (or your Vercel deployment URL).
+3. Set Secret: Enter a strong random secret and copy it into Vercel's `RAZORPAY_WEBHOOK_SECRET`.
 4. Select active events to listen for:
    - `order.paid`
    - `payment.captured`

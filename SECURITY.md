@@ -19,21 +19,21 @@ We assume that:
 
 #### 1. Check Exposed DB Credentials
 * **Threat**: Direct exposure of database connection strings or `SUPABASE_SERVICE_ROLE_KEY` to the browser, allowing arbitrary read/write access.
-* **Mitigation**: Strict perimeter isolation. Direct database connections and the `SUPABASE_SERVICE_ROLE_KEY` exist exclusively inside Railway server environment variables.
-* **Implementation**: `apps/api/src/config/env.ts` validates presence of DB credentials; `apps/web` contains only `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
-* **Audit**: Static analysis script (`tests/security/no-secrets-in-bundle.test.ts`) verifies no service keys exist in client build outputs.
+* **Mitigation**: Strict perimeter isolation. Direct database connections and `SUPABASE_SERVICE_ROLE_KEY` exist exclusively inside Vercel server environment variables, guarded by `import 'server-only'`.
+* **Implementation**: `apps/web/lib/server/env.ts` and `apps/web/lib/server/supabase.ts` validate and encapsulate DB credentials; client components receive only `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
+* **Audit**: Static analysis & build checks verify `server-only` stops any accidental import into client components.
 
 #### 2. Public `.env` Files
 * **Threat**: Web server misconfiguration serving `.env` or `.env.local` files containing secrets over HTTP.
-* **Mitigation**: Server rules in Next.js and Express explicitly reject any request starting with `/.env`; `.gitignore` contains `**/.env*` except `.env.example`.
-* **Implementation**: `.gitignore` rules + Vercel/Railway route filter headers.
-* **Audit**: Automated curl test against `/.env`, `/.env.local`, `/.env.production` expecting HTTP 404/403.
+* **Mitigation**: Server rules in Next.js explicitly reject any request starting with `/.env`; `.gitignore` contains `**/.env*` except `.env.example`.
+* **Implementation**: `.gitignore` rules + Vercel route filter headers.
+* **Audit**: Automated test against `/.env`, `/.env.local`, `/.env.production` expecting HTTP 404/403.
 
 #### 3. Hardcoded Secrets
 * **Threat**: Developers accidentally committing API keys, JWT secrets, or private keys directly into git.
-* **Mitigation**: Runtime environment variable validation using strict Zod schemas (`envSchema.parse(process.env)`). Application crashes on startup if any secret is missing or default.
-* **Implementation**: `apps/api/src/config/env.ts` and `apps/web/lib/env.ts`.
-* **Audit**: Startup test with empty environment variables ensuring immediate clean exit with code 1.
+* **Mitigation**: Runtime environment variable validation using strict Zod schemas (`serverEnvSchema.parse(process.env)`). Application fails on startup if any secret is missing or default in production.
+* **Implementation**: `apps/web/lib/server/env.ts` (`import 'server-only'`).
+* **Audit**: Startup test with empty environment variables ensuring immediate clean exit with error.
 
 #### 4. Secrets in Git
 * **Threat**: Sensitive credentials committed in historic git commits.
@@ -43,13 +43,13 @@ We assume that:
 
 #### 5. Secrets in JS Bundles
 * **Threat**: Server secrets bundled into client JavaScript chunks via improper imports or Webpack bundling.
-* **Mitigation**: Next.js bundle analyzer inspection. Private environment variables (`RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`, `SUPABASE_SERVICE_ROLE_KEY`, `RESEND_API_KEY`) never use the `NEXT_PUBLIC_` prefix. Client receives only `NEXT_PUBLIC_RAZORPAY_KEY_ID`.
-* **Implementation**: `apps/web/next.config.mjs` enforces webpack separation; zero references to `process.env.RAZORPAY_KEY_SECRET` in `apps/web`.
+* **Mitigation**: Next.js tree-shaking & `import 'server-only'` enforcement. Private environment variables (`RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`, `SUPABASE_SERVICE_ROLE_KEY`, `RESEND_API_KEY`) never use the `NEXT_PUBLIC_` prefix and are strictly isolated inside `apps/web/lib/server/`. The client receives only `NEXT_PUBLIC_RAZORPAY_KEY_ID`.
+* **Implementation**: `import 'server-only'` in all server modules; any illegal client import throws a compilation error during `next build`.
 * **Audit**: CI step regex scans `.next/static/**/*.js` for `rzp_live_secret`, `re_`, or service role patterns.
 
 #### 6. Exposed Environments
 * **Threat**: Development or staging databases cross-connected to production environments, leading to data corruption.
-* **Mitigation**: Isolated projects and distinct credentials across `development`, `staging`, and `production` in Vercel, Railway, Supabase, and Razorpay.
+* **Mitigation**: Isolated projects and distinct credentials across `development`, `staging`, and `production` in Vercel, Supabase, and Razorpay.
 * **Implementation**: Separate Razorpay test keys (`rzp_test_...`) vs. live keys (`rzp_live_...`); distinct Supabase project instances.
 * **Audit**: Environment check in `env.ts` ensuring `NODE_ENV === 'production'` rejects test credentials.
 
@@ -317,24 +317,24 @@ We assume that:
 
 #### 47. Rate Limiting
 * **Threat**: Brute-force attacks, credential stuffing, and checkout denial of service.
-* **Mitigation**: Tiered rate limiting per IP and user ID:
-  * `/api/checkout/*`: 10 requests / 15 minutes
-  * `/api/auth/*`: 5 requests / 15 minutes
-  * General API: 100 requests / minute
-* **Implementation**: `express-rate-limit` with Redis or memory store.
-* **Audit**: Stress test sending 20 rapid requests to checkout endpoint verifying HTTP 429 Too Many Requests after threshold.
+* **Mitigation**: Serverless-compatible sliding window rate limiter backed by in-memory token cache and IP extraction (`x-forwarded-for`):
+  * `/api/checkout/*`: 30 requests / minute
+  * General API: 60 requests / minute
+* **Implementation**: `apps/web/lib/server/rateLimit.ts` (`import 'server-only'`).
+* **Audit**: Automated test sending rapid requests to checkout endpoint verifying HTTP 429 Too Many Requests with `Retry-After` headers after threshold.
 
 #### 48. Missing Security Headers
-* **Threat**: Clickjacking, MIME confusion, and protocol downgrade attacks.
-* **Mitigation**: Enforce the following headers across all responses:
+* **Threat**: Clickjacking, MIME confusion, protocol downgrade attacks, and unauthorized payment frame hijacking.
+* **Mitigation**: Enforce the following headers across all responses via Edge Middleware:
   * `Strict-Transport-Security: max-age=63072000; includeSubDomains; preload`
   * `X-Content-Type-Options: nosniff`
   * `X-Frame-Options: DENY`
   * `Referrer-Policy: strict-origin-when-cross-origin`
-  * `Permissions-Policy: camera=(), microphone=(), geolocation=()`
-  * `Content-Security-Policy` with strict source whitelisting.
-* **Implementation**: `helmet()` middleware in Express; `headers()` in `apps/web/next.config.mjs`.
-* **Audit**: Automated header inspection test verifying presence of all security headers.
+  * `Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(self "https://checkout.razorpay.com")`
+  * `Content-Security-Policy`: strict whitelisting allowing Razorpay checkout (`https://checkout.razorpay.com`), Unsplash photography, Google Fonts, and `frame-ancestors 'none'`.
+  * `X-Request-Id`: cryptographic UUID assigned to every request for end-to-end tracing.
+* **Implementation**: `apps/web/middleware.ts`.
+* **Audit**: Automated middleware inspection test (`apps/web/tests/routeHandlers.test.ts`) verifying presence and exact values of all 7 security headers.
 
 #### 49. Insecure Cookie Settings
 * **Threat**: Cookie theft via JavaScript injection or unencrypted transmission.

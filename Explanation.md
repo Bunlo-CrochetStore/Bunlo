@@ -169,7 +169,7 @@
   * Provides instant offline fallback and development catalog data without requiring live Supabase credentials.
   * Maps 12 high-resolution artisan photography assets to polar coordinates for physical animation.
 * **Detailed Code Walkthrough**:
-  * `HERO_PERIMETER_PHOTOS`: Array of 12 photography assets with radial indices $0 \dots 11$, titles, and descriptive alt text.
+  * `HERO_PERIMETER_PHOTOS`: Array of 12 photography assets with radial indices $0 \dots 11$, titles, and descriptive alt text (`hero-8` uses the local asset `/images/tuto.jpeg` served from `apps/web/public/images/tuto.jpeg`).
   * `INITIAL_PRODUCTS`: 6 launch collections (e.g. *Himachal Hand-Spun Wool Cardigan*, *Andean Chunky Alpaca Crewneck*, *Cusco Heritage Fringe Shawl*, *Ribbed Highland Muffler*, *Fleece-Lined Nordic Mittens*, *Artisan Crochet Strawberry Charm*).
 
 ---
@@ -384,3 +384,131 @@
   * Wraps application with `ToastProvider` and `CartProvider`.
   * In `page.tsx`, coordinates all components, drawer states, and manages payment confirmation feedback.
 
+### 6.15 `apps/web/public/images/tuto.jpeg`
+* **File Path & Name**: `apps/web/public/images/tuto.jpeg`
+* **Why This File Exists**: Serves the custom local product photography for the hand-crocheted charcoal rose tote bag displayed in the hero dispersion perimeter (`hero-8`).
+* **What It Does**:
+  * Served statically by Next.js at `/images/tuto.jpeg`, matching `img-src 'self'` CSP rules without requiring external CDN allowlist entries.
+
+---
+
+## 7. Unified Vercel Full-Stack Architecture, Serverless Route Handlers & Security Controls
+
+### 7.1 `apps/web/lib/server/env.ts`
+* **File Path & Name**: `apps/web/lib/server/env.ts`
+* **Why This File Exists**: Enforces server-only environment variable parsing and validation using Zod.
+* **What It Does**:
+  * Employs `import 'server-only'` so any accidental import into client components results in an immediate compile-time error.
+  * Validates server secrets: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `DATABASE_URL`, `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`, `RESEND_API_KEY`, and `EMAIL_FROM_ADDRESS`.
+  * Exports strongly typed `serverEnv`.
+
+### 7.2 `apps/web/lib/server/supabase.ts`
+* **File Path & Name**: `apps/web/lib/server/supabase.ts`
+* **Why This File Exists**: Serverless database service encapsulating catalog data, atomic inventory reservation, order records, and webhook event tracking.
+* **What It Does**:
+  * Employs `import 'server-only'`.
+  * Connects over HTTPS and transaction pooling to prevent connection exhaustion under high serverless concurrency.
+  * Exposes `getProducts(category, limit, offset)` and `getProductBySlug(slug)`.
+  * Executes atomic inventory reservation via Postgres RPC `reserve_variant_inventory`.
+  * Persists pending orders (`createOrder`) and updates paid transactions (`updateOrderPayment`).
+  * Enforces idempotency via `recordWebhookEvent` to thwart duplicate webhook processing.
+  * Includes robust in-memory mock repository fallback for local testing without external credentials.
+
+### 7.3 `apps/web/lib/server/razorpay.ts`
+* **File Path & Name**: `apps/web/lib/server/razorpay.ts`
+* **Why This File Exists**: Server-side Razorpay payment gateway integration with timing-safe signature verification.
+* **What It Does**:
+  * Employs `import 'server-only'`.
+  * Initializes the official Razorpay SDK with `RAZORPAY_KEY_ID` and `RAZORPAY_KEY_SECRET`.
+  * Creates orders via `razorpay.orders.create({ amount, currency: 'INR', receipt, notes })`.
+  * Implements `verifyPaymentSignature`: Computes HMAC-SHA256 of `razorpay_order_id + "|" + razorpay_payment_id` against `RAZORPAY_KEY_SECRET` and performs constant-time verification using `crypto.timingSafeEqual`.
+  * Implements `verifyWebhookSignature`: Computes HMAC-SHA256 of the raw unparsed request body against `RAZORPAY_WEBHOOK_SECRET` and verifies with `crypto.timingSafeEqual`.
+
+### 7.4 `apps/web/lib/server/resend.ts`
+* **File Path & Name**: `apps/web/lib/server/resend.ts`
+* **Why This File Exists**: Transactional email dispatch service for order receipts and artisan notices.
+* **What It Does**:
+  * Employs `import 'server-only'`.
+  * Integrates with the official Resend SDK using `serverEnv.RESEND_API_KEY`.
+  * Dispatches formatted order confirmation emails (`sendOrderConfirmation`) with order numbers, rupee/dollar totals, item details, and wool care advice.
+  * Includes an in-memory test fallback when live Resend credentials are not provisioned.
+
+### 7.5 `apps/web/lib/server/rateLimit.ts`
+* **File Path & Name**: `apps/web/lib/server/rateLimit.ts`
+* **Why This File Exists**: Serverless-compatible sliding window rate limiter.
+* **What It Does**:
+  * Employs `import 'server-only'`.
+  * Tracks request frequencies per client IP with configurable limits and window durations.
+  * Auto-cleans expired records to prevent memory leaks across serverless function lifetimes.
+  * Returns `RateLimitResult` with remaining tokens and epoch reset timestamps for HTTP headers.
+
+### 7.6 `apps/web/middleware.ts`
+* **File Path & Name**: `apps/web/middleware.ts`
+* **Why This File Exists**: Next.js Edge Middleware enforcing 66-point security headers and correlation tracking.
+* **What It Does**:
+  * Generates and injects a cryptographic UUID correlation `X-Request-Id` on all incoming and outgoing requests.
+  * Enforces strict Content-Security-Policy (CSP) allowing Razorpay Standard Checkout (`https://checkout.razorpay.com`), Unsplash CDN assets, Google Fonts, and `frame-ancestors 'none'`.
+  * Injects `Strict-Transport-Security: max-age=63072000; includeSubDomains; preload` (HSTS).
+  * Injects `X-Frame-Options: DENY` (clickjacking defense).
+  * Injects `X-Content-Type-Options: nosniff` (MIME confusion protection).
+  * Injects `Referrer-Policy: strict-origin-when-cross-origin`.
+  * Injects `Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(self "https://checkout.razorpay.com")`.
+
+### 7.7 `apps/web/app/api/health/route.ts`
+* **File Path & Name**: `apps/web/app/api/health/route.ts`
+* **Why This File Exists**: High-availability healthcheck endpoint.
+* **What It Does**:
+  * Responds with HTTP 200 OK, service identifier (`bunlo-storefront-api`), platform (`vercel-serverless`), and ISO timestamp.
+
+### 7.8 `apps/web/app/api/products/route.ts`
+* **File Path & Name**: `apps/web/app/api/products/route.ts`
+* **Why This File Exists**: Public catalog query Route Handler.
+* **What It Does**:
+  * Parses and validates `category`, `limit`, and `offset` query parameters against `productQuerySchema`.
+  * Queries database via `serverDb.getProducts` and returns active products with variants and imagery.
+  * Injects caching headers (`s-maxage=60, stale-while-revalidate=300`).
+
+### 7.9 `apps/web/app/api/products/[slug]/route.ts`
+* **File Path & Name**: `apps/web/app/api/products/[slug]/route.ts`
+* **Why This File Exists**: Single-product lookup Route Handler.
+* **What It Does**:
+  * Resolves route params asynchronously (`await params`).
+  * Fetches product by slug via `serverDb.getProductBySlug`.
+  * Returns 200 with product data or 404 with structured error payload.
+
+### 7.10 `apps/web/app/api/checkout/create-order/route.ts`
+* **File Path & Name**: `apps/web/app/api/checkout/create-order/route.ts`
+* **Why This File Exists**: Canonical pricing authority and Razorpay order creation endpoint.
+* **What It Does**:
+  * Enforces rate limiting (`checkRateLimit`) against brute-force order generation.
+  * Validates request body with `createRazorpayOrderSchema`.
+  * Strictly adheres to Zero Client Trust: ignores any client-supplied prices; resolves canonical unit prices from Supabase in integer paise.
+  * Atomically reserves inventory (`serverDb.reserveInventory`).
+  * Calls `serverRazorpay.createOrder` to initiate an order with Razorpay.
+  * Inserts order record into Supabase with status `'pending'`.
+  * Returns HTTP 201 with `orderId`, `orderNumber`, `razorpayOrderId`, `amount`, `currency`, and `keyId`.
+
+### 7.11 `apps/web/app/api/checkout/verify/route.ts`
+* **File Path & Name**: `apps/web/app/api/checkout/verify/route.ts`
+* **Why This File Exists**: Synchronous client payment verification Route Handler.
+* **What It Does**:
+  * Validates `{ razorpay_order_id, razorpay_payment_id, razorpay_signature }` against `verifyPaymentSchema`.
+  * Computes expected HMAC-SHA256 signature and performs constant-time comparison via `crypto.timingSafeEqual`.
+  * Updates order status in Supabase to `'paid'` with `paid_at` timestamp.
+  * Dispatches transactional confirmation email via `serverEmail.sendOrderConfirmation`.
+  * Returns 200 OK on success or 400 on signature forgery.
+
+### 7.12 `apps/web/app/api/webhooks/razorpay/route.ts`
+* **File Path & Name**: `apps/web/app/api/webhooks/razorpay/route.ts`
+* **Why This File Exists**: Asynchronous signed Razorpay webhook ingestion Route Handler.
+* **What It Does**:
+  * Extracts raw body stream using `await request.text()` and checks `x-razorpay-signature`.
+  * Performs constant-time cryptographic verification with `serverRazorpay.verifyWebhookSignature`.
+  * Implements replay attack defense: records event into `webhook_events` table; duplicate events return `200 OK` `{ received: true, status: 'already_processed' }`.
+  * On `order.paid` or `payment.captured`, reconciles order payment state in Supabase and triggers Resend confirmation email.
+
+### 7.13 `apps/web/tests/routeHandlers.test.ts`
+* **File Path & Name**: `apps/web/tests/routeHandlers.test.ts`
+* **Why This File Exists**: Automated Vitest test suite covering all Next.js App Router Route Handlers and security controls.
+* **What It Does**:
+  * 14 comprehensive tests verifying healthcheck, catalog query filtering, slug lookups, zero-client-trust price enforcement, inventory reservation, timingSafeEqual signature verification, webhook idempotency, and edge security headers.

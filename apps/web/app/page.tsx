@@ -40,7 +40,7 @@ export default function HomePage() {
 
   return (
     <main className="min-h-screen bg-[#FFFFFF] relative selection:bg-[#E84A27] selection:text-white">
-      {/* Suspended search param listener for Stripe returns */}
+      {/* Suspended search param listener for checkout return notifications */}
       <Suspense fallback={null}>
         <CheckoutFeedbackWatcher />
       </Suspense>

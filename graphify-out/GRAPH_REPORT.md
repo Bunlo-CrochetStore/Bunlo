@@ -1,14 +1,19 @@
-# Graph Report - Bunno  (2026-10-28)
+# Graph Report - Bunno  (2026-12-01)
 
 ## Corpus Check
-- 292 files · ~1,096,715 words
+- 306 files · ~1,119,115 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 27 file(s) not represented in the graph (top: .toml 8, (none) 7, .css 7)
 
 ## Summary
-- 4117 nodes · 7751 edges · 256 communities (238 shown, 18 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 198 edges (avg confidence: 0.86)
+- 4205 nodes · 7909 edges · 263 communities (241 shown, 22 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 204 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `73a80e5f`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - .agents/skills/impeccable/scripts/live-browser.js
@@ -23,12 +28,12 @@
 - .agent/skills/impeccable/scripts/modern-screenshot.umd.js
 - el
 - el
-- initPageChat
+- syncPageChatFocus
 - draw.mjs
-- normalizeManualContextText
+- startVariantObserver
 - applyEditing
 - inspect.mjs
-- mountSvelteComponentVariant
+- injectSvelteComponentsFromManifest
 - .agents/skills/impeccable/reference/new-work.md
 - Expo Animation Recipes
 - .agent/skills/impeccable/reference/new-work.md
@@ -48,7 +53,7 @@
 - What You Must Do When Invoked
 - What You Must Do When Invoked
 - Animation Audit Playbook
-- Responsive Design
+- .agent/skills/impeccable/reference/adapt.md
 - .agent/skills/impeccable/reference/live.md
 - .agents/skills/impeccable/reference/live.md
 - handleManualEditActivity
@@ -95,9 +100,9 @@
 - Impeccable Asset Producer
 - resolveLiveInjectionAnchor
 - Working With Sonner
-- .agent/skills/impeccable/reference/generate.md
-- .agents/skills/impeccable/reference/document.md
-- .agents/skills/impeccable/reference/generate.md
+- CSP detection (first-time only)
+- Scan mode (approach C: auto-extract, then confirm descriptive language)
+- CSP detection (first-time only)
 - Layout
 - Scan mode (approach C: auto-extract, then confirm descriptive language)
 - Section B: Authentication, Session Management & Access Control
@@ -111,9 +116,9 @@
 - Colour
 - Scroll scenes
 - scenes.mjs
-- 1. Documentation & Architecture Manifests
+- BUNLO (बुन लो) — Living Codebase Encyclopedia (`Explanation.md`)
 - .agent/skills/impeccable/reference/clarify.md
-- .agent/skills/impeccable/reference/document.md
+- 7. Unified Vercel Full-Stack Architecture, Serverless Route Handlers & Security Controls
 - .agent/skills/impeccable/reference/polish.md
 - .agent/skills/impeccable/reference/quieter.md
 - .agents/skills/impeccable/reference/clarify.md
@@ -151,10 +156,10 @@
 - app.ts
 - .agent/skills/impeccable/reference/bolder.md
 - Component Building Principles
-- supabase.ts
+- services/supabase.ts
 - Android platform
 - Persona-Based Design Testing
-- .agents/skills/impeccable/reference/doctor.md
+- .agent/skills/impeccable/reference/document.md
 - Extract Flow
 - Android platform
 - Persona-Based Design Testing
@@ -184,14 +189,14 @@
 - app.json
 - 9. Type and colour
 - graphify reference: query, path, explain
-- Read
+- Impeccable Asset Producer
 - Section E: Payments, Webhooks, Business Logic & Concurrency
-- 3. Shared Domain Package (`packages/shared`)
-- .agent/skills/impeccable/reference/adapt.native.md
+- .agents/skills/impeccable/reference/document.md
+- Responsive Design
 - CSS Transform Mastery
 - The Sonner Principles (Building Loved Components)
 - Spring Animations
-- Impeccable Documenter
+- .agent/skills/impeccable/reference/colorize.md
 - kinds
 - 3. The shell
 - 4. The canvas and the page title
@@ -199,6 +204,7 @@
 - graphify reference: add a URL and watch a folder
 - graphify reference: commit hook and native CLAUDE.md integration
 - graphify reference: incremental update and cluster-only
+- DatabaseService
 - scripts
 - AGENTS.md — BUNLO Project Agent Directives & Guidelines
 - Core Philosophy
@@ -207,7 +213,7 @@
 - graphify reference: commit hook and native CLAUDE.md integration
 - graphify reference: incremental update and cluster-only
 - Heuristics Scoring Guide
-- layout.tsx
+- .agents/skills/impeccable/reference/colorize.md
 - builder
 - commerce
 - community
@@ -243,28 +249,34 @@
 - page.tsx
 - types/index.ts
 - compilerOptions
-- useCart.tsx
+- routeHandlers.test.ts
 - 6. Frontend Storefront Application (`apps/web/`)
 - dependencies
 - compilerOptions
 - schemas/index.ts
 - compilerOptions
-- .agent/skills/impeccable/reference/doctor.md
+- RazorpayService
+- Extract Flow
 - DatabaseService
 - 5. Backend API Service (`apps/api/`)
 - devDependencies
 - dependencies
 - devDependencies
-- scripts
-- stripeService
-- react
+- Diagnostic Scan
+- Operate
+- HeroRadialDispersion.tsx
 - Visualize: Direction Comps & Asset Production
-- $impeccable hooks
-- productController.ts
+- Persuade and Experience
+- tailwind.config.ts
 - scripts
+- Visualize: Direction Comps & Asset Production
 - Region map
-- api/src/index.ts
+- security.test.ts
+- Impeccable Documenter
+- enableInlineEdit
 - next.config.mjs
+- Operate
+- EmailService
 
 ## God Nodes (most connected - your core abstractions)
 1. `connectSSE()` - 34 edges
@@ -279,21 +291,21 @@
 10. `showToast()` - 31 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `CSP detection (first-time only)` --references--> `middleware()`  [INFERRED]
+  .agents/skills/impeccable/reference/live-setup.md → apps/web/middleware.ts
+- `CSP detection (first-time only)` --references--> `middleware()`  [INFERRED]
+  .agent/skills/impeccable/reference/live-setup.md → apps/web/middleware.ts
 - `3.1 `packages/shared/src/types/index.ts`` --references--> `ProductCategory`  [INFERRED]
   Explanation.md → packages/shared/src/types/index.ts
 - `3.1 `packages/shared/src/types/index.ts`` --references--> `ProductSize`  [INFERRED]
   Explanation.md → packages/shared/src/types/index.ts
 - `3.1 `packages/shared/src/types/index.ts`` --references--> `ProductImage`  [INFERRED]
   Explanation.md → packages/shared/src/types/index.ts
-- `3.1 `packages/shared/src/types/index.ts`` --references--> `ProductVariant`  [INFERRED]
-  Explanation.md → packages/shared/src/types/index.ts
-- `3.1 `packages/shared/src/types/index.ts`` --references--> `CartLineItem`  [INFERRED]
-  Explanation.md → packages/shared/src/types/index.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (256 total, 18 thin omitted)
+## Communities (263 total, 22 thin omitted)
 
 ### Community 0 - ".agents/skills/impeccable/scripts/live-browser.js"
 Cohesion: 0.02
@@ -301,15 +313,15 @@ Nodes (161): applyGlobalBarLabelState(), applyLiveBarPreference(), applyParamDef
 
 ### Community 1 - ".agent/skills/impeccable/scripts/live-browser.js"
 Cohesion: 0.03
-Nodes (135): applyGlobalBarLabelState(), applyLiveBarPreference(), applyParamDefaults(), applyParamValue(), applyPlaceholderSizingStyles(), applySavedParamValues(), bindEditBadgeProxy(), bufferToBase64() (+127 more)
+Nodes (135): addManualContextText(), applyGlobalBarLabelState(), applyPlaceholderSizingStyles(), bindEditBadgeProxy(), bufferToBase64(), buildCollapsible(), buildColorModels(), buildInsertPlaceholderSnapshotFromDom() (+127 more)
 
 ### Community 2 - "connectSSE"
 Cohesion: 0.06
 Nodes (103): abandonForeignSession(), abandonSupersededGo(), abortSvelteComponentInjection(), applySavedSessionMeta(), captureAndEmit(), cleanup(), cleanupAcceptedSession(), clearHandled() (+95 more)
 
 ### Community 3 - "connectSSE"
-Cohesion: 0.05
-Nodes (96): abandonForeignSession(), abandonSupersededGo(), abortSvelteComponentInjection(), applyPlaceholderDimensions(), applySavedSessionMeta(), buildParamsPanel(), clampVariantIndex(), clearHandled() (+88 more)
+Cohesion: 0.07
+Nodes (53): abandonForeignSession(), abandonSupersededGo(), applyLiveBarPreference(), applySavedSessionMeta(), captureAndEmit(), checkpointPayload(), clampVariantIndex(), clearHandled() (+45 more)
 
 ### Community 4 - "assets.mjs"
 Cohesion: 0.07
@@ -324,8 +336,8 @@ Cohesion: 0.07
 Nodes (56): ae(), be(), bt(), Ce(), s(), Ct(), de(), dt() (+48 more)
 
 ### Community 7 - "initGlobalBar"
-Cohesion: 0.10
-Nodes (34): agentStatusText(), barPaletteForTheme(), brandMarkSvg(), buildDesignHeader(), cursorForInsertAxis(), designPanelCss(), detectPageTheme(), ensureAgentPollTooltip() (+26 more)
+Cohesion: 0.08
+Nodes (46): agentStatusText(), barPaletteForTheme(), brandMarkSvg(), buildDesignHeader(), cursorForInsertAxis(), designPanelCss(), detectPageTheme(), own() (+38 more)
 
 ### Community 8 - "initPageChat"
 Cohesion: 0.07
@@ -337,23 +349,23 @@ Nodes (55): ae(), be(), bt(), Ce(), s(), Ct(), de(), dt() (+47 more)
 
 ### Community 10 - "el"
 Cohesion: 0.07
-Nodes (57): actionLabel(), applyConfigureBarChrome(), bindConfigureCountPillTooltip(), bindConfigureInlineControlHover(), bindConfigureModifierPillHover(), buildConfigureActionControl(), buildConfigureCountControl(), buildConfigureRow() (+49 more)
+Nodes (60): actionLabel(), applyConfigureBarChrome(), bindConfigureCountPillTooltip(), bindConfigureInlineControlHover(), bindConfigureModifierPillHover(), buildConfigureActionControl(), buildConfigureCountControl(), buildConfigureRow() (+52 more)
 
 ### Community 11 - "el"
 Cohesion: 0.07
 Nodes (54): actionLabel(), applyConfigureBarChrome(), bindConfigureCountPillTooltip(), bindConfigureInlineControlHover(), bindConfigureModifierPillHover(), buildConfigureActionControl(), buildConfigureCountControl(), buildConfigureRow() (+46 more)
 
-### Community 12 - "initPageChat"
+### Community 12 - "syncPageChatFocus"
 Cohesion: 0.08
-Nodes (50): agentHasWorkInFlight(), armPageChatForTyping(), attachSteerFocusDebug(), attachSteerFocusGuard(), buildSteerProcessingDots(), buildSteerQueueHint(), clearSteerAwaitTimer(), clearSteerFocusRecoverTimer() (+42 more)
+Nodes (53): agentHasWorkInFlight(), armPageChatForTyping(), attachSteerFocusDebug(), attachSteerFocusGuard(), buildSteerProcessingDots(), buildSteerQueueHint(), clearSteerAwaitTimer(), clearSteerFocusRecoverTimer() (+45 more)
 
 ### Community 13 - "draw.mjs"
 Cohesion: 0.10
 Nodes (41): adjustments(), argv, assetQueries(), ASSETS_PATH, briefStop(), briefWords(), deal(), dealHero() (+33 more)
 
-### Community 14 - "normalizeManualContextText"
-Cohesion: 0.12
-Nodes (20): addManualContextText(), canRestoreManualEditElement(), collectManualContextPieces(), walk(), contextElementForManualEdit(), cssIdent(), directMixedTextRestoreNodes(), findManualEditRestoreElement() (+12 more)
+### Community 14 - "startVariantObserver"
+Cohesion: 0.09
+Nodes (40): applyParamDefaults(), applyParamValue(), applySavedParamValues(), buildParamsPanel(), closedClipPath(), commitAcceptedVariantToDom(), completeParameterGenerationIfReady(), completeParameterPublication() (+32 more)
 
 ### Community 15 - "applyEditing"
 Cohesion: 0.07
@@ -363,13 +375,13 @@ Nodes (40): addManualContextText(), applyEditing(), buildLocatorForLeaf(), canRe
 Cohesion: 0.08
 Nodes (29): allow, appMode, args, asJson, dealtFonts, fails, film, HEIGHT (+21 more)
 
-### Community 17 - "mountSvelteComponentVariant"
-Cohesion: 0.16
-Nodes (22): applyOriginalAttrsToSvelteAnchor(), commitAcceptedSvelteComponentToDom(), componentModuleCandidates(), describeMountFailure(), detectDevServerBase(), elementMatchesOriginalMarkup(), findInsertAnchorInDom(), findLiveElementForOriginalMarkup() (+14 more)
+### Community 17 - "injectSvelteComponentsFromManifest"
+Cohesion: 0.12
+Nodes (29): applyOriginalAttrsToSvelteAnchor(), commitAcceptedSvelteComponentToDom(), componentModuleCandidates(), describeMountFailure(), detectDevServerBase(), elementMatchesOriginalMarkup(), findLiveElementForOriginalMarkup(), findLiveElementForSvelteManifest() (+21 more)
 
 ### Community 18 - ".agents/skills/impeccable/reference/new-work.md"
 Cohesion: 0.06
-Nodes (29): Recommended Actions, Craft (deprecated alias), Apply, Live-mode signature params, Set the spatial thesis, Two isolated assessments, Verify, Visitor mode (+21 more)
+Nodes (29): Recommended Actions, Craft (deprecated alias), Impeccable Documenter, Input Contract, Output Contract, Workflow, Monorepo notes, Opting out of the boot check (+21 more)
 
 ### Community 19 - "Expo Animation Recipes"
 Cohesion: 0.06
@@ -377,7 +389,7 @@ Nodes (33): Bottom sheet you can drag to dismiss, Collapsing header on scroll, E
 
 ### Community 20 - ".agent/skills/impeccable/reference/new-work.md"
 Cohesion: 0.06
-Nodes (31): 1. Accessibility (VoiceOver / TalkBack), 2. Performance, 3. Appearance & Theming, 4. Platform Conformance (CRITICAL), 5. Adaptivity, Diagnostic Scan, Recommended Actions, Craft (deprecated alias) (+23 more)
+Nodes (28): Recommended Actions, Craft (deprecated alias), Monorepo notes, Opting out of the boot check, Step 1: Run the pass, Step 2: Act by severity, Step 3: Deprecated fields are binding, Step 4: Do not overclaim on truth drift (+20 more)
 
 ### Community 21 - "Animation Recipes"
 Cohesion: 0.06
@@ -404,15 +416,15 @@ Cohesion: 0.07
 Nodes (26): Aggressive Escalation Triggers, Guidelines, Initial Response, Operating Posture, Part 1 — Findings table (REQUIRED), Part 2 — Verdict (REQUIRED), Remedial Preference Hierarchy, Required Output Format (+18 more)
 
 ### Community 27 - "handleManualEditActivity"
-Cohesion: 0.17
-Nodes (26): clearStoredManualApplyState(), fetchPendingCount(), handleManualEditActivity(), hidePendingApplyDock(), manualApplyLoadingText(), manualApplyStateKey(), manualEditEventForCurrentPage(), numberOrNull() (+18 more)
+Cohesion: 0.19
+Nodes (24): clearStoredManualApplyState(), fetchPendingCount(), handleManualEditActivity(), hidePendingApplyDock(), manualApplyLoadingText(), manualApplyStateKey(), manualEditEventForCurrentPage(), numberOrNull() (+16 more)
 
 ### Community 28 - ".agent/skills/impeccable/SKILL.md"
-Cohesion: 0.07
-Nodes (23): Craft floor, Refuse, Verify, Extract Flow, Step 1: Discover the Design System, Step 2: Identify Patterns, Step 3: Plan Extraction, Step 4: Extract & Enrich (+15 more)
+Cohesion: 0.10
+Nodes (16): Craft floor, Refuse, Verify, Constraints, Failure modes, Flow, $impeccable hooks, Routing (+8 more)
 
 ### Community 29 - "app-draw.mjs"
-Cohesion: 0.11
+Cohesion: 0.12
 Nodes (22): argv, deal(), dealScreen(), dealShell(), dealStyle(), fontLink(), HERE, kebab() (+14 more)
 
 ### Community 30 - "What You Must Do When Invoked"
@@ -428,8 +440,8 @@ Cohesion: 0.08
 Nodes (25): Assess Adaptation Challenge, Breakpoints: Content-Driven, Content Adaptation, Desktop Adaptation (Mobile → Desktop), Detect Input Method, Not Just Screen Size, Email Adaptation (Web → Email), Implement Adaptations, Layout Adaptation Patterns (+17 more)
 
 ### Community 33 - "setLiveState"
-Cohesion: 0.09
-Nodes (65): applyEditing(), beginNewLiveConfiguration(), cancelEditing(), cancelEditingToPicking(), cancelInsertConfigure(), cleanup(), cleanupAcceptedSession(), clearAnnotations() (+57 more)
+Cohesion: 0.10
+Nodes (64): abortSvelteComponentInjection(), applyEditing(), beginNewLiveConfiguration(), cancelEditing(), cancelEditingToPicking(), cancelInsertConfigure(), cleanup(), cleanupAcceptedSession() (+56 more)
 
 ### Community 34 - "What You Must Do When Invoked"
 Cohesion: 0.08
@@ -443,17 +455,17 @@ Nodes (24): For /graphify add and --watch, For /graphify query, For the commit h
 Cohesion: 0.08
 Nodes (22): 1. Purpose & frequency, 2. Easing & duration, 3. Physicality & origin, 4. Interruptibility, 5. Performance, 6. Accessibility, 7. Cohesion & tokens, 8. Missed opportunities (+14 more)
 
-### Community 37 - "Responsive Design"
+### Community 37 - ".agent/skills/impeccable/reference/adapt.md"
 Cohesion: 0.08
-Nodes (25): Assess Adaptation Challenge, Breakpoints: Content-Driven, Content Adaptation, Desktop Adaptation (Mobile → Desktop), Detect Input Method, Not Just Screen Size, Email Adaptation (Web → Email), Implement Adaptations, Layout Adaptation Patterns (+17 more)
+Nodes (22): Assess Adaptation Challenge, Content Adaptation, Desktop Adaptation (Mobile → Desktop), Email Adaptation (Web → Email), Implement Adaptations, Layout Adaptation Techniques, Mobile Adaptation (Desktop → Mobile), Adaptation Strategies (+14 more)
 
 ### Community 38 - ".agent/skills/impeccable/reference/live.md"
 Cohesion: 0.08
-Nodes (22): Apply at system scale, Audit before choosing, Choose a strategy, Contrast and perception, Live-mode signature params, Verify, Visitor mode, Cleanup (+14 more)
+Nodes (22): Step 1: Parse the request, Step 2: Reuse the page, then start, Step 3: Generate, Step 4: Accept and close, Cleanup, Exit, First-time setup, Handle `accept` (+14 more)
 
 ### Community 39 - ".agents/skills/impeccable/reference/live.md"
 Cohesion: 0.08
-Nodes (22): Apply at system scale, Audit before choosing, Choose a strategy, Contrast and perception, Live-mode signature params, Verify, Visitor mode, Cleanup (+14 more)
+Nodes (22): Step 1: Parse the request, Step 2: Reuse the page, then start, Step 3: Generate, Step 4: Accept and close, Cleanup, Exit, First-time setup, Handle `accept` (+14 more)
 
 ### Community 40 - "handleManualEditActivity"
 Cohesion: 0.19
@@ -464,8 +476,8 @@ Cohesion: 0.09
 Nodes (22): Assess Onboarding Needs, Context Over Ceremony, Contextual Help, Design Onboarding Experiences, Documentation & Help, Empty State Design, Feature Discovery & Adoption, Guided Tours & Walkthroughs (+14 more)
 
 ### Community 42 - "createLiveBrowserDomHelpers"
-Cohesion: 0.14
-Nodes (18): createLiveBrowserDomHelpers(), activeElementDeep(), cloneWithoutChrome(), copyTextViaSelection(), cssId(), liveUiRoot(), makeFrozenAnchor(), own() (+10 more)
+Cohesion: 0.16
+Nodes (15): createLiveBrowserDomHelpers(), activeElementDeep(), cloneWithoutChrome(), copyTextViaSelection(), cssId(), liveUiRoot(), makeFrozenAnchor(), raiseHitModal() (+7 more)
 
 ### Community 43 - ".agents/skills/impeccable/reference/onboard.md"
 Cohesion: 0.09
@@ -492,8 +504,8 @@ Cohesion: 0.09
 Nodes (21): 10. Status bar color doesn't match, 11. Right in Chrome, wrong on phone, 1. Hover state stuck after tap, 2. Gray/blue flash on tap, 3. Layout has the wrong height, 4. Page zooms into the input, 5. Tap feels laggy, 6. Pull-to-refresh hijacks scroll (+13 more)
 
 ### Community 49 - "actOnAgentTarget"
-Cohesion: 0.26
-Nodes (18): actOnAgentTarget(), agentTargetBusyReason(), agentTargetOverlayGone(), agentTargetTaken(), claimAgentTarget(), claimAndActOnAgentTarget(), declineAgentTargetBusy(), declineAgentTargetUnresolvable() (+10 more)
+Cohesion: 0.22
+Nodes (20): actOnAgentTarget(), agentTargetBusyReason(), agentTargetOverlayGone(), agentTargetTaken(), claimAgentTarget(), claimAndActOnAgentTarget(), declineAgentTargetBusy(), declineAgentTargetUnresolvable() (+12 more)
 
 ### Community 50 - "6. Component Specifications & Micro-Interactions"
 Cohesion: 0.09
@@ -504,8 +516,8 @@ Cohesion: 0.10
 Nodes (20): Animate complex properties, Assess What "Extraordinary" Means Here, For data-heavy interfaces, For functional UI, For performance-critical UI, For visual/marketing surfaces, Implement with Discipline, Interact with the device (+12 more)
 
 ### Community 52 - ".agents/skills/impeccable/SKILL.md"
-Cohesion: 0.10
-Nodes (15): Before you finish, Scope is sovereign, The amplification, The skeleton test, Why it reads flat, Craft floor, Refuse, Verify (+7 more)
+Cohesion: 0.08
+Nodes (21): Before you finish, Scope is sovereign, The amplification, The skeleton test, Why it reads flat, Craft floor, Refuse, Verify (+13 more)
 
 ### Community 53 - "The Toolkit"
 Cohesion: 0.10
@@ -528,8 +540,8 @@ Cohesion: 0.19
 Nodes (17): createLiveBrowserSessionState(), clearHandled(), clearScrollY(), clearSession(), isHandled(), loadSession(), markHandled(), nextCheckpointRevision() (+9 more)
 
 ### Community 58 - "onAnnotDown"
-Cohesion: 0.22
-Nodes (16): beginEditPin(), buildAnnotationsForCapture(), buildPinElement(), cancelEditingPin(), finalizeEditingPin(), initAnnotOverlay(), isImeKeydown(), localCoords() (+8 more)
+Cohesion: 0.18
+Nodes (19): applyPlaceholderDimensions(), beginEditPin(), buildAnnotationsForCapture(), buildPinElement(), cancelEditingPin(), finalizeEditingPin(), initAnnotOverlay(), localCoords() (+11 more)
 
 ### Community 59 - "Glossary"
 Cohesion: 0.11
@@ -537,7 +549,7 @@ Nodes (18): Animation Vocabulary, Easing — how speed changes over an animation
 
 ### Community 60 - "BUNLO (बुन लो) — Production-Grade Artisanal Knitwear E-Commerce"
 Cohesion: 0.11
-Nodes (18): 1. Project Overview & Aesthetic Manifesto, 2. High-Level System Architecture, 3. Technology Stack & Key Libraries, 4. Repository & Project Structure, 5. Environment Variable Matrix, 6. Step-by-Step Local Development Setup, 7. Testing & Verification Commands, 8. Production Deployment Protocols (+10 more)
+Nodes (17): 1. Project Overview & Aesthetic Manifesto, 2. High-Level System Architecture, 3. Technology Stack & Key Libraries, 4. Repository & Project Structure, 5. Environment Variable Matrix, 6. Step-by-Step Local Development Setup, 7. Testing & Verification Commands, 8. Production Deployment Protocols (+9 more)
 
 ### Community 61 - "Animation Performance"
 Cohesion: 0.11
@@ -592,20 +604,20 @@ Cohesion: 0.13
 Nodes (14): 1. Accessibility (A11y), 2. Performance, 3. Theming, 4. Responsive Design, 5. Implementation Integrity (CRITICAL), Audit Health Score, Detailed Findings by Severity, Diagnostic Scan (+6 more)
 
 ### Community 74 - "captureElementToBlob"
-Cohesion: 0.10
-Nodes (25): averageRgb01(), captureAndEmit(), captureElementFromRenderedAncestor(), captureElementToBlob(), checkpointPayload(), compileShader(), cssColorToRgb01(), dominantRgb01() (+17 more)
+Cohesion: 0.13
+Nodes (19): averageRgb01(), captureChromeNodes(), captureElementFromRenderedAncestor(), captureElementToBlob(), compileShader(), cssColorToRgb01(), dominantRgb01(), findBackdropAncestor() (+11 more)
 
 ### Community 75 - "api/package.json"
-Cohesion: 0.11
-Nodes (17): @bunlo/shared, @supabase/supabase-js, @types/node, typescript, zod, main, name, private (+9 more)
+Cohesion: 0.07
+Nodes (26): @bunlo/shared, resend, @supabase/supabase-js, @types/node, typescript, vitest, zod, main (+18 more)
 
 ### Community 76 - ".agent/skills/impeccable/reference/optimize.md"
 Cohesion: 0.14
 Nodes (13): Animation Performance, Assess Performance Issues, Core Web Vitals Optimization, Cumulative Layout Shift (CLS < 0.1), Interaction to Next Paint (INP < 200ms), Largest Contentful Paint (LCP < 2.5s), Loading Performance, Network Optimization (+5 more)
 
 ### Community 77 - "New visual work"
-Cohesion: 0.07
-Nodes (25): Act on the receipt, Assemble and review, Plan and asset review, Plan, capture, serve, Core Rule, Decision Comps, Impeccable Asset Producer, Input Contract (+17 more)
+Cohesion: 0.14
+Nodes (14): 1. Decide what is already true, 2. Ask what will change the work, 3. Choose the right amount of invention, 4. Commit the world, 5. Record the decision, 6. Build with full commitment, 7. Inspect and finish, Both paths (+6 more)
 
 ### Community 78 - ".agents/skills/impeccable/reference/optimize.md"
 Cohesion: 0.14
@@ -613,7 +625,7 @@ Nodes (13): Animation Performance, Assess Performance Issues, Core Web Vitals Op
 
 ### Community 79 - "BUNLO (बुन लो) — System Architecture & Data Specification"
 Cohesion: 0.14
-Nodes (13): 1. System Overview & Architectural Paradigm, 2.1 Storefront Tier: Next.js 15 on Vercel, 2.2 Commerce Core: Express.js on Railway, 2.3 Data & Security Tier: Supabase PostgreSQL, 2. Component Tier Responsibilities, 3. Entity-Relationship (ER) Diagram & Data Models, 4.1 SQL Table Definitions (Excerpt), 4.2 Row Level Security (RLS) Policy Architecture (+5 more)
+Nodes (13): 1. System Overview & Architectural Paradigm, 2.1 Storefront & Presentation Tier: Next.js 15 on Vercel, 2.2 Commerce Core: Next.js App Router Route Handlers (`app/api/*`) on Vercel Serverless, 2.3 Data & Security Tier: Supabase PostgreSQL, 2. Component Tier Responsibilities, 3. Entity-Relationship (ER) Diagram & Data Models, 4.1 SQL Table Definitions (Excerpt), 4.2 Row Level Security (RLS) Policy Architecture (+5 more)
 
 ### Community 80 - "New visual work"
 Cohesion: 0.14
@@ -631,17 +643,17 @@ Nodes (15): buildSvelteExpressionTextMap(), buildSveltePropValuesFromLiveElement
 Cohesion: 0.15
 Nodes (11): Functions, Sonner API Reference, `toast()` options, `<Toaster />`, Initial Response, Picking the right call, Recipes, Setup (+3 more)
 
-### Community 85 - ".agent/skills/impeccable/reference/generate.md"
-Cohesion: 0.15
-Nodes (11): Step 1: Parse the request, Step 2: Reuse the page, then start, Step 3: Generate, Step 4: Accept and close, append-arrays, append-string, Config drift, Consent prompt (use this phrasing) (+3 more)
+### Community 85 - "CSP detection (first-time only)"
+Cohesion: 0.50
+Nodes (4): append-arrays, append-string, Consent prompt (use this phrasing), CSP detection (first-time only)
 
-### Community 86 - ".agents/skills/impeccable/reference/document.md"
-Cohesion: 0.08
-Nodes (23): Component translation rules, Narrative mapping, Pitfalls, Scan mode (approach C: auto-extract, then confirm descriptive language), Schema, Seed mode, Step 1: Find the design assets, Step 1: Route through new-work's workshop (+15 more)
-
-### Community 87 - ".agents/skills/impeccable/reference/generate.md"
+### Community 86 - "Scan mode (approach C: auto-extract, then confirm descriptive language)"
 Cohesion: 0.15
-Nodes (11): Step 1: Parse the request, Step 2: Reuse the page, then start, Step 3: Generate, Step 4: Accept and close, append-arrays, append-string, Config drift, Consent prompt (use this phrasing) (+3 more)
+Nodes (13): Component translation rules, Narrative mapping, Scan mode (approach C: auto-extract, then confirm descriptive language), Schema, Step 1: Find the design assets, Step 2: Auto-extract what can be auto-extracted, Step 2b: Stage the frontmatter, Step 3: Ask the user for qualitative language (+5 more)
+
+### Community 87 - "CSP detection (first-time only)"
+Cohesion: 0.50
+Nodes (4): append-arrays, append-string, Consent prompt (use this phrasing), CSP detection (first-time only)
 
 ### Community 88 - "Layout"
 Cohesion: 0.15
@@ -695,17 +707,17 @@ Nodes (11): 1. What a scene is, 2. Putting a scene on a page, 3. Filling it, 4. 
 Cohesion: 0.21
 Nodes (9): args, go(), only, outDir, problems, rel(), run(), sheet() (+1 more)
 
-### Community 101 - "1. Documentation & Architecture Manifests"
-Cohesion: 0.12
-Nodes (15): 1.1 `README.md`, 1.2 `PRD.md` (Product Requirements Document), 1.3 `DESIGN.md` (Design System & Visual Specification), 1.4 `ARCHITECTURE.md` (System Architecture & Data Specification), 1.5 `SECURITY.md` (66-Point Security Implementation Specification), 1.6 `.gitignore`, 1. Documentation & Architecture Manifests, 2.1 `skills-lock.json` (+7 more)
+### Community 101 - "BUNLO (बुन लो) — Living Codebase Encyclopedia (`Explanation.md`)"
+Cohesion: 0.11
+Nodes (18): 1.1 `README.md`, 1.2 `PRD.md` (Product Requirements Document), 1.3 `DESIGN.md` (Design System & Visual Specification), 1.4 `ARCHITECTURE.md` (System Architecture & Data Specification), 1.5 `SECURITY.md` (66-Point Security Implementation Specification), 1.6 `.gitignore`, 1. Documentation & Architecture Manifests, 2.1 `skills-lock.json` (+10 more)
 
 ### Community 102 - ".agent/skills/impeccable/reference/clarify.md"
 Cohesion: 0.18
 Nodes (10): Actions and navigation, Audit the language, Errors and permissions, Forms, Help and instructional text, Loading, empty, and success states, Rewrite by function, Set the message hierarchy (+2 more)
 
-### Community 103 - ".agent/skills/impeccable/reference/document.md"
-Cohesion: 0.18
-Nodes (10): Pitfalls, Seed mode, Step 1: Route through new-work's workshop, Step 2: Write seed DESIGN.md, Step 3: Confirm, Style guidelines, The frontmatter: token schema, The markdown body: eight sections (canonical order) (+2 more)
+### Community 103 - "7. Unified Vercel Full-Stack Architecture, Serverless Route Handlers & Security Controls"
+Cohesion: 0.17
+Nodes (12): RateLimitResult, 7.11 `apps/web/app/api/checkout/verify/route.ts`, 7.12 `apps/web/app/api/webhooks/razorpay/route.ts`, 7.13 `apps/web/tests/routeHandlers.test.ts`, 7.1 `apps/web/lib/server/env.ts`, 7.4 `apps/web/lib/server/resend.ts`, 7.5 `apps/web/lib/server/rateLimit.ts`, 7.6 `apps/web/middleware.ts` (+4 more)
 
 ### Community 104 - ".agent/skills/impeccable/reference/polish.md"
 Cohesion: 0.18
@@ -844,8 +856,8 @@ Cohesion: 0.22
 Nodes (9): Color, Components, Layout, Motion, Operate mode depth (and Read notes), Product constraints, Product permissions, The product slop test (+1 more)
 
 ### Community 138 - "app.ts"
-Cohesion: 0.15
-Nodes (15): checkoutRateLimiter, corsMiddleware, errorHandler(), generalRateLimiter, helmetMiddleware, requestContextMiddleware(), createCheckoutSession(), router (+7 more)
+Cohesion: 0.13
+Nodes (18): checkoutRateLimiter, corsMiddleware, errorHandler(), generalRateLimiter, helmetMiddleware, requestContextMiddleware(), createCheckoutSession(), router (+10 more)
 
 ### Community 139 - ".agent/skills/impeccable/reference/bolder.md"
 Cohesion: 0.33
@@ -855,9 +867,9 @@ Nodes (5): Before you finish, Scope is sovereign, The amplification, The skeleto
 Cohesion: 0.25
 Nodes (8): Animate enter states with @starting-style, Buttons must feel responsive, Component Building Principles, Make popovers origin-aware, Never animate from scale(0), Tooltips: skip delay on subsequent hovers, Use blur to mask imperfect transitions, Use CSS transitions over keyframes for interruptible UI
 
-### Community 141 - "supabase.ts"
-Cohesion: 0.24
-Nodes (8): env, envSchema, parsed, emailService, db, logger, dotenv, stripe
+### Community 141 - "services/supabase.ts"
+Cohesion: 0.15
+Nodes (9): env, envSchema, parsed, server, emailService, stripeService, db, logger (+1 more)
 
 ### Community 142 - "Android platform"
 Cohesion: 0.25
@@ -867,9 +879,9 @@ Nodes (8): Android platform, Color & theming, Components & motion, Layout & stru
 Cohesion: 0.25
 Nodes (8): 1. Impatient Power User: "Alex", 2. Confused First-Timer: "Jordan", 3. Accessibility-Dependent User: "Sam", 4. Deliberate Stress Tester: "Riley", 5. Distracted Mobile User: "Casey", Persona-Based Design Testing, Project-Specific Personas, Selecting Personas
 
-### Community 144 - ".agents/skills/impeccable/reference/doctor.md"
-Cohesion: 0.25
-Nodes (7): Monorepo notes, Opting out of the boot check, Step 1: Run the pass, Step 2: Act by severity, Step 3: Deprecated fields are binding, Step 4: Do not overclaim on truth drift, What this owns, and what it does not
+### Community 144 - ".agent/skills/impeccable/reference/document.md"
+Cohesion: 0.18
+Nodes (10): Pitfalls, Seed mode, Step 1: Route through new-work's workshop, Step 2: Write seed DESIGN.md, Step 3: Confirm, Style guidelines, The frontmatter: token schema, The markdown body: eight sections (canonical order) (+2 more)
 
 ### Community 145 - "Extract Flow"
 Cohesion: 0.25
@@ -987,21 +999,21 @@ Nodes (6): 9.1 Type, 9.2 Colour on light screens, 9.3 Colour on dark screens, 9.
 Cohesion: 0.33
 Nodes (5): For /graphify explain, For /graphify path, graphify reference: query, path, explain, Step 0 — Constrained query expansion (REQUIRED before traversal), Step 1 — Traversal
 
-### Community 174 - "Read"
-Cohesion: 0.50
-Nodes (3): Comps, Directions, Read
+### Community 174 - "Impeccable Asset Producer"
+Cohesion: 0.15
+Nodes (11): Act on the receipt, Assemble and review, Plan and asset review, Plan, capture, serve, Core Rule, Decision Comps, Impeccable Asset Producer, Input Contract (+3 more)
 
 ### Community 175 - "Section E: Payments, Webhooks, Business Logic & Concurrency"
 Cohesion: 0.33
 Nodes (6): 41. Frontend Payment Checks Fallacy, 42. Unsigned Webhooks & Client Verification, 43. Webhook Replay Attacks, 44. Business Logic Abuse, 45. Race Conditions & Double-Spend, Section E: Payments, Webhooks, Business Logic & Concurrency
 
-### Community 176 - "3. Shared Domain Package (`packages/shared`)"
-Cohesion: 0.67
-Nodes (3): 3.2 `packages/shared/src/schemas/index.ts`, 3.3 `packages/shared/src/constants/products.ts`, 3. Shared Domain Package (`packages/shared`)
+### Community 176 - ".agents/skills/impeccable/reference/document.md"
+Cohesion: 0.18
+Nodes (10): Pitfalls, Seed mode, Step 1: Route through new-work's workshop, Step 2: Write seed DESIGN.md, Step 3: Confirm, Style guidelines, The frontmatter: token schema, The markdown body: eight sections (canonical order) (+2 more)
 
-### Community 177 - ".agent/skills/impeccable/reference/adapt.native.md"
-Cohesion: 0.25
-Nodes (7): Adaptation Strategies, Assess Adaptation Challenge, Implement & Verify, Orientation & foldables, Phone → Tablet (iPad / large screens), Platform → platform (iOS ↔ Android), Web → native (porting a website or web app)
+### Community 177 - "Responsive Design"
+Cohesion: 0.20
+Nodes (10): Breakpoints: Content-Driven, Detect Input Method, Not Just Screen Size, Layout Adaptation Patterns, Mobile-First: Write It Right, Picture Element for Art Direction, Responsive Design, Responsive Images: Get It Right, Safe Areas: Handle the Notch (+2 more)
 
 ### Community 178 - "CSS Transform Mastery"
 Cohesion: 0.40
@@ -1015,9 +1027,9 @@ Nodes (5): Asymmetric enter/exit timing, Cohesion matters, Review your work the 
 Cohesion: 0.40
 Nodes (5): Interruptibility advantage, Spring Animations, Spring-based mouse interactions, Spring configuration, When to use springs
 
-### Community 181 - "Impeccable Documenter"
-Cohesion: 0.40
-Nodes (4): Impeccable Documenter, Input Contract, Output Contract, Workflow
+### Community 181 - ".agent/skills/impeccable/reference/colorize.md"
+Cohesion: 0.25
+Nodes (7): Apply at system scale, Audit before choosing, Choose a strategy, Contrast and perception, Live-mode signature params, Verify, Visitor mode
 
 ### Community 182 - "kinds"
 Cohesion: 0.40
@@ -1079,9 +1091,9 @@ Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphif
 Cohesion: 0.50
 Nodes (4): Heuristics Scoring Guide, Issue Severity (P0–P3), Reference Material, Score Summary
 
-### Community 198 - "layout.tsx"
-Cohesion: 0.19
-Nodes (13): ibmPlexMono, metadata, plusJakartaSans, RootLayout(), Footer(), ToastContainer(), CartProvider(), ToastContext (+5 more)
+### Community 198 - ".agents/skills/impeccable/reference/colorize.md"
+Cohesion: 0.25
+Nodes (7): Apply at system scale, Audit before choosing, Choose a strategy, Contrast and perception, Live-mode signature params, Verify, Visitor mode
 
 ### Community 199 - "builder"
 Cohesion: 0.50
@@ -1153,31 +1165,31 @@ Nodes (4): Heuristics Scoring Guide, Issue Severity (P0–P3), Reference Materia
 
 ### Community 229 - "web/package.json"
 Cohesion: 0.10
-Nodes (18): @bunlo/shared, @supabase/supabase-js, @types/node, typescript, name, private, type, version (+10 more)
+Nodes (19): @bunlo/shared, resend, @supabase/supabase-js, @types/node, typescript, vitest, zod, name (+11 more)
 
 ### Community 230 - "shared/package.json"
 Cohesion: 0.12
 Nodes (16): dependencies, zod, devDependencies, typescript, typescript, zod, main, name (+8 more)
 
 ### Community 231 - "page.tsx"
-Cohesion: 0.26
-Nodes (12): CheckoutFeedbackWatcher(), HomePage(), CartDrawer(), CollectionGrid(), Header(), HeaderProps, NavigationOverlay(), NavigationOverlayProps (+4 more)
+Cohesion: 0.10
+Nodes (32): ibmPlexMono, metadata, plusJakartaSans, RootLayout(), CheckoutFeedbackWatcher(), HomePage(), CartDrawer(), CartDrawerProps (+24 more)
 
 ### Community 232 - "types/index.ts"
-Cohesion: 0.20
-Nodes (15): 3.1 `packages/shared/src/types/index.ts`, ApiResponse, CartLineItem, CartState, CreateCheckoutSessionRequest, CreateCheckoutSessionResponse, Order, OrderAddress (+7 more)
+Cohesion: 0.16
+Nodes (18): 3.1 `packages/shared/src/types/index.ts`, ApiResponse, CartLineItem, CartState, CreateCheckoutSessionRequest, CreateCheckoutSessionResponse, CreateRazorpayOrderRequest, CreateRazorpayOrderResponse (+10 more)
 
 ### Community 233 - "compilerOptions"
 Cohesion: 0.13
 Nodes (14): compilerOptions, declaration, declarationMap, esModuleInterop, forceConsistentCasingInFileNames, module, moduleResolution, outDir (+6 more)
 
-### Community 234 - "useCart.tsx"
-Cohesion: 0.23
-Nodes (6): CartDrawerProps, CollectionGridProps, ProductDetailModalProps, CartContext, CartContextType, next
+### Community 234 - "routeHandlers.test.ts"
+Cohesion: 0.12
+Nodes (22): POST(), POST(), GET(), GET(), GET(), RouteParams, POST(), parsed (+14 more)
 
 ### Community 235 - "6. Frontend Storefront Application (`apps/web/`)"
-Cohesion: 0.13
-Nodes (15): 6.10 `apps/web/components/ProductDetailModal.tsx`, 6.11 `apps/web/components/CartDrawer.tsx`, 6.12 `apps/web/components/OurWoolSection.tsx`, 6.13 `apps/web/components/Footer.tsx`, 6.1 `apps/web/package.json`, 6.2 `apps/web/app/globals.css`, 6.2 `apps/web/next.config.mjs`, 6.3 `apps/web/hooks/useScrollProgress.ts` (+7 more)
+Cohesion: 0.12
+Nodes (16): 6.10 `apps/web/components/ProductDetailModal.tsx`, 6.11 `apps/web/components/CartDrawer.tsx`, 6.12 `apps/web/components/OurWoolSection.tsx`, 6.13 `apps/web/components/Footer.tsx`, 6.15 `apps/web/public/images/tuto.jpeg`, 6.1 `apps/web/package.json`, 6.2 `apps/web/app/globals.css`, 6.2 `apps/web/next.config.mjs` (+8 more)
 
 ### Community 236 - "dependencies"
 Cohesion: 0.15
@@ -1188,84 +1200,96 @@ Cohesion: 0.17
 Nodes (11): compilerOptions, esModuleInterop, forceConsistentCasingInFileNames, module, moduleResolution, outDir, rootDir, skipLibCheck (+3 more)
 
 ### Community 238 - "schemas/index.ts"
-Cohesion: 0.17
-Nodes (8): HERO_PERIMETER_PHOTOS, HeroPhoto, INITIAL_PRODUCTS, checkoutItemSchema, contactMessageSchema, createCheckoutSessionSchema, orderAddressSchema, productQuerySchema
+Cohesion: 0.14
+Nodes (10): HERO_PERIMETER_PHOTOS, HeroPhoto, INITIAL_PRODUCTS, checkoutItemSchema, contactMessageSchema, createCheckoutSessionSchema, createRazorpayOrderSchema, orderAddressSchema (+2 more)
 
 ### Community 239 - "compilerOptions"
 Cohesion: 0.17
 Nodes (11): compilerOptions, declaration, declarationMap, esModuleInterop, forceConsistentCasingInFileNames, module, moduleResolution, skipLibCheck (+3 more)
 
-### Community 240 - ".agent/skills/impeccable/reference/doctor.md"
+### Community 241 - "Extract Flow"
 Cohesion: 0.25
-Nodes (7): Monorepo notes, Opting out of the boot check, Step 1: Run the pass, Step 2: Act by severity, Step 3: Deprecated fields are binding, Step 4: Do not overclaim on truth drift, What this owns, and what it does not
+Nodes (7): Extract Flow, Step 1: Discover the Design System, Step 2: Identify Patterns, Step 3: Plan Extraction, Step 4: Extract & Enrich, Step 5: Migrate, Step 6: Document
 
 ### Community 243 - "5. Backend API Service (`apps/api/`)"
-Cohesion: 0.20
-Nodes (10): 5.10 `apps/api/tests/security.test.ts`, 5.1 `apps/api/src/config/env.ts`, 5.2 `apps/api/src/utils/logger.ts`, 5.3 `apps/api/src/services/supabase.ts`, 5.4 `apps/api/src/services/razorpay.ts`, 5.5 `apps/api/src/services/resend.ts`, 5.6 `apps/api/src/middleware/security.ts`, 5.7 `apps/api/src/modules/checkout/checkoutController.ts` & `checkoutRoutes.ts` (+2 more)
+Cohesion: 0.18
+Nodes (11): 5.10 `apps/api/tests/security.test.ts`, 5.1 `apps/api/src/config/env.ts`, 5.2 `apps/api/src/utils/logger.ts`, 5.3 `apps/api/src/services/supabase.ts`, 5.4 `apps/api/src/services/razorpay.ts`, 5.5 `apps/api/src/services/resend.ts`, 5.6 `apps/api/src/middleware/security.ts`, 5.7 `apps/api/src/modules/checkout/checkoutController.ts` & `checkoutRoutes.ts` (+3 more)
 
 ### Community 244 - "devDependencies"
 Cohesion: 0.22
 Nodes (9): devDependencies, supertest, tsx, @types/cors, @types/express, @types/node, @types/supertest, typescript (+1 more)
 
 ### Community 245 - "dependencies"
-Cohesion: 0.20
-Nodes (10): dependencies, @bunlo/shared, clsx, lucide-react, next, react, react-dom, @supabase/ssr (+2 more)
+Cohesion: 0.14
+Nodes (14): dependencies, @bunlo/shared, clsx, lucide-react, next, razorpay, react, react-dom (+6 more)
 
 ### Community 246 - "devDependencies"
-Cohesion: 0.25
-Nodes (8): devDependencies, autoprefixer, postcss, tailwindcss, @types/node, @types/react, @types/react-dom, typescript
+Cohesion: 0.22
+Nodes (9): devDependencies, autoprefixer, postcss, tailwindcss, @types/node, @types/react, @types/react-dom, typescript (+1 more)
 
-### Community 247 - "scripts"
-Cohesion: 0.29
-Nodes (7): scripts, build, dev, start, test, test:security, typecheck
+### Community 247 - "Diagnostic Scan"
+Cohesion: 0.33
+Nodes (6): 1. Accessibility (VoiceOver / TalkBack), 2. Performance, 3. Appearance & Theming, 4. Platform Conformance (CRITICAL), 5. Adaptivity, Diagnostic Scan
 
-### Community 249 - "react"
-Cohesion: 0.43
-Nodes (4): HeroRadialDispersion(), HeroRadialDispersionProps, useScrollProgress(), react
+### Community 248 - "Operate"
+Cohesion: 0.50
+Nodes (3): Comps, Directions, Operate
+
+### Community 249 - "HeroRadialDispersion.tsx"
+Cohesion: 0.47
+Nodes (3): HeroRadialDispersion(), HeroRadialDispersionProps, useScrollProgress()
 
 ### Community 250 - "Visualize: Direction Comps & Asset Production"
 Cohesion: 0.33
 Nodes (5): After approval: the comp becomes a spec, Generate three compositional options, One approval point, Plates and provenance, Visualize: Direction Comps & Asset Production
 
-### Community 251 - "$impeccable hooks"
-Cohesion: 0.33
-Nodes (6): Constraints, Failure modes, Flow, $impeccable hooks, Routing, Triage findings
-
-### Community 252 - "productController.ts"
-Cohesion: 0.47
-Nodes (3): getProductBySlug(), getProducts(), router
+### Community 251 - "Persuade and Experience"
+Cohesion: 0.50
+Nodes (3): Comps, Directions, Persuade and Experience
 
 ### Community 253 - "scripts"
+Cohesion: 0.25
+Nodes (8): scripts, build, dev, lint, start, test, test:security, typecheck
+
+### Community 254 - "Visualize: Direction Comps & Asset Production"
 Cohesion: 0.33
-Nodes (6): scripts, build, dev, lint, start, typecheck
+Nodes (5): After approval: the comp becomes a spec, Generate three compositional options, One approval point, Plates and provenance, Visualize: Direction Comps & Asset Production
 
 ### Community 255 - "Region map"
 Cohesion: 0.40
 Nodes (4): Containment, Painted material, Region map, What varies independently
 
-### Community 256 - "api/src/index.ts"
-Cohesion: 0.25
-Nodes (4): app, server, supertest, vitest
+### Community 258 - "Impeccable Documenter"
+Cohesion: 0.40
+Nodes (4): Impeccable Documenter, Input Contract, Output Contract, Workflow
+
+### Community 259 - "enableInlineEdit"
+Cohesion: 0.40
+Nodes (5): collectEditableTextRows(), visit(), enableInlineEdit(), onInlineInput(), wrapMixedContentTextNodes()
+
+### Community 262 - "Operate"
+Cohesion: 0.50
+Nodes (3): Comps, Directions, Operate
 
 ## Knowledge Gaps
-- **1899 isolated node(s):** `version`, `about`, `styles`, `shells`, `patterns` (+1894 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2042 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **18 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **1932 isolated node(s):** `version`, `about`, `styles`, `shells`, `patterns` (+1927 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2089 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **22 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `el()` connect `el` to `.agents/skills/impeccable/scripts/live-browser.js`, `connectSSE`, `initGlobalBar`, `.agents/skills/impeccable/scripts/modern-screenshot.umd.js`, `initPageChat`?**
-  _High betweenness centrality (0.005) - this node is a cross-community bridge._
+- **Why does `middleware()` connect `routeHandlers.test.ts` to `CSP detection (first-time only)`, `CSP detection (first-time only)`?**
+  _High betweenness centrality (0.102) - this node is a cross-community bridge._
+- **Why does `CSP detection (first-time only)` connect `CSP detection (first-time only)` to `routeHandlers.test.ts`, `.agent/skills/impeccable/reference/live.md`?**
+  _High betweenness centrality (0.064) - this node is a cross-community bridge._
+- **Why does `CSP detection (first-time only)` connect `CSP detection (first-time only)` to `routeHandlers.test.ts`, `.agents/skills/impeccable/reference/live.md`?**
+  _High betweenness centrality (0.061) - this node is a cross-community bridge._
 - **What connects `version`, `about`, `styles` to the rest of the system?**
-  _1899 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _1932 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `.agents/skills/impeccable/scripts/live-browser.js` be split into smaller, more focused modules?**
   _Cohesion score 0.024168530409061396 - nodes in this community are weakly interconnected._
 - **Should `.agent/skills/impeccable/scripts/live-browser.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.02723535457348407 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.02805755395683453 - nodes in this community are weakly interconnected._
 - **Should `connectSSE` be split into smaller, more focused modules?**
   _Cohesion score 0.057692307692307696 - nodes in this community are weakly interconnected._
-- **Should `connectSSE` be split into smaller, more focused modules?**
-  _Cohesion score 0.052850877192982454 - nodes in this community are weakly interconnected._
-- **Should `assets.mjs` be split into smaller, more focused modules?**
-  _Cohesion score 0.06648426812585499 - nodes in this community are weakly interconnected._

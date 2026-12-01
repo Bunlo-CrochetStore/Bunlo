@@ -60,9 +60,9 @@ export const HERO_PERIMETER_PHOTOS: HeroPhoto[] = [
   },
   {
     id: 'hero-8',
-    title: 'Hand-Knitted Nordic Mittens',
-    url: 'https://images.unsplash.com/photo-1607344645866-009c320c5ab8?auto=format&fit=crop&w=800&q=80',
-    alt: 'Fleece-lined wool mittens held in mountain snow',
+    title: 'Hand-Crocheted Rose Tote Bag',
+    url: '/images/tuto.jpeg',
+    alt: 'Charcoal hand-crocheted tote bag with pink crochet rose',
     angleIndex: 7,
   },
   {

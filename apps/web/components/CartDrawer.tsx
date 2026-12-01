@@ -12,8 +12,22 @@ interface CartDrawerProps {
   onClose: () => void;
 }
 
+const loadRazorpayScript = (): Promise<boolean> => {
+  return new Promise((resolve) => {
+    if (typeof window === 'undefined') return resolve(false);
+    if ((window as any).Razorpay) return resolve(true);
+
+    const script = document.createElement('script');
+    script.src = 'https://checkout.razorpay.com/v1/checkout.js';
+    script.async = true;
+    script.onload = () => resolve(true);
+    script.onerror = () => resolve(false);
+    document.body.appendChild(script);
+  });
+};
+
 export const CartDrawer: React.FC<CartDrawerProps> = ({ isOpen, onClose }) => {
-  const { items, totalItemsCount, subtotalCents, updateQuantity, removeItem } = useCart();
+  const { items, totalItemsCount, subtotalCents, updateQuantity, removeItem, clearCart } = useCart();
   const { showToast } = useToast();
   const [isCheckingOut, setIsCheckingOut] = useState(false);
 
@@ -46,8 +60,14 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({ isOpen, onClose }) => {
 
     setIsCheckingOut(true);
     try {
-      const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000';
-      const response = await fetch(`${apiUrl}/api/checkout/session`, {
+      // 1. Dynamically mount Razorpay Checkout SDK
+      const isLoaded = await loadRazorpayScript();
+      if (!isLoaded) {
+        throw new Error('Failed to load secure Razorpay gateway. Please check your network connection.');
+      }
+
+      // 2. Initiate order creation on Next.js backend (canonical pricing & atomic stock reservation)
+      const response = await fetch('/api/checkout/create-order', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -57,26 +77,80 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({ isOpen, onClose }) => {
             variantId: item.variantId,
             quantity: item.quantity,
           })),
-          successUrl: `${window.location.origin}/?checkout=success&session_id={CHECKOUT_SESSION_ID}`,
-          cancelUrl: `${window.location.origin}/?checkout=cancelled`,
         }),
       });
 
       if (!response.ok) {
         const errorData = await response.json().catch(() => ({}));
-        throw new Error(errorData.error?.message || 'Failed to initiate checkout session');
+        throw new Error(errorData.error || 'Failed to initiate checkout order');
       }
 
-      const data = await response.json();
-      if (data.data?.url) {
-        window.location.href = data.data.url;
-      } else {
-        throw new Error('No checkout URL received');
+      const { data } = await response.json();
+      if (!data || !data.razorpayOrderId) {
+        throw new Error('Invalid order response received from server');
       }
+
+      // 3. Launch Razorpay Standard Checkout modal
+      const options = {
+        key: data.keyId,
+        amount: data.amount,
+        currency: data.currency || 'INR',
+        name: 'BUNLO (बुन लो)',
+        description: 'Artisanal Handmade Knitwear & Wool Accessories',
+        order_id: data.razorpayOrderId,
+        theme: {
+          color: '#E84A27',
+        },
+        modal: {
+          ondismiss: () => {
+            setIsCheckingOut(false);
+          },
+        },
+        handler: async (paymentResponse: {
+          razorpay_payment_id: string;
+          razorpay_order_id: string;
+          razorpay_signature: string;
+        }) => {
+          try {
+            // 4. Synchronous HMAC verification against server
+            const verifyRes = await fetch('/api/checkout/verify', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+              },
+              body: JSON.stringify({
+                razorpay_order_id: paymentResponse.razorpay_order_id,
+                razorpay_payment_id: paymentResponse.razorpay_payment_id,
+                razorpay_signature: paymentResponse.razorpay_signature,
+              }),
+            });
+
+            if (!verifyRes.ok) {
+              const err = await verifyRes.json().catch(() => ({}));
+              throw new Error(err.error || 'Payment verification failed');
+            }
+
+            const verifyData = await verifyRes.json();
+            clearCart();
+            onClose();
+            showToast(
+              'Order Confirmed',
+              `Payment verified! Order #${verifyData.data?.orderNumber || data.orderNumber} is being prepared by our knitters.`
+            );
+          } catch (verifyErr: unknown) {
+            const msg = verifyErr instanceof Error ? verifyErr.message : 'Verification failed';
+            showToast('Verification Notice', msg);
+          } finally {
+            setIsCheckingOut(false);
+          }
+        },
+      };
+
+      const razorpayInstance = new (window as any).Razorpay(options);
+      razorpayInstance.open();
     } catch (err: unknown) {
       const message = err instanceof Error ? err.message : 'Checkout unavailable';
       showToast('Checkout notice', message);
-    } finally {
       setIsCheckingOut(false);
     }
   };
@@ -240,7 +314,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({ isOpen, onClose }) => {
               </div>
 
               <p className="font-mono text-[10px] text-neutral-400 text-center">
-                Taxes and duties calculated at Stripe checkout.
+                Secure 256-bit encrypted checkout powered by Razorpay.
               </p>
 
               <button
@@ -252,10 +326,10 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({ isOpen, onClose }) => {
                 {isCheckingOut ? (
                   <>
                     <Loader2 className="w-4 h-4 animate-spin" />
-                    CONNECTING TO STRIPE...
+                    CONNECTING TO RAZORPAY...
                   </>
                 ) : (
-                  'CHECKOUT WITH STRIPE'
+                  'CHECKOUT WITH RAZORPAY'
                 )}
               </button>
             </div>

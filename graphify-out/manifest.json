@@ -1428,9 +1428,9 @@
     "semantic_hash": ""
   },
   "ARCHITECTURE.md": {
-    "mtime": 1793208338.9350383,
-    "seen": 1793208568.470158,
-    "ast_hash": "c580a1bb02a8b8e29e0a264148107574",
+    "mtime": 1793457337.6868186,
+    "seen": 1793457760.8002298,
+    "ast_hash": "0268af9236fde3e6d441e497893b1273",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -1446,27 +1446,27 @@
     "semantic_hash": ""
   },
   "Explanation.md": {
-    "mtime": 1793203490.494082,
-    "seen": 1793208568.4705904,
-    "ast_hash": "f91c02b89f96c38c53dd176689278141",
+    "mtime": 1796141599.200988,
+    "seen": 1796141635.042927,
+    "ast_hash": "23f3269d2f92a6f992ed96bb0bbbb0d1",
     "semantic_hash": ""
   },
   "PRD.md": {
-    "mtime": 1793208485.712107,
-    "seen": 1793208568.470593,
-    "ast_hash": "9083a8648377febf094e6a3a3ccac43e",
+    "mtime": 1793457665.0021436,
+    "seen": 1793457760.8006406,
+    "ast_hash": "ce2603daf041c792dfe596343d28755b",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1793208244.87591,
-    "seen": 1793208568.4705954,
-    "ast_hash": "a21bd178c33be046eb546f394772c89a",
+    "mtime": 1793457537.2320087,
+    "seen": 1793457760.8006423,
+    "ast_hash": "4beb1288fdfa0a81c5b295b910f5a888",
     "semantic_hash": ""
   },
   "SECURITY.md": {
-    "mtime": 1793121841.6572483,
-    "seen": 1793122137.5616484,
-    "ast_hash": "33924d46cc61a6aa64d8f1fab67b7554",
+    "mtime": 1793457390.4695923,
+    "seen": 1793457760.8006444,
+    "ast_hash": "ef5cd83108ac04995899782d51c5a833",
     "semantic_hash": ""
   },
   "apps/api/package.json": {
@@ -1584,15 +1584,15 @@
     "semantic_hash": ""
   },
   "apps/web/app/page.tsx": {
-    "mtime": 1793007346.1621394,
-    "seen": 1793009592.744619,
-    "ast_hash": "a25ff5e9859d7c98c015aa473ccf20eb",
+    "mtime": 1793456145.7021296,
+    "seen": 1793457760.7483582,
+    "ast_hash": "d30ed3ae125a69b5e294674a60c0dbb2",
     "semantic_hash": ""
   },
   "apps/web/components/CartDrawer.tsx": {
-    "mtime": 1793007617.8727853,
-    "seen": 1793009592.74462,
-    "ast_hash": "437e7cc4f43a629948f8c5abe9eb9a19",
+    "mtime": 1793456126.503425,
+    "seen": 1793457760.7483604,
+    "ast_hash": "800dfea246db11430522a90a840f2848",
     "semantic_hash": ""
   },
   "apps/web/components/CollectionGrid.tsx": {
@@ -1614,9 +1614,9 @@
     "semantic_hash": ""
   },
   "apps/web/components/HeroRadialDispersion.tsx": {
-    "mtime": 1793007092.5856726,
-    "seen": 1793009592.7446263,
-    "ast_hash": "144166536cb2fc2bc1c550861fb2ccea",
+    "mtime": 1796140385.8263643,
+    "seen": 1796141634.9171133,
+    "ast_hash": "55d4a75f7c1d515e87afd8c65c24e239",
     "semantic_hash": ""
   },
   "apps/web/components/NavigationOverlay.tsx": {
@@ -1668,9 +1668,9 @@
     "semantic_hash": ""
   },
   "apps/web/package.json": {
-    "mtime": 1793030510.6359377,
-    "seen": 1793030830.8448427,
-    "ast_hash": "c8016feed155db68072b707fbc1262f2",
+    "mtime": 1793456331.582105,
+    "seen": 1793457760.7509716,
+    "ast_hash": "1e5d27ad9e14ad430aa4c8e0b861e323",
     "semantic_hash": ""
   },
   "apps/web/postcss.config.mjs": {
@@ -1692,9 +1692,9 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1793002814.0262773,
-    "seen": 1793009592.7446458,
-    "ast_hash": "a4d97d9a60e0a63c9d6f30d26f1f0564",
+    "mtime": 1793456913.6981237,
+    "seen": 1793457760.751704,
+    "ast_hash": "ed58f41c4253f7941a270957349c1c4d",
     "semantic_hash": ""
   },
   "packages/shared/package.json": {
@@ -1704,9 +1704,9 @@
     "semantic_hash": ""
   },
   "packages/shared/src/constants/products.ts": {
-    "mtime": 1793028644.0522172,
-    "seen": 1793029207.6897051,
-    "ast_hash": "bd14b99981fa3895b72d6b8a9936aba9",
+    "mtime": 1796141516.3441396,
+    "seen": 1796141634.9271333,
+    "ast_hash": "65dac8fe16dadd25e56adcfc0a01b53a",
     "semantic_hash": ""
   },
   "packages/shared/src/index.ts": {
@@ -1716,15 +1716,15 @@
     "semantic_hash": ""
   },
   "packages/shared/src/schemas/index.ts": {
-    "mtime": 1793003034.4009638,
-    "seen": 1793009592.744651,
-    "ast_hash": "51c185c10cf86c29ac4dff033f79168e",
+    "mtime": 1793455560.2738783,
+    "seen": 1793457760.752494,
+    "ast_hash": "d151f3f35119c6dabfad3ae64c386047",
     "semantic_hash": ""
   },
   "packages/shared/src/types/index.ts": {
-    "mtime": 1793002968.184858,
-    "seen": 1793009592.744652,
-    "ast_hash": "9ed3d9196dd7e0a704da283da8f6c9c8",
+    "mtime": 1793455697.7517407,
+    "seen": 1793457760.7524965,
+    "ast_hash": "690ee0fea485a6450ebb5dcbb645aec2",
     "semantic_hash": ""
   },
   "packages/shared/tsconfig.json": {
@@ -1737,6 +1737,96 @@
     "mtime": 1793002821.8456507,
     "seen": 1793009592.7448716,
     "ast_hash": "1ba6b88b1afe512422c1de1f767145e7",
+    "semantic_hash": ""
+  },
+  "apps/web/app/api/checkout/create-order/route.ts": {
+    "mtime": 1793455932.7682908,
+    "seen": 1793457760.7481077,
+    "ast_hash": "0b5553d4c728a34dc3ab099ccd4debd0",
+    "semantic_hash": ""
+  },
+  "apps/web/app/api/checkout/verify/route.ts": {
+    "mtime": 1793455947.1945782,
+    "seen": 1793457760.7481112,
+    "ast_hash": "8f78bda5dbe57d84f63d4d9c7ee4189b",
+    "semantic_hash": ""
+  },
+  "apps/web/app/api/health/route.ts": {
+    "mtime": 1793455885.2562752,
+    "seen": 1793457760.7481134,
+    "ast_hash": "1e0d4193d15b118d692dd9c8f36c9dda",
+    "semantic_hash": ""
+  },
+  "apps/web/app/api/products/[slug]/route.ts": {
+    "mtime": 1793455913.775421,
+    "seen": 1793457760.7481155,
+    "ast_hash": "a97297c64509b2abd6064115a0ea49a5",
+    "semantic_hash": ""
+  },
+  "apps/web/app/api/products/route.ts": {
+    "mtime": 1793455903.0845718,
+    "seen": 1793457760.748117,
+    "ast_hash": "d677f98fb5d5d91e06f114105c573b37",
+    "semantic_hash": ""
+  },
+  "apps/web/app/api/webhooks/razorpay/route.ts": {
+    "mtime": 1793455961.5345206,
+    "seen": 1793457760.7481189,
+    "ast_hash": "11cb353827c4f3435576caab96606a49",
+    "semantic_hash": ""
+  },
+  "apps/web/lib/server/env.ts": {
+    "mtime": 1793455767.1855044,
+    "seen": 1793457760.7507448,
+    "ast_hash": "d34722f1e467ab2a4c07f87fc5ce18a6",
+    "semantic_hash": ""
+  },
+  "apps/web/lib/server/rateLimit.ts": {
+    "mtime": 1793455874.5132434,
+    "seen": 1793457760.7507472,
+    "ast_hash": "c5e377c196392dcc316bb3efb47d7253",
+    "semantic_hash": ""
+  },
+  "apps/web/lib/server/razorpay.ts": {
+    "mtime": 1793455821.4625046,
+    "seen": 1793457760.7507486,
+    "ast_hash": "6bf3b9a9a0e3c3ec29afa05b7314dad7",
+    "semantic_hash": ""
+  },
+  "apps/web/lib/server/resend.ts": {
+    "mtime": 1793455837.634327,
+    "seen": 1793457760.7507503,
+    "ast_hash": "3bde0410bd885b9516d49d984b420cf0",
+    "semantic_hash": ""
+  },
+  "apps/web/lib/server/supabase.ts": {
+    "mtime": 1793455789.06503,
+    "seen": 1793457760.7507515,
+    "ast_hash": "efd47135952d59c42352c5e10d696a7c",
+    "semantic_hash": ""
+  },
+  "apps/web/middleware.ts": {
+    "mtime": 1793455976.306715,
+    "seen": 1793457760.7507527,
+    "ast_hash": "d55ee6cccb4cd3ce0735dc495c448930",
+    "semantic_hash": ""
+  },
+  "apps/web/tests/routeHandlers.test.ts": {
+    "mtime": 1793456304.139207,
+    "seen": 1793457760.7514243,
+    "ast_hash": "ef5a665ebba5fc27b25bbba8c12fd085",
+    "semantic_hash": ""
+  },
+  "apps/web/vitest.config.ts": {
+    "mtime": 1793456534.8410573,
+    "seen": 1793457760.7517018,
+    "ast_hash": "95c276916e1f51f19fdcde631b55a2aa",
+    "semantic_hash": ""
+  },
+  "apps/web/public/images/tuto.jpeg": {
+    "mtime": 1796140082.9957829,
+    "seen": 1796141635.04523,
+    "ast_hash": "8845e8479ec7c14e976172ee0400f0c0",
     "semantic_hash": ""
   }
 }

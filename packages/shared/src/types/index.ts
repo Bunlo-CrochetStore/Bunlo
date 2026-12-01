@@ -121,6 +121,9 @@ export interface Order {
   currency: string;
   stripeCheckoutSessionId?: string;
   stripePaymentIntentId?: string;
+  razorpayOrderId?: string;
+  razorpayPaymentId?: string;
+  razorpaySignature?: string;
   paidAt?: string;
   createdAt: string;
   updatedAt: string;
@@ -140,6 +143,30 @@ export interface CreateCheckoutSessionRequest {
 export interface CreateCheckoutSessionResponse {
   sessionId: string;
   checkoutUrl: string;
+}
+
+export interface CreateRazorpayOrderRequest {
+  items: Array<{
+    variantId: string;
+    quantity: number;
+  }>;
+  customerEmail?: string;
+  customerPhone?: string;
+}
+
+export interface CreateRazorpayOrderResponse {
+  orderId: string;
+  razorpayOrderId: string;
+  amount: number;
+  currency: string;
+  keyId: string;
+}
+
+export interface VerifyPaymentRequest {
+  razorpay_order_id: string;
+  razorpay_payment_id: string;
+  razorpay_signature: string;
+  orderId?: string;
 }
 
 export interface ApiResponse<T> {

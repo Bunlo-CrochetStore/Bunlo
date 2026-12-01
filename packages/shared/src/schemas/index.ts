@@ -50,3 +50,26 @@ export const contactMessageSchema = z.object({
   subject: z.string().min(3).max(150),
   message: z.string().min(10).max(2000),
 }).strict();
+
+export const createRazorpayOrderSchema = z.object({
+  items: z
+    .array(checkoutItemSchema)
+    .min(1, { message: 'Cart must contain at least one item' })
+    .max(30, { message: 'Cart cannot exceed 30 line items' }),
+  customerEmail: z
+    .string()
+    .email({ message: 'Invalid email address' })
+    .optional(),
+  customerPhone: z
+    .string()
+    .max(20)
+    .optional(),
+}).strict();
+
+export const verifyPaymentSchema = z.object({
+  razorpay_order_id: z.string().min(1, { message: 'razorpay_order_id is required' }),
+  razorpay_payment_id: z.string().min(1, { message: 'razorpay_payment_id is required' }),
+  razorpay_signature: z.string().min(1, { message: 'razorpay_signature is required' }),
+  orderId: z.string().optional(),
+}).strict();
+

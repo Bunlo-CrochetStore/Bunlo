@@ -15,7 +15,7 @@
     "typecheck": "npm run typecheck --workspaces",
     "lint": "npm run lint --workspaces",
     "test": "npm run test --workspaces",
-    "test:security": "npm run test:security --workspace=apps/api",
+    "test:security": "npm run test:security --workspace=apps/web && npm run test:security --workspace=apps/api",
     "graphify:sync": "graphify update ."
   },
   "devDependencies": {

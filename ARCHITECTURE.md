@@ -4,18 +4,15 @@
 
 ## 1. System Overview & Architectural Paradigm
 
-BUNLO is architected as a **decoupled, zero-trust commerce platform**. The user-facing storefront is decoupled from the transactional core to achieve ultra-fast edge page rendering while enforcing financial-grade validation and business logic in a hardened API service.
+BUNLO is architected as a **unified full-stack, zero-client-trust commerce platform on Vercel**. The user-facing storefront and transactional commerce API operate under a single Next.js 15 App Router architecture with serverless Route Handlers (`app/api/*`), combining edge page rendering with financial-grade cryptographic verification, atomic Postgres inventory locking, and zero-client-trust pricing.
 
 ```mermaid
 flowchart LR
-    subgraph Vercel ["Storefront Tier (Vercel)"]
+    subgraph Vercel ["Unified Full-Stack Deployment (Vercel)"]
         NextWeb["Next.js 15 App Router (SSR, RSC, Static Assets)"]
-        EdgeBFF["BFF Route Handlers (BFF Proxy, Session Cache)"]
-    end
-
-    subgraph Railway ["Commerce Core (Railway)"]
-        ExpressCore["Express.js API Service (TypeScript, Zod, Helmet)"]
-        WorkerPool["Background Workers (Webhooks, Resend Mailer)"]
+        EdgeMW["Edge Security Middleware (middleware.ts, CSP, HSTS)"]
+        RouteHandlers["Serverless Route Handlers (app/api/*)"]
+        ServerCore["Server-Only Core (lib/server/*, server-only)"]
     end
 
     subgraph Supabase ["Data Tier (Supabase)"]
@@ -31,17 +28,17 @@ flowchart LR
         OpenReplayHub["OpenReplay Stream"]
     end
 
-    NextWeb --> EdgeBFF
-    EdgeBFF --> ExpressCore
-    ExpressCore --> PostgresDB
-    ExpressCore --> AuthEngine
-    ExpressCore --> StorageBucket
-    ExpressCore --> RazorpayAPI
-    RazorpayAPI --> WorkerPool
-    WorkerPool --> PostgresDB
-    WorkerPool --> ResendAPI
+    NextWeb --> EdgeMW
+    EdgeMW --> RouteHandlers
+    RouteHandlers --> ServerCore
+    ServerCore --> PostgresDB
+    ServerCore --> AuthEngine
+    ServerCore --> StorageBucket
+    ServerCore --> RazorpayAPI
+    ServerCore --> ResendAPI
+    RazorpayAPI --> RouteHandlers
     NextWeb -.-> SentryCloud
-    ExpressCore -.-> SentryCloud
+    RouteHandlers -.-> SentryCloud
     NextWeb -.-> OpenReplayHub
 ```
 
@@ -49,25 +46,26 @@ flowchart LR
 
 ## 2. Component Tier Responsibilities
 
-### 2.1 Storefront Tier: Next.js 15 on Vercel
+### 2.1 Storefront & Presentation Tier: Next.js 15 on Vercel
 * **Rendering Strategy**:
   * Homepage & Collection Grid: Incremental Static Regeneration (ISR) / Static Site Generation (SSG) with revalidation tags.
   * Product Detail Pages (PDP): Static generation for catalog items + client hydration for real-time stock checks.
-  * Cart & Checkout Trigger: Pure client-side island communicating via Next.js Backend-For-Frontend (BFF) routes, dynamically mounting the Razorpay Checkout SDK (`https://checkout.razorpay.com/v1/checkout.js`).
+  * Cart & Checkout Trigger: Pure client-side island communicating via Next.js Route Handlers (`/api/checkout/*`), dynamically mounting the Razorpay Checkout SDK (`https://checkout.razorpay.com/v1/checkout.js`).
 * **Security & Performance Perimeter**:
   * Strips all internal stack traces.
   * Disables public production browser source maps (`productionBrowserSourceMaps: false`).
-  * Enforces strict HTTP headers (`Content-Security-Policy`, `HSTS`, `X-Frame-Options: DENY`).
+  * Enforces strict HTTP security headers via `middleware.ts` (`Content-Security-Policy`, `HSTS`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Permissions-Policy`, `X-Request-Id`).
 
-### 2.2 Commerce Core: Express.js on Railway
+### 2.2 Commerce Core: Next.js App Router Route Handlers (`app/api/*`) on Vercel Serverless
 * **Responsibilities**:
-  * Canonical pricing authority: Looks up true prices in Supabase (in integer paise / INR); strictly ignores any prices sent by client browser.
-  * Razorpay Order creation (`razorpay.orders.create`) strictly binding payments to unique internal order receipt numbers.
+  * Canonical pricing authority: Resolves true prices from Supabase (in integer paise / INR); strictly ignores any prices sent by client browser (`Zero Client Trust`).
+  * Razorpay Order creation (`POST /api/checkout/create-order` via `razorpay.orders.create`) strictly binding payments to unique internal order receipt numbers.
   * Client payment signature verification (`POST /api/checkout/verify`) using HMAC-SHA256 and constant-time comparisons (`crypto.timingSafeEqual`).
-  * Razorpay Webhook processing (`POST /api/webhooks/razorpay`) with raw byte-stream signature verification against `x-razorpay-signature`.
-  * Atomic inventory reservation and decrementing using Postgres row-level locks (`SELECT ... FOR UPDATE`).
-  * Transactional email orchestration via Resend.
-  * Audit logging into immutable `audit_logs` table.
+  * Razorpay Webhook processing (`POST /api/webhooks/razorpay`) with raw unparsed body signature verification (`await request.text()`) against `x-razorpay-signature`.
+  * Atomic inventory reservation and decrementing using Postgres row-level locks / RPC (`reserve_variant_inventory`).
+  * Transactional email orchestration via Resend (`serverEmail.sendOrderConfirmation`).
+  * Enforced server isolation via `import 'server-only'` guaranteeing that `SUPABASE_SERVICE_ROLE_KEY`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`, and `RESEND_API_KEY` are never bundled into client JavaScript.
+  * Database connection pooling over HTTPS / Supabase Transaction Pooler (port 6543) preventing serverless connection exhaustion.
 
 ### 2.3 Data & Security Tier: Supabase PostgreSQL
 * **Primary Key Standard**: `UUIDv7` across all tables for time-ordered index efficiency without sequential enumeration risk.
@@ -349,48 +347,45 @@ The payment flow guarantees that prices and stock cannot be tampered with by the
 sequenceDiagram
     autonumber
     actor Customer as Customer (Browser)
-    participant Vercel as Next.js Storefront (Vercel)
-    participant Railway as Commerce API (Railway)
+    participant Storefront as Next.js UI (Vercel)
+    participant RouteHandler as Route Handlers (Vercel Serverless)
     participant Supabase as PostgreSQL (Supabase)
     participant Razorpay as Razorpay Gateway
     participant Resend as Resend Email Service
 
-    Customer->>Vercel: Clicks Checkout in Cart Drawer
-    Vercel->>Railway: POST /api/checkout/create-order (items: variant_id, qty)
-    Note over Railway: Validates payload with Zod strict()
-    Railway->>Supabase: Fetch canonical prices in paise and lock inventory (FOR UPDATE)
-    Supabase-->>Railway: Return verified unit_price_cents and stock
-    Note over Railway: Calculates total in paise (zero client trust)
-    Railway->>Razorpay: razorpay.orders.create(amount, currency, receipt, notes)
-    Razorpay-->>Railway: Return razorpay_order_id, amount, currency
-    Railway->>Supabase: Insert orders (status: pending, razorpay_order_id)
-    Railway-->>Vercel: Return orderId, razorpayOrderId, amount, currency, keyId
-    Vercel->>Customer: Dynamically load checkout.js and launch Razorpay Modal
-    Customer->>Razorpay: Pays via UPI, Card, or Netbanking
-    Razorpay-->>Vercel: Modal returns payment credentials
+    Customer->>Storefront: Clicks Checkout in Cart Drawer
+    Storefront->>RouteHandler: POST /api/checkout/create-order (items: variantId, quantity)
+    Note over RouteHandler: Validates schema with Zod & checks rate limit
+    RouteHandler->>Supabase: Canonical price lookup in paise & atomic inventory reservation
+    Supabase-->>RouteHandler: Return verified unit_price_cents & stock status
+    Note over RouteHandler: Computes total in paise (Zero Client Trust)
+    RouteHandler->>Razorpay: razorpay.orders.create(amount, currency, receipt, notes)
+    Razorpay-->>RouteHandler: Return razorpayOrderId, amount, currency
+    RouteHandler->>Supabase: Insert orders (status: pending, razorpayOrderId)
+    RouteHandler-->>Storefront: Return orderId, razorpayOrderId, amount, currency, keyId
+    Storefront->>Customer: Dynamically load checkout.js and launch Razorpay Modal
+    Customer->>Razorpay: Pays via UPI (QR / Intent), Card, or Netbanking
+    Razorpay-->>Storefront: Modal returns payment credentials
     
     par Synchronous Client Verification
-        Vercel->>Railway: POST /api/checkout/verify (order_id, payment_id, signature)
-        Note over Railway: Compute HMAC-SHA256 and verify with crypto.timingSafeEqual
-        Railway->>Supabase: Update orders (status: paid, razorpay_payment_id, signature)
-        Railway-->>Vercel: Return verification status (success: true)
-        Vercel->>Customer: Show success state and trigger cart clear
+        Storefront->>RouteHandler: POST /api/checkout/verify (order_id, payment_id, signature)
+        Note over RouteHandler: Verify HMAC-SHA256 signature via crypto.timingSafeEqual
+        RouteHandler->>Supabase: Update orders (status: paid, razorpay_payment_id, signature)
+        RouteHandler->>Resend: Dispatch Order Confirmation Email
+        RouteHandler-->>Storefront: Return verification status (success: true)
+        Storefront->>Customer: Show Order Confirmed toast and clear cart
     and Asynchronous Signed Webhook
-        Razorpay->>Railway: POST /api/webhooks/razorpay (rawBody, x-razorpay-signature)
-        Note over Railway: Verify signature with RAZORPAY_WEBHOOK_SECRET (timingSafeEqual)
-        Railway->>Supabase: Check webhook_events for event or payment ID (Idempotency)
+        Razorpay->>RouteHandler: POST /api/webhooks/razorpay (rawBody, x-razorpay-signature)
+        Note over RouteHandler: Verify signature with RAZORPAY_WEBHOOK_SECRET (timingSafeEqual)
+        RouteHandler->>Supabase: Check webhook_events for event or payment ID (Idempotency)
         alt Event already processed
-            Railway-->>Razorpay: 200 OK (Skip duplicate)
+            RouteHandler-->>Razorpay: 200 OK (Skip duplicate)
         else Fresh Event (order.paid or payment.captured)
-            Railway->>Supabase: Begin DB Transaction
-            Railway->>Supabase: Insert webhook_events (status: processing)
-            Railway->>Supabase: Decrement inventory for RTS items (atomic lock)
-            Railway->>Supabase: Update orders (status: paid, paid_at: now())
-            Railway->>Supabase: Update webhook_events (status: succeeded)
-            Railway->>Supabase: Commit Transaction
-            Railway->>Resend: Dispatch Order Confirmation Email
+            RouteHandler->>Supabase: Insert webhook_events (status: processing)
+            RouteHandler->>Supabase: Update orders (status: paid, paid_at: now())
+            RouteHandler->>Resend: Dispatch Order Confirmation Email
             Resend-->>Customer: Deliver branded receipt and artisan details
-            Railway-->>Razorpay: 200 OK
+            RouteHandler-->>Razorpay: 200 OK
         end
     end
 ```

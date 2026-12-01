@@ -168,7 +168,7 @@ flowchart LR
     * Subtotal line item in `IBM Plex Mono` (e.g. `₹3,400`).
     * Shipping notice (`Free carbon-neutral delivery across India`).
     * Full-width black pill button **`CHECKOUT WITH RAZORPAY`**.
-    * Clicking checkout invokes `POST /api/checkout/create-order` on the Railway backend, loads `https://checkout.razorpay.com/v1/checkout.js`, and opens the Razorpay Standard Checkout modal with UPI (QR + Intent), Cards, and Netbanking.
+    * Clicking checkout invokes `POST /api/checkout/create-order` on the Vercel App Router backend, loads `https://checkout.razorpay.com/v1/checkout.js`, and opens the Razorpay Standard Checkout modal with UPI (QR + Intent), Cards, and Netbanking.
     * On successful payment, client posts `{ razorpay_order_id, razorpay_payment_id, razorpay_signature }` to `POST /api/checkout/verify` for timing-safe HMAC-SHA256 verification.
 
 ### 4.6 Screen 6: "OUR WOOL" Story Section (`#wool`)
@@ -204,7 +204,7 @@ flowchart LR
 * **ARIA Semantics**: `role="dialog"` and `aria-modal="true"` on Cart Drawer and Full-screen Menu; `aria-live="polite"` on cart toast notifications.
 
 ### 5.3 Reliability, Scalability & Disaster Recovery
-* **Availability**: 99.9% uptime SLA powered by Vercel Edge Network and Railway container auto-restart.
+* **Availability**: 99.99% uptime SLA powered by the Vercel Edge Network and serverless automatic scaling.
 * **Data Integrity**: Database transactions ensure inventory counts cannot decrement below zero or race under simultaneous checkout attempts.
 * **Backups**: Daily automated PostgreSQL snapshots on Supabase with 7-day point-in-time recovery (PITR).
 
