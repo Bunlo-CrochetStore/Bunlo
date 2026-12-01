@@ -1446,9 +1446,9 @@
     "semantic_hash": ""
   },
   "Explanation.md": {
-    "mtime": 1796141599.200988,
-    "seen": 1796141635.042927,
-    "ast_hash": "23f3269d2f92a6f992ed96bb0bbbb0d1",
+    "mtime": 1796142892.92724,
+    "seen": 1796142949.0026288,
+    "ast_hash": "1ea7c238d7998bb57168aafb7c2f8ffc",
     "semantic_hash": ""
   },
   "PRD.md": {
@@ -1668,9 +1668,9 @@
     "semantic_hash": ""
   },
   "apps/web/package.json": {
-    "mtime": 1793456331.582105,
-    "seen": 1793457760.7509716,
-    "ast_hash": "1e5d27ad9e14ad430aa4c8e0b861e323",
+    "mtime": 1796142569.3194504,
+    "seen": 1796142948.9217515,
+    "ast_hash": "a43d4d557b0ed226f6948f8bfda2a89f",
     "semantic_hash": ""
   },
   "apps/web/postcss.config.mjs": {
@@ -1827,6 +1827,12 @@
     "mtime": 1796140082.9957829,
     "seen": 1796141635.04523,
     "ast_hash": "8845e8479ec7c14e976172ee0400f0c0",
+    "semantic_hash": ""
+  },
+  "vercel.json": {
+    "mtime": 1796142567.9926813,
+    "seen": 1796142948.9269764,
+    "ast_hash": "6110f9a4098158677b2abe612b670eb3",
     "semantic_hash": ""
   }
 }

@@ -110,6 +110,13 @@
   * Enforces Security Controls 2 & 5 by ignoring all `.env` and `.env*.local` secret files while tracking safe `.env.example` templates.
   * Excludes local Antigravity runtime directories and Graphify cache files (`graphify-out/cache/`).
 
+### 1.7 `vercel.json`
+* **File Path & Name**: `D:\Bunno\vercel.json`
+* **Why This File Exists**: Configures Vercel Services deployment from the monorepo root so all traffic (including `/api/*`) routes to the unified Next.js 15 storefront (`apps/web`) rather than the legacy Express service (`apps/api`).
+* **What It Does**:
+  * Declares the `web` service rooted at `apps/web` with `framework: "nextjs"` and a `buildCommand` that compiles `@bunlo/shared` before running `next build`.
+  * Routes all incoming requests (`/(.*)`) to the `web` service so Next.js Route Handlers handle checkout, products, health, and Razorpay webhooks.
+
 ---
 
 ## 2. Agent Skills, Rules & Knowledge Graph Configuration
@@ -281,7 +288,8 @@
 * **Why This File Exists**: Defines frontend runtime dependencies, TypeScript configurations, and build scripts for the Next.js 15 storefront.
 * **What It Does**:
   * Integrates `@supabase/supabase-js` and `@supabase/ssr` for authenticated database querying, SSR session cookie handling, and real-time client state.
-  * Configures Next.js 15, React 19, Tailwind CSS, and Lucide icons.
+  * Configures Next.js 15, React 19, Tailwind CSS, Razorpay, Resend, and Lucide icons.
+  * Ensures `npm run build` compiles `@bunlo/shared` (`npm run build --workspace=@bunlo/shared`) prior to `next build` for clean monorepo deployment on Vercel.
 
 ### 6.2 `apps/web/next.config.mjs`
 * **File Path & Name**: `apps/web/next.config.mjs`

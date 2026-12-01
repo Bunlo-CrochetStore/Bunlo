@@ -95,6 +95,19 @@
       "source_location": "L7"
     },
     {
+      "id": "apps_web_components_heroradialdispersion_heroradialdispersionprops",
+      "label": "HeroRadialDispersionProps",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 231,
+      "community_name": "page.tsx",
+      "file_type": "code",
+      "norm_label": "heroradialdispersionprops",
+      "source_file": "apps/web/components/HeroRadialDispersion.tsx",
+      "source_location": "L8"
+    },
+    {
       "id": "apps_web_components_navigationoverlay_navigationoverlayprops",
       "label": "NavigationOverlayProps",
       "_callable": true,
@@ -444,19 +457,6 @@
       "norm_label": "databaseservice",
       "source_file": "apps/api/src/services/supabase.ts",
       "source_location": "L6"
-    },
-    {
-      "id": "apps_web_components_heroradialdispersion_heroradialdispersionprops",
-      "label": "HeroRadialDispersionProps",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 249,
-      "community_name": "HeroRadialDispersion.tsx",
-      "file_type": "code",
-      "norm_label": "heroradialdispersionprops",
-      "source_file": "apps/web/components/HeroRadialDispersion.tsx",
-      "source_location": "L8"
     },
     {
       "id": "apps_web_lib_server_resend_emailservice",
@@ -9918,6 +9918,18 @@
       "source_location": "L12"
     },
     {
+      "id": "apps_web_components_heroradialdispersion_heroradialdispersion",
+      "label": "HeroRadialDispersion()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 231,
+      "community_name": "page.tsx",
+      "file_type": "code",
+      "norm_label": "heroradialdispersion()",
+      "source_file": "apps/web/components/HeroRadialDispersion.tsx",
+      "source_location": "L12"
+    },
+    {
       "id": "apps_web_components_navigationoverlay_navigationoverlay",
       "label": "NavigationOverlay()",
       "_callable": true,
@@ -9988,6 +10000,18 @@
       "norm_label": "usecart()",
       "source_file": "apps/web/hooks/useCart.tsx",
       "source_location": "L143"
+    },
+    {
+      "id": "apps_web_hooks_usescrollprogress_usescrollprogress",
+      "label": "useScrollProgress()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 231,
+      "community_name": "page.tsx",
+      "file_type": "code",
+      "norm_label": "usescrollprogress()",
+      "source_file": "apps/web/hooks/useScrollProgress.ts",
+      "source_location": "L5"
     },
     {
       "id": "apps_web_hooks_usetoast_toastprovider",
@@ -10600,30 +10624,6 @@
       "norm_label": ".reserveinventory()",
       "source_file": "apps/api/src/services/supabase.ts",
       "source_location": "L103"
-    },
-    {
-      "id": "apps_web_components_heroradialdispersion_heroradialdispersion",
-      "label": "HeroRadialDispersion()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 249,
-      "community_name": "HeroRadialDispersion.tsx",
-      "file_type": "code",
-      "norm_label": "heroradialdispersion()",
-      "source_file": "apps/web/components/HeroRadialDispersion.tsx",
-      "source_location": "L12"
-    },
-    {
-      "id": "apps_web_hooks_usescrollprogress_usescrollprogress",
-      "label": "useScrollProgress()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 249,
-      "community_name": "HeroRadialDispersion.tsx",
-      "file_type": "code",
-      "norm_label": "usescrollprogress()",
-      "source_file": "apps/web/hooks/useScrollProgress.ts",
-      "source_location": "L5"
     },
     {
       "id": "agents_skills_taste_skill_assets_charts_axes",
@@ -20030,90 +20030,6 @@
       "source_location": "L1"
     },
     {
-      "id": "explanation_1_1_readme_md",
-      "label": "1.1 `README.md`",
-      "_origin": "ast",
-      "community": 101,
-      "community_name": "BUNLO (\u092c\u0941\u0928 \u0932\u094b) \u2014 Living Codebase Encyclopedia (`Explanation.md`)",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1.1 `readme.md`",
-      "source_file": "Explanation.md",
-      "source_location": "L9"
-    },
-    {
-      "id": "explanation_1_2_prd_md_product_requirements_document",
-      "label": "1.2 `PRD.md` (Product Requirements Document)",
-      "_origin": "ast",
-      "community": 101,
-      "community_name": "BUNLO (\u092c\u0941\u0928 \u0932\u094b) \u2014 Living Codebase Encyclopedia (`Explanation.md`)",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1.2 `prd.md` (product requirements document)",
-      "source_file": "Explanation.md",
-      "source_location": "L25"
-    },
-    {
-      "id": "explanation_1_3_design_md_design_system_visual_specification",
-      "label": "1.3 `DESIGN.md` (Design System & Visual Specification)",
-      "_origin": "ast",
-      "community": 101,
-      "community_name": "BUNLO (\u092c\u0941\u0928 \u0932\u094b) \u2014 Living Codebase Encyclopedia (`Explanation.md`)",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1.3 `design.md` (design system & visual specification)",
-      "source_file": "Explanation.md",
-      "source_location": "L46"
-    },
-    {
-      "id": "explanation_1_4_architecture_md_system_architecture_data_specification",
-      "label": "1.4 `ARCHITECTURE.md` (System Architecture & Data Specification)",
-      "_origin": "ast",
-      "community": 101,
-      "community_name": "BUNLO (\u092c\u0941\u0928 \u0932\u094b) \u2014 Living Codebase Encyclopedia (`Explanation.md`)",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1.4 `architecture.md` (system architecture & data specification)",
-      "source_file": "Explanation.md",
-      "source_location": "L66"
-    },
-    {
-      "id": "explanation_1_5_security_md_66_point_security_implementation_specification",
-      "label": "1.5 `SECURITY.md` (66-Point Security Implementation Specification)",
-      "_origin": "ast",
-      "community": 101,
-      "community_name": "BUNLO (\u092c\u0941\u0928 \u0932\u094b) \u2014 Living Codebase Encyclopedia (`Explanation.md`)",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1.5 `security.md` (66-point security implementation specification)",
-      "source_file": "Explanation.md",
-      "source_location": "L83"
-    },
-    {
-      "id": "explanation_1_6_gitignore",
-      "label": "1.6 `.gitignore`",
-      "_origin": "ast",
-      "community": 101,
-      "community_name": "BUNLO (\u092c\u0941\u0928 \u0932\u094b) \u2014 Living Codebase Encyclopedia (`Explanation.md`)",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1.6 `.gitignore`",
-      "source_file": "Explanation.md",
-      "source_location": "L105"
-    },
-    {
-      "id": "explanation_1_documentation_architecture_manifests",
-      "label": "1. Documentation & Architecture Manifests",
-      "_origin": "ast",
-      "community": 101,
-      "community_name": "BUNLO (\u092c\u0941\u0928 \u0932\u094b) \u2014 Living Codebase Encyclopedia (`Explanation.md`)",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1. documentation & architecture manifests",
-      "source_file": "Explanation.md",
-      "source_location": "L7"
-    },
-    {
       "id": "explanation_2_1_skills_lock_json",
       "label": "2.1 `skills-lock.json`",
       "_origin": "ast",
@@ -20123,7 +20039,7 @@
       "node_kind": "heading",
       "norm_label": "2.1 `skills-lock.json`",
       "source_file": "Explanation.md",
-      "source_location": "L117"
+      "source_location": "L124"
     },
     {
       "id": "explanation_2_2_agents_rules_graphify_md",
@@ -20135,7 +20051,7 @@
       "node_kind": "heading",
       "norm_label": "2.2 `.agents/rules/graphify.md`",
       "source_file": "Explanation.md",
-      "source_location": "L125"
+      "source_location": "L132"
     },
     {
       "id": "explanation_2_3_agents_workflows_graphify_md",
@@ -20147,7 +20063,7 @@
       "node_kind": "heading",
       "norm_label": "2.3 `.agents/workflows/graphify.md`",
       "source_file": "Explanation.md",
-      "source_location": "L132"
+      "source_location": "L139"
     },
     {
       "id": "explanation_2_agent_skills_rules_knowledge_graph_configuration",
@@ -20159,7 +20075,7 @@
       "node_kind": "heading",
       "norm_label": "2. agent skills, rules & knowledge graph configuration",
       "source_file": "Explanation.md",
-      "source_location": "L115"
+      "source_location": "L122"
     },
     {
       "id": "explanation_3_2_packages_shared_src_schemas_index_ts",
@@ -20171,7 +20087,7 @@
       "node_kind": "heading",
       "norm_label": "3.2 `packages/shared/src/schemas/index.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L155"
+      "source_location": "L162"
     },
     {
       "id": "explanation_3_3_packages_shared_src_constants_products_ts",
@@ -20183,7 +20099,7 @@
       "node_kind": "heading",
       "norm_label": "3.3 `packages/shared/src/constants/products.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L165"
+      "source_location": "L172"
     },
     {
       "id": "explanation_3_shared_domain_package_packages_shared",
@@ -20195,7 +20111,7 @@
       "node_kind": "heading",
       "norm_label": "3. shared domain package (`packages/shared`)",
       "source_file": "Explanation.md",
-      "source_location": "L140"
+      "source_location": "L147"
     },
     {
       "id": "explanation_4_1_supabase_migrations_20261026_init_schema_sql",
@@ -20207,7 +20123,7 @@
       "node_kind": "heading",
       "norm_label": "4.1 `supabase/migrations/20261026_init_schema.sql`",
       "source_file": "Explanation.md",
-      "source_location": "L179"
+      "source_location": "L186"
     },
     {
       "id": "explanation_4_2_supabase_seed_sql",
@@ -20219,7 +20135,7 @@
       "node_kind": "heading",
       "norm_label": "4.2 `supabase/seed.sql`",
       "source_file": "Explanation.md",
-      "source_location": "L191"
+      "source_location": "L198"
     },
     {
       "id": "explanation_4_database_migrations_seed_supabase",
@@ -20231,7 +20147,7 @@
       "node_kind": "heading",
       "norm_label": "4. database migrations & seed (`supabase/`)",
       "source_file": "Explanation.md",
-      "source_location": "L177"
+      "source_location": "L184"
     },
     {
       "id": "explanation_bunlo_\u092c_\u0928_\u0932_living_codebase_encyclopedia_explanation_md",
@@ -20378,6 +20294,18 @@
       "source_location": "L67"
     },
     {
+      "id": "explanation_7_10_apps_web_app_api_checkout_create_order_route_ts",
+      "label": "7.10 `apps/web/app/api/checkout/create-order/route.ts`",
+      "_origin": "ast",
+      "community": 103,
+      "community_name": "7. Unified Vercel Full-Stack Architecture, Serverless Route Handlers & Security Controls",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "7.10 `apps/web/app/api/checkout/create-order/route.ts`",
+      "source_file": "Explanation.md",
+      "source_location": "L487"
+    },
+    {
       "id": "explanation_7_11_apps_web_app_api_checkout_verify_route_ts",
       "label": "7.11 `apps/web/app/api/checkout/verify/route.ts`",
       "_origin": "ast",
@@ -20387,7 +20315,7 @@
       "node_kind": "heading",
       "norm_label": "7.11 `apps/web/app/api/checkout/verify/route.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L491"
+      "source_location": "L499"
     },
     {
       "id": "explanation_7_12_apps_web_app_api_webhooks_razorpay_route_ts",
@@ -20399,7 +20327,7 @@
       "node_kind": "heading",
       "norm_label": "7.12 `apps/web/app/api/webhooks/razorpay/route.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L501"
+      "source_location": "L509"
     },
     {
       "id": "explanation_7_13_apps_web_tests_routehandlers_test_ts",
@@ -20411,7 +20339,7 @@
       "node_kind": "heading",
       "norm_label": "7.13 `apps/web/tests/routehandlers.test.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L510"
+      "source_location": "L518"
     },
     {
       "id": "explanation_7_1_apps_web_lib_server_env_ts",
@@ -20423,7 +20351,7 @@
       "node_kind": "heading",
       "norm_label": "7.1 `apps/web/lib/server/env.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L397"
+      "source_location": "L405"
     },
     {
       "id": "explanation_7_4_apps_web_lib_server_resend_ts",
@@ -20435,7 +20363,7 @@
       "node_kind": "heading",
       "norm_label": "7.4 `apps/web/lib/server/resend.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L427"
+      "source_location": "L435"
     },
     {
       "id": "explanation_7_5_apps_web_lib_server_ratelimit_ts",
@@ -20447,7 +20375,7 @@
       "node_kind": "heading",
       "norm_label": "7.5 `apps/web/lib/server/ratelimit.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L436"
+      "source_location": "L444"
     },
     {
       "id": "explanation_7_6_apps_web_middleware_ts",
@@ -20459,7 +20387,7 @@
       "node_kind": "heading",
       "norm_label": "7.6 `apps/web/middleware.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L445"
+      "source_location": "L453"
     },
     {
       "id": "explanation_7_7_apps_web_app_api_health_route_ts",
@@ -20471,7 +20399,7 @@
       "node_kind": "heading",
       "norm_label": "7.7 `apps/web/app/api/health/route.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L457"
+      "source_location": "L465"
     },
     {
       "id": "explanation_7_8_apps_web_app_api_products_route_ts",
@@ -20483,7 +20411,7 @@
       "node_kind": "heading",
       "norm_label": "7.8 `apps/web/app/api/products/route.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L463"
+      "source_location": "L471"
     },
     {
       "id": "explanation_7_9_apps_web_app_api_products_slug_route_ts",
@@ -20495,7 +20423,7 @@
       "node_kind": "heading",
       "norm_label": "7.9 `apps/web/app/api/products/[slug]/route.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L471"
+      "source_location": "L479"
     },
     {
       "id": "explanation_7_unified_vercel_full_stack_architecture_serverless_route_handlers_security_controls",
@@ -20507,7 +20435,7 @@
       "node_kind": "heading",
       "norm_label": "7. unified vercel full-stack architecture, serverless route handlers & security controls",
       "source_file": "Explanation.md",
-      "source_location": "L395"
+      "source_location": "L403"
     },
     {
       "id": "agent_skills_impeccable_reference_polish",
@@ -23756,100 +23684,124 @@
       "source_location": "L41"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_native",
-      "label": ".agents/skills/impeccable/reference/adapt.native.md",
+      "id": "agents_skills_impeccable_reference_adapt_breakpoints_content_driven",
+      "label": "Breakpoints: Content-Driven",
       "_origin": "ast",
       "community": 130,
-      "community_name": ".agents/skills/impeccable/reference/adapt.native.md",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": ".agents/skills/impeccable/reference/adapt.native.md",
-      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_adapt_native_adaptation_strategies",
-      "label": "Adaptation Strategies",
-      "_origin": "ast",
-      "community": 130,
-      "community_name": ".agents/skills/impeccable/reference/adapt.native.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "adaptation strategies",
-      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L11"
+      "norm_label": "breakpoints: content-driven",
+      "source_file": ".agents/skills/impeccable/reference/adapt.md",
+      "source_location": "L211"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_native_assess_adaptation_challenge",
-      "label": "Assess Adaptation Challenge",
+      "id": "agents_skills_impeccable_reference_adapt_detect_input_method_not_just_screen_size",
+      "label": "Detect Input Method, Not Just Screen Size",
       "_origin": "ast",
       "community": 130,
-      "community_name": ".agents/skills/impeccable/reference/adapt.native.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "assess adaptation challenge",
-      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L5"
+      "norm_label": "detect input method, not just screen size",
+      "source_file": ".agents/skills/impeccable/reference/adapt.md",
+      "source_location": "L215"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_native_implement_verify",
-      "label": "Implement & Verify",
+      "id": "agents_skills_impeccable_reference_adapt_layout_adaptation_patterns",
+      "label": "Layout Adaptation Patterns",
       "_origin": "ast",
       "community": 130,
-      "community_name": ".agents/skills/impeccable/reference/adapt.native.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "implement & verify",
-      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L45"
+      "norm_label": "layout adaptation patterns",
+      "source_file": ".agents/skills/impeccable/reference/adapt.md",
+      "source_location": "L300"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_native_orientation_foldables",
-      "label": "Orientation & foldables",
+      "id": "agents_skills_impeccable_reference_adapt_mobile_first_write_it_right",
+      "label": "Mobile-First: Write It Right",
       "_origin": "ast",
       "community": 130,
-      "community_name": ".agents/skills/impeccable/reference/adapt.native.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "orientation & foldables",
-      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L20"
+      "norm_label": "mobile-first: write it right",
+      "source_file": ".agents/skills/impeccable/reference/adapt.md",
+      "source_location": "L207"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_native_phone_tablet_ipad_large_screens",
-      "label": "Phone \u2192 Tablet (iPad / large screens)",
+      "id": "agents_skills_impeccable_reference_adapt_picture_element_for_art_direction",
+      "label": "Picture Element for Art Direction",
       "_origin": "ast",
       "community": 130,
-      "community_name": ".agents/skills/impeccable/reference/adapt.native.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "phone \u2192 tablet (ipad / large screens)",
-      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L13"
+      "norm_label": "picture element for art direction",
+      "source_file": ".agents/skills/impeccable/reference/adapt.md",
+      "source_location": "L288"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_native_platform_platform_ios_android",
-      "label": "Platform \u2192 platform (iOS \u2194 Android)",
+      "id": "agents_skills_impeccable_reference_adapt_responsive_design",
+      "label": "Responsive Design",
       "_origin": "ast",
       "community": 130,
-      "community_name": ".agents/skills/impeccable/reference/adapt.native.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "platform \u2192 platform (ios \u2194 android)",
-      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L25"
+      "norm_label": "responsive design",
+      "source_file": ".agents/skills/impeccable/reference/adapt.md",
+      "source_location": "L205"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_native_web_native_porting_a_website_or_web_app",
-      "label": "Web \u2192 native (porting a website or web app)",
+      "id": "agents_skills_impeccable_reference_adapt_responsive_images_get_it_right",
+      "label": "Responsive Images: Get It Right",
       "_origin": "ast",
       "community": 130,
-      "community_name": ".agents/skills/impeccable/reference/adapt.native.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "web \u2192 native (porting a website or web app)",
-      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L41"
+      "norm_label": "responsive images: get it right",
+      "source_file": ".agents/skills/impeccable/reference/adapt.md",
+      "source_location": "L266"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_adapt_safe_areas_handle_the_notch",
+      "label": "Safe Areas: Handle the Notch",
+      "_origin": "ast",
+      "community": 130,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "safe areas: handle the notch",
+      "source_file": ".agents/skills/impeccable/reference/adapt.md",
+      "source_location": "L243"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_adapt_srcset_with_width_descriptors",
+      "label": "srcset with Width Descriptors",
+      "_origin": "ast",
+      "community": 130,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "srcset with width descriptors",
+      "source_file": ".agents/skills/impeccable/reference/adapt.md",
+      "source_location": "L268"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_adapt_testing_don_t_trust_devtools_alone",
+      "label": "Testing: Don't Trust DevTools Alone",
+      "_origin": "ast",
+      "community": 130,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "testing: don't trust devtools alone",
+      "source_file": ".agents/skills/impeccable/reference/adapt.md",
+      "source_location": "L304"
     },
     {
       "id": "agents_skills_impeccable_reference_shape",
@@ -24762,17 +24714,6 @@
       "source_location": "L4"
     },
     {
-      "id": "ref_cors",
-      "label": "cors",
-      "_origin": "ast",
-      "community": 138,
-      "community_name": "app.ts",
-      "file_type": "concept",
-      "norm_label": "cors",
-      "source_file": "apps/api/package.json",
-      "source_location": "L18"
-    },
-    {
       "id": "ref_express",
       "label": "express",
       "_origin": "ast",
@@ -25463,100 +25404,100 @@
       "source_location": "L64"
     },
     {
-      "id": "agents_skills_impeccable_reference_extract",
-      "label": ".agents/skills/impeccable/reference/extract.md",
+      "id": "agent_skills_impeccable_reference_adapt_native",
+      "label": ".agent/skills/impeccable/reference/adapt.native.md",
       "_origin": "ast",
       "community": 145,
-      "community_name": "Extract Flow",
+      "community_name": ".agent/skills/impeccable/reference/adapt.native.md",
       "file_type": "document",
       "node_kind": "page",
-      "norm_label": ".agents/skills/impeccable/reference/extract.md",
-      "source_file": ".agents/skills/impeccable/reference/extract.md",
+      "norm_label": ".agent/skills/impeccable/reference/adapt.native.md",
+      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
       "source_location": "L1"
     },
     {
-      "id": "agents_skills_impeccable_reference_extract_extract_flow",
-      "label": "Extract Flow",
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_adaptation_strategies",
+      "label": "Adaptation Strategies",
       "_origin": "ast",
       "community": 145,
-      "community_name": "Extract Flow",
+      "community_name": ".agent/skills/impeccable/reference/adapt.native.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "extract flow",
-      "source_file": ".agents/skills/impeccable/reference/extract.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_extract_step_1_discover_the_design_system",
-      "label": "Step 1: Discover the Design System",
-      "_origin": "ast",
-      "community": 145,
-      "community_name": "Extract Flow",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "step 1: discover the design system",
-      "source_file": ".agents/skills/impeccable/reference/extract.md",
-      "source_location": "L5"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_extract_step_2_identify_patterns",
-      "label": "Step 2: Identify Patterns",
-      "_origin": "ast",
-      "community": 145,
-      "community_name": "Extract Flow",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "step 2: identify patterns",
-      "source_file": ".agents/skills/impeccable/reference/extract.md",
+      "norm_label": "adaptation strategies",
+      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
       "source_location": "L11"
     },
     {
-      "id": "agents_skills_impeccable_reference_extract_step_3_plan_extraction",
-      "label": "Step 3: Plan Extraction",
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_assess_adaptation_challenge",
+      "label": "Assess Adaptation Challenge",
       "_origin": "ast",
       "community": 145,
-      "community_name": "Extract Flow",
+      "community_name": ".agent/skills/impeccable/reference/adapt.native.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 3: plan extraction",
-      "source_file": ".agents/skills/impeccable/reference/extract.md",
-      "source_location": "L24"
+      "norm_label": "assess adaptation challenge",
+      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L5"
     },
     {
-      "id": "agents_skills_impeccable_reference_extract_step_4_extract_enrich",
-      "label": "Step 4: Extract & Enrich",
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_implement_verify",
+      "label": "Implement & Verify",
       "_origin": "ast",
       "community": 145,
-      "community_name": "Extract Flow",
+      "community_name": ".agent/skills/impeccable/reference/adapt.native.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 4: extract & enrich",
-      "source_file": ".agents/skills/impeccable/reference/extract.md",
-      "source_location": "L36"
+      "norm_label": "implement & verify",
+      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L45"
     },
     {
-      "id": "agents_skills_impeccable_reference_extract_step_5_migrate",
-      "label": "Step 5: Migrate",
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_orientation_foldables",
+      "label": "Orientation & foldables",
       "_origin": "ast",
       "community": 145,
-      "community_name": "Extract Flow",
+      "community_name": ".agent/skills/impeccable/reference/adapt.native.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 5: migrate",
-      "source_file": ".agents/skills/impeccable/reference/extract.md",
-      "source_location": "L44"
+      "norm_label": "orientation & foldables",
+      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L20"
     },
     {
-      "id": "agents_skills_impeccable_reference_extract_step_6_document",
-      "label": "Step 6: Document",
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_phone_tablet_ipad_large_screens",
+      "label": "Phone \u2192 Tablet (iPad / large screens)",
       "_origin": "ast",
       "community": 145,
-      "community_name": "Extract Flow",
+      "community_name": ".agent/skills/impeccable/reference/adapt.native.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 6: document",
-      "source_file": ".agents/skills/impeccable/reference/extract.md",
-      "source_location": "L53"
+      "norm_label": "phone \u2192 tablet (ipad / large screens)",
+      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L13"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_platform_platform_ios_android",
+      "label": "Platform \u2192 platform (iOS \u2194 Android)",
+      "_origin": "ast",
+      "community": 145,
+      "community_name": ".agent/skills/impeccable/reference/adapt.native.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "platform \u2192 platform (ios \u2194 android)",
+      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L25"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_web_native_porting_a_website_or_web_app",
+      "label": "Web \u2192 native (porting a website or web app)",
+      "_origin": "ast",
+      "community": 145,
+      "community_name": ".agent/skills/impeccable/reference/adapt.native.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "web \u2192 native (porting a website or web app)",
+      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L41"
     },
     {
       "id": "d_bunno_agent_skills_impeccable_reference_android_android_platform",
@@ -27434,75 +27375,99 @@
       "source_location": "L61"
     },
     {
-      "id": "agents_skills_impeccable_reference_audit_native_1_accessibility_voiceover_talkback",
-      "label": "1. Accessibility (VoiceOver / TalkBack)",
+      "id": "agent_skills_impeccable_reference_doctor",
+      "label": ".agent/skills/impeccable/reference/doctor.md",
       "_origin": "ast",
       "community": 168,
-      "community_name": "Diagnostic Scan",
+      "community_name": ".agent/skills/impeccable/reference/doctor.md",
       "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1. accessibility (voiceover / talkback)",
-      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
-      "source_location": "L9"
+      "node_kind": "page",
+      "norm_label": ".agent/skills/impeccable/reference/doctor.md",
+      "source_file": ".agent/skills/impeccable/reference/doctor.md",
+      "source_location": "L1"
     },
     {
-      "id": "agents_skills_impeccable_reference_audit_native_2_performance",
-      "label": "2. Performance",
+      "id": "d_bunno_agent_skills_impeccable_reference_doctor_monorepo_notes",
+      "label": "Monorepo notes",
       "_origin": "ast",
       "community": 168,
-      "community_name": "Diagnostic Scan",
+      "community_name": ".agent/skills/impeccable/reference/doctor.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "2. performance",
-      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
-      "source_location": "L21"
+      "norm_label": "monorepo notes",
+      "source_file": ".agent/skills/impeccable/reference/doctor.md",
+      "source_location": "L45"
     },
     {
-      "id": "agents_skills_impeccable_reference_audit_native_3_appearance_theming",
-      "label": "3. Appearance & Theming",
+      "id": "d_bunno_agent_skills_impeccable_reference_doctor_opting_out_of_the_boot_check",
+      "label": "Opting out of the boot check",
       "_origin": "ast",
       "community": 168,
-      "community_name": "Diagnostic Scan",
+      "community_name": ".agent/skills/impeccable/reference/doctor.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "3. appearance & theming",
-      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
-      "source_location": "L33"
+      "norm_label": "opting out of the boot check",
+      "source_file": ".agent/skills/impeccable/reference/doctor.md",
+      "source_location": "L52"
     },
     {
-      "id": "agents_skills_impeccable_reference_audit_native_4_platform_conformance_critical",
-      "label": "4. Platform Conformance (CRITICAL)",
+      "id": "d_bunno_agent_skills_impeccable_reference_doctor_step_1_run_the_pass",
+      "label": "Step 1: Run the pass",
       "_origin": "ast",
       "community": 168,
-      "community_name": "Diagnostic Scan",
+      "community_name": ".agent/skills/impeccable/reference/doctor.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "4. platform conformance (critical)",
-      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
-      "source_location": "L43"
+      "norm_label": "step 1: run the pass",
+      "source_file": ".agent/skills/impeccable/reference/doctor.md",
+      "source_location": "L13"
     },
     {
-      "id": "agents_skills_impeccable_reference_audit_native_5_adaptivity",
-      "label": "5. Adaptivity",
+      "id": "d_bunno_agent_skills_impeccable_reference_doctor_step_2_act_by_severity",
+      "label": "Step 2: Act by severity",
       "_origin": "ast",
       "community": 168,
-      "community_name": "Diagnostic Scan",
+      "community_name": ".agent/skills/impeccable/reference/doctor.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "5. adaptivity",
-      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
-      "source_location": "L55"
+      "norm_label": "step 2: act by severity",
+      "source_file": ".agent/skills/impeccable/reference/doctor.md",
+      "source_location": "L25"
     },
     {
-      "id": "agents_skills_impeccable_reference_audit_native_diagnostic_scan",
-      "label": "Diagnostic Scan",
+      "id": "d_bunno_agent_skills_impeccable_reference_doctor_step_3_deprecated_fields_are_binding",
+      "label": "Step 3: Deprecated fields are binding",
       "_origin": "ast",
       "community": 168,
-      "community_name": "Diagnostic Scan",
+      "community_name": ".agent/skills/impeccable/reference/doctor.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "diagnostic scan",
-      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
+      "norm_label": "step 3: deprecated fields are binding",
+      "source_file": ".agent/skills/impeccable/reference/doctor.md",
+      "source_location": "L35"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_doctor_step_4_do_not_overclaim_on_truth_drift",
+      "label": "Step 4: Do not overclaim on truth drift",
+      "_origin": "ast",
+      "community": 168,
+      "community_name": ".agent/skills/impeccable/reference/doctor.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 4: do not overclaim on truth drift",
+      "source_file": ".agent/skills/impeccable/reference/doctor.md",
+      "source_location": "L39"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_doctor_what_this_owns_and_what_it_does_not",
+      "label": "What this owns, and what it does not",
+      "_origin": "ast",
+      "community": 168,
+      "community_name": ".agent/skills/impeccable/reference/doctor.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "what this owns, and what it does not",
+      "source_file": ".agent/skills/impeccable/reference/doctor.md",
       "source_location": "L5"
     },
     {
@@ -28345,124 +28310,100 @@
       "source_location": "L64"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_breakpoints_content_driven",
-      "label": "Breakpoints: Content-Driven",
+      "id": "explanation_1_1_readme_md",
+      "label": "1.1 `README.md`",
       "_origin": "ast",
       "community": 177,
-      "community_name": "Responsive Design",
+      "community_name": "1. Documentation & Architecture Manifests",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "breakpoints: content-driven",
-      "source_file": ".agent/skills/impeccable/reference/adapt.md",
-      "source_location": "L211"
+      "norm_label": "1.1 `readme.md`",
+      "source_file": "Explanation.md",
+      "source_location": "L9"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_detect_input_method_not_just_screen_size",
-      "label": "Detect Input Method, Not Just Screen Size",
+      "id": "explanation_1_2_prd_md_product_requirements_document",
+      "label": "1.2 `PRD.md` (Product Requirements Document)",
       "_origin": "ast",
       "community": 177,
-      "community_name": "Responsive Design",
+      "community_name": "1. Documentation & Architecture Manifests",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "detect input method, not just screen size",
-      "source_file": ".agent/skills/impeccable/reference/adapt.md",
-      "source_location": "L215"
+      "norm_label": "1.2 `prd.md` (product requirements document)",
+      "source_file": "Explanation.md",
+      "source_location": "L25"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_layout_adaptation_patterns",
-      "label": "Layout Adaptation Patterns",
+      "id": "explanation_1_3_design_md_design_system_visual_specification",
+      "label": "1.3 `DESIGN.md` (Design System & Visual Specification)",
       "_origin": "ast",
       "community": 177,
-      "community_name": "Responsive Design",
+      "community_name": "1. Documentation & Architecture Manifests",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "layout adaptation patterns",
-      "source_file": ".agent/skills/impeccable/reference/adapt.md",
-      "source_location": "L300"
+      "norm_label": "1.3 `design.md` (design system & visual specification)",
+      "source_file": "Explanation.md",
+      "source_location": "L46"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_mobile_first_write_it_right",
-      "label": "Mobile-First: Write It Right",
+      "id": "explanation_1_4_architecture_md_system_architecture_data_specification",
+      "label": "1.4 `ARCHITECTURE.md` (System Architecture & Data Specification)",
       "_origin": "ast",
       "community": 177,
-      "community_name": "Responsive Design",
+      "community_name": "1. Documentation & Architecture Manifests",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "mobile-first: write it right",
-      "source_file": ".agent/skills/impeccable/reference/adapt.md",
-      "source_location": "L207"
+      "norm_label": "1.4 `architecture.md` (system architecture & data specification)",
+      "source_file": "Explanation.md",
+      "source_location": "L66"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_picture_element_for_art_direction",
-      "label": "Picture Element for Art Direction",
+      "id": "explanation_1_5_security_md_66_point_security_implementation_specification",
+      "label": "1.5 `SECURITY.md` (66-Point Security Implementation Specification)",
       "_origin": "ast",
       "community": 177,
-      "community_name": "Responsive Design",
+      "community_name": "1. Documentation & Architecture Manifests",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "picture element for art direction",
-      "source_file": ".agent/skills/impeccable/reference/adapt.md",
-      "source_location": "L288"
+      "norm_label": "1.5 `security.md` (66-point security implementation specification)",
+      "source_file": "Explanation.md",
+      "source_location": "L83"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_responsive_design",
-      "label": "Responsive Design",
+      "id": "explanation_1_6_gitignore",
+      "label": "1.6 `.gitignore`",
       "_origin": "ast",
       "community": 177,
-      "community_name": "Responsive Design",
+      "community_name": "1. Documentation & Architecture Manifests",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "responsive design",
-      "source_file": ".agent/skills/impeccable/reference/adapt.md",
-      "source_location": "L205"
+      "norm_label": "1.6 `.gitignore`",
+      "source_file": "Explanation.md",
+      "source_location": "L105"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_responsive_images_get_it_right",
-      "label": "Responsive Images: Get It Right",
+      "id": "explanation_1_7_vercel_json",
+      "label": "1.7 `vercel.json`",
       "_origin": "ast",
       "community": 177,
-      "community_name": "Responsive Design",
+      "community_name": "1. Documentation & Architecture Manifests",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "responsive images: get it right",
-      "source_file": ".agent/skills/impeccable/reference/adapt.md",
-      "source_location": "L266"
+      "norm_label": "1.7 `vercel.json`",
+      "source_file": "Explanation.md",
+      "source_location": "L113"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_safe_areas_handle_the_notch",
-      "label": "Safe Areas: Handle the Notch",
+      "id": "explanation_1_documentation_architecture_manifests",
+      "label": "1. Documentation & Architecture Manifests",
       "_origin": "ast",
       "community": 177,
-      "community_name": "Responsive Design",
+      "community_name": "1. Documentation & Architecture Manifests",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "safe areas: handle the notch",
-      "source_file": ".agent/skills/impeccable/reference/adapt.md",
-      "source_location": "L243"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_srcset_with_width_descriptors",
-      "label": "srcset with Width Descriptors",
-      "_origin": "ast",
-      "community": 177,
-      "community_name": "Responsive Design",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "srcset with width descriptors",
-      "source_file": ".agent/skills/impeccable/reference/adapt.md",
-      "source_location": "L268"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_testing_don_t_trust_devtools_alone",
-      "label": "Testing: Don't Trust DevTools Alone",
-      "_origin": "ast",
-      "community": 177,
-      "community_name": "Responsive Design",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "testing: don't trust devtools alone",
-      "source_file": ".agent/skills/impeccable/reference/adapt.md",
-      "source_location": "L304"
+      "norm_label": "1. documentation & architecture manifests",
+      "source_file": "Explanation.md",
+      "source_location": "L7"
     },
     {
       "id": "agents_skills_emil_design_eng_skill_3d_transforms_for_depth",
@@ -28609,6 +28550,78 @@
       "source_location": "L1"
     },
     {
+      "id": "agents_skills_impeccable_reference_audit_native_1_accessibility_voiceover_talkback",
+      "label": "1. Accessibility (VoiceOver / TalkBack)",
+      "_origin": "ast",
+      "community": 18,
+      "community_name": ".agents/skills/impeccable/reference/new-work.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "1. accessibility (voiceover / talkback)",
+      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
+      "source_location": "L9"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_audit_native_2_performance",
+      "label": "2. Performance",
+      "_origin": "ast",
+      "community": 18,
+      "community_name": ".agents/skills/impeccable/reference/new-work.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2. performance",
+      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
+      "source_location": "L21"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_audit_native_3_appearance_theming",
+      "label": "3. Appearance & Theming",
+      "_origin": "ast",
+      "community": 18,
+      "community_name": ".agents/skills/impeccable/reference/new-work.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. appearance & theming",
+      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
+      "source_location": "L33"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_audit_native_4_platform_conformance_critical",
+      "label": "4. Platform Conformance (CRITICAL)",
+      "_origin": "ast",
+      "community": 18,
+      "community_name": ".agents/skills/impeccable/reference/new-work.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "4. platform conformance (critical)",
+      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
+      "source_location": "L43"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_audit_native_5_adaptivity",
+      "label": "5. Adaptivity",
+      "_origin": "ast",
+      "community": 18,
+      "community_name": ".agents/skills/impeccable/reference/new-work.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "5. adaptivity",
+      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
+      "source_location": "L55"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_audit_native_diagnostic_scan",
+      "label": "Diagnostic Scan",
+      "_origin": "ast",
+      "community": 18,
+      "community_name": ".agents/skills/impeccable/reference/new-work.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "diagnostic scan",
+      "source_file": ".agents/skills/impeccable/reference/audit.native.md",
+      "source_location": "L5"
+    },
+    {
       "id": "agents_skills_impeccable_reference_audit_native_recommended_actions",
       "label": "Recommended Actions",
       "_origin": "ast",
@@ -28643,66 +28656,6 @@
       "norm_label": "craft (deprecated alias)",
       "source_file": ".agents/skills/impeccable/reference/craft.md",
       "source_location": "L1"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_degraded_documenter",
-      "label": ".agents/skills/impeccable/reference/degraded/documenter.md",
-      "_origin": "ast",
-      "community": 18,
-      "community_name": ".agents/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": ".agents/skills/impeccable/reference/degraded/documenter.md",
-      "source_file": ".agents/skills/impeccable/reference/degraded/documenter.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_degraded_documenter_impeccable_documenter",
-      "label": "Impeccable Documenter",
-      "_origin": "ast",
-      "community": 18,
-      "community_name": ".agents/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "impeccable documenter",
-      "source_file": ".agents/skills/impeccable/reference/degraded/documenter.md",
-      "source_location": "L4"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_degraded_documenter_input_contract",
-      "label": "Input Contract",
-      "_origin": "ast",
-      "community": 18,
-      "community_name": ".agents/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "input contract",
-      "source_file": ".agents/skills/impeccable/reference/degraded/documenter.md",
-      "source_location": "L10"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_degraded_documenter_output_contract",
-      "label": "Output Contract",
-      "_origin": "ast",
-      "community": 18,
-      "community_name": ".agents/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "output contract",
-      "source_file": ".agents/skills/impeccable/reference/degraded/documenter.md",
-      "source_location": "L22"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_degraded_documenter_workflow",
-      "label": "Workflow",
-      "_origin": "ast",
-      "community": 18,
-      "community_name": ".agents/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "workflow",
-      "source_file": ".agents/skills/impeccable/reference/degraded/documenter.md",
-      "source_location": "L14"
     },
     {
       "id": "agents_skills_impeccable_reference_doctor",
@@ -28909,19 +28862,19 @@
       "source_location": "L5"
     },
     {
-      "id": "agents_skills_impeccable_reference_mode_read",
-      "label": ".agents/skills/impeccable/reference/mode-read.md",
+      "id": "agents_skills_impeccable_reference_mode_operate",
+      "label": ".agents/skills/impeccable/reference/mode-operate.md",
       "_origin": "ast",
       "community": 18,
       "community_name": ".agents/skills/impeccable/reference/new-work.md",
       "file_type": "document",
       "node_kind": "page",
-      "norm_label": ".agents/skills/impeccable/reference/mode-read.md",
-      "source_file": ".agents/skills/impeccable/reference/mode-read.md",
+      "norm_label": ".agents/skills/impeccable/reference/mode-operate.md",
+      "source_file": ".agents/skills/impeccable/reference/mode-operate.md",
       "source_location": "L1"
     },
     {
-      "id": "agents_skills_impeccable_reference_mode_read_comps",
+      "id": "agents_skills_impeccable_reference_mode_operate_comps",
       "label": "Comps",
       "_origin": "ast",
       "community": 18,
@@ -28929,11 +28882,11 @@
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "comps",
-      "source_file": ".agents/skills/impeccable/reference/mode-read.md",
+      "source_file": ".agents/skills/impeccable/reference/mode-operate.md",
       "source_location": "L13"
     },
     {
-      "id": "agents_skills_impeccable_reference_mode_read_directions",
+      "id": "agents_skills_impeccable_reference_mode_operate_directions",
       "label": "Directions",
       "_origin": "ast",
       "community": 18,
@@ -28941,19 +28894,19 @@
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "directions",
-      "source_file": ".agents/skills/impeccable/reference/mode-read.md",
+      "source_file": ".agents/skills/impeccable/reference/mode-operate.md",
       "source_location": "L5"
     },
     {
-      "id": "agents_skills_impeccable_reference_mode_read_read",
-      "label": "Read",
+      "id": "agents_skills_impeccable_reference_mode_operate_operate",
+      "label": "Operate",
       "_origin": "ast",
       "community": 18,
       "community_name": ".agents/skills/impeccable/reference/new-work.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "read",
-      "source_file": ".agents/skills/impeccable/reference/mode-read.md",
+      "norm_label": "operate",
+      "source_file": ".agents/skills/impeccable/reference/mode-operate.md",
       "source_location": "L1"
     },
     {
@@ -29125,100 +29078,92 @@
       "source_location": "L151"
     },
     {
-      "id": "agent_skills_impeccable_reference_colorize",
-      "label": ".agent/skills/impeccable/reference/colorize.md",
+      "id": "vercel",
+      "label": "vercel.json",
       "_origin": "ast",
       "community": 181,
-      "community_name": ".agent/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": ".agent/skills/impeccable/reference/colorize.md",
-      "source_file": ".agent/skills/impeccable/reference/colorize.md",
+      "community_name": "web",
+      "file_type": "code",
+      "norm_label": "vercel.json",
+      "source_file": "vercel.json",
       "source_location": "L1"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_colorize_apply_at_system_scale",
-      "label": "Apply at system scale",
+      "id": "vercel_rewrites",
+      "label": "rewrites",
       "_origin": "ast",
       "community": 181,
-      "community_name": ".agent/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "apply at system scale",
-      "source_file": ".agent/skills/impeccable/reference/colorize.md",
-      "source_location": "L40"
+      "community_name": "web",
+      "file_type": "code",
+      "norm_label": "rewrites",
+      "source_file": "vercel.json",
+      "source_location": "L10"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_colorize_audit_before_choosing",
-      "label": "Audit before choosing",
+      "id": "vercel_schema",
+      "label": "$schema",
       "_origin": "ast",
       "community": 181,
-      "community_name": ".agent/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "audit before choosing",
-      "source_file": ".agent/skills/impeccable/reference/colorize.md",
-      "source_location": "L12"
+      "community_name": "web",
+      "file_type": "code",
+      "norm_label": "$schema",
+      "source_file": "vercel.json",
+      "source_location": "L2"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_colorize_choose_a_strategy",
-      "label": "Choose a strategy",
+      "id": "vercel_services",
+      "label": "services",
       "_origin": "ast",
       "community": 181,
-      "community_name": ".agent/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "choose a strategy",
-      "source_file": ".agent/skills/impeccable/reference/colorize.md",
-      "source_location": "L25"
+      "community_name": "web",
+      "file_type": "code",
+      "norm_label": "services",
+      "source_file": "vercel.json",
+      "source_location": "L3"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_colorize_contrast_and_perception",
-      "label": "Contrast and perception",
+      "id": "vercel_services_web",
+      "label": "web",
       "_origin": "ast",
       "community": 181,
-      "community_name": ".agent/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "contrast and perception",
-      "source_file": ".agent/skills/impeccable/reference/colorize.md",
-      "source_location": "L53"
+      "community_name": "web",
+      "file_type": "code",
+      "norm_label": "web",
+      "source_file": "vercel.json",
+      "source_location": "L4"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_colorize_live_mode_signature_params",
-      "label": "Live-mode signature params",
+      "id": "vercel_web_buildcommand",
+      "label": "buildCommand",
       "_origin": "ast",
       "community": 181,
-      "community_name": ".agent/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "live-mode signature params",
-      "source_file": ".agent/skills/impeccable/reference/colorize.md",
-      "source_location": "L78"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_colorize_verify",
-      "label": "Verify",
-      "_origin": "ast",
-      "community": 181,
-      "community_name": ".agent/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "verify",
-      "source_file": ".agent/skills/impeccable/reference/colorize.md",
-      "source_location": "L67"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_colorize_visitor_mode",
-      "label": "Visitor mode",
-      "_origin": "ast",
-      "community": 181,
-      "community_name": ".agent/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "visitor mode",
-      "source_file": ".agent/skills/impeccable/reference/colorize.md",
+      "community_name": "web",
+      "file_type": "code",
+      "norm_label": "buildcommand",
+      "source_file": "vercel.json",
       "source_location": "L7"
+    },
+    {
+      "id": "vercel_web_framework",
+      "label": "framework",
+      "_origin": "ast",
+      "community": 181,
+      "community_name": "web",
+      "file_type": "code",
+      "norm_label": "framework",
+      "source_file": "vercel.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "vercel_web_root",
+      "label": "root",
+      "_origin": "ast",
+      "community": 181,
+      "community_name": "web",
+      "file_type": "code",
+      "norm_label": "root",
+      "source_file": "vercel.json",
+      "source_location": "L5"
     },
     {
       "id": "agents_skills_taste_skill_library_app_analytics_note",
@@ -29609,7 +29554,7 @@
       "node_kind": "heading",
       "norm_label": "7.2 `apps/web/lib/server/supabase.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L405"
+      "source_location": "L413"
     },
     {
       "id": "agents_skills_animate_expo_skill",
@@ -30581,100 +30526,76 @@
       "source_location": "L633"
     },
     {
-      "id": "agents_skills_impeccable_reference_colorize",
-      "label": ".agents/skills/impeccable/reference/colorize.md",
+      "id": "agents_skills_impeccable_reference_hooks_constraints",
+      "label": "Constraints",
       "_origin": "ast",
       "community": 198,
-      "community_name": ".agents/skills/impeccable/reference/colorize.md",
+      "community_name": "$impeccable hooks",
       "file_type": "document",
-      "node_kind": "page",
-      "norm_label": ".agents/skills/impeccable/reference/colorize.md",
-      "source_file": ".agents/skills/impeccable/reference/colorize.md",
+      "node_kind": "heading",
+      "norm_label": "constraints",
+      "source_file": ".agents/skills/impeccable/reference/hooks.md",
+      "source_location": "L103"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_hooks_failure_modes",
+      "label": "Failure modes",
+      "_origin": "ast",
+      "community": 198,
+      "community_name": "$impeccable hooks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "failure modes",
+      "source_file": ".agents/skills/impeccable/reference/hooks.md",
+      "source_location": "L110"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_hooks_flow",
+      "label": "Flow",
+      "_origin": "ast",
+      "community": 198,
+      "community_name": "$impeccable hooks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "flow",
+      "source_file": ".agents/skills/impeccable/reference/hooks.md",
+      "source_location": "L39"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_hooks_impeccable_hooks",
+      "label": "$impeccable hooks",
+      "_origin": "ast",
+      "community": 198,
+      "community_name": "$impeccable hooks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "$impeccable hooks",
+      "source_file": ".agents/skills/impeccable/reference/hooks.md",
       "source_location": "L1"
     },
     {
-      "id": "agents_skills_impeccable_reference_colorize_apply_at_system_scale",
-      "label": "Apply at system scale",
+      "id": "agents_skills_impeccable_reference_hooks_routing",
+      "label": "Routing",
       "_origin": "ast",
       "community": 198,
-      "community_name": ".agents/skills/impeccable/reference/colorize.md",
+      "community_name": "$impeccable hooks",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "apply at system scale",
-      "source_file": ".agents/skills/impeccable/reference/colorize.md",
-      "source_location": "L40"
+      "norm_label": "routing",
+      "source_file": ".agents/skills/impeccable/reference/hooks.md",
+      "source_location": "L23"
     },
     {
-      "id": "agents_skills_impeccable_reference_colorize_audit_before_choosing",
-      "label": "Audit before choosing",
+      "id": "agents_skills_impeccable_reference_hooks_triage_findings",
+      "label": "Triage findings",
       "_origin": "ast",
       "community": 198,
-      "community_name": ".agents/skills/impeccable/reference/colorize.md",
+      "community_name": "$impeccable hooks",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "audit before choosing",
-      "source_file": ".agents/skills/impeccable/reference/colorize.md",
-      "source_location": "L12"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_colorize_choose_a_strategy",
-      "label": "Choose a strategy",
-      "_origin": "ast",
-      "community": 198,
-      "community_name": ".agents/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "choose a strategy",
-      "source_file": ".agents/skills/impeccable/reference/colorize.md",
-      "source_location": "L25"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_colorize_contrast_and_perception",
-      "label": "Contrast and perception",
-      "_origin": "ast",
-      "community": 198,
-      "community_name": ".agents/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "contrast and perception",
-      "source_file": ".agents/skills/impeccable/reference/colorize.md",
+      "norm_label": "triage findings",
+      "source_file": ".agents/skills/impeccable/reference/hooks.md",
       "source_location": "L53"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_colorize_live_mode_signature_params",
-      "label": "Live-mode signature params",
-      "_origin": "ast",
-      "community": 198,
-      "community_name": ".agents/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "live-mode signature params",
-      "source_file": ".agents/skills/impeccable/reference/colorize.md",
-      "source_location": "L78"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_colorize_verify",
-      "label": "Verify",
-      "_origin": "ast",
-      "community": 198,
-      "community_name": ".agents/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "verify",
-      "source_file": ".agents/skills/impeccable/reference/colorize.md",
-      "source_location": "L67"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_colorize_visitor_mode",
-      "label": "Visitor mode",
-      "_origin": "ast",
-      "community": 198,
-      "community_name": ".agents/skills/impeccable/reference/colorize.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "visitor mode",
-      "source_file": ".agents/skills/impeccable/reference/colorize.md",
-      "source_location": "L7"
     },
     {
       "id": "agents_skills_taste_skill_library_app_builder_note",
@@ -30757,15 +30678,15 @@
       "source_location": "L1"
     },
     {
-      "id": "agent_skills_impeccable_reference_doctor",
-      "label": ".agent/skills/impeccable/reference/doctor.md",
+      "id": "agent_skills_impeccable_reference_degraded_documenter",
+      "label": ".agent/skills/impeccable/reference/degraded/documenter.md",
       "_origin": "ast",
       "community": 20,
       "community_name": ".agent/skills/impeccable/reference/new-work.md",
       "file_type": "document",
       "node_kind": "page",
-      "norm_label": ".agent/skills/impeccable/reference/doctor.md",
-      "source_file": ".agent/skills/impeccable/reference/doctor.md",
+      "norm_label": ".agent/skills/impeccable/reference/degraded/documenter.md",
+      "source_file": ".agent/skills/impeccable/reference/degraded/documenter.md",
       "source_location": "L1"
     },
     {
@@ -30805,27 +30726,15 @@
       "source_location": "L1"
     },
     {
-      "id": "agent_skills_impeccable_reference_mode_persuade",
-      "label": ".agent/skills/impeccable/reference/mode-persuade.md",
+      "id": "agent_skills_impeccable_reference_mode_operate",
+      "label": ".agent/skills/impeccable/reference/mode-operate.md",
       "_origin": "ast",
       "community": 20,
       "community_name": ".agent/skills/impeccable/reference/new-work.md",
       "file_type": "document",
       "node_kind": "page",
-      "norm_label": ".agent/skills/impeccable/reference/mode-persuade.md",
-      "source_file": ".agent/skills/impeccable/reference/mode-persuade.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "agent_skills_impeccable_reference_mode_read",
-      "label": ".agent/skills/impeccable/reference/mode-read.md",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": ".agent/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": ".agent/skills/impeccable/reference/mode-read.md",
-      "source_file": ".agent/skills/impeccable/reference/mode-read.md",
+      "norm_label": ".agent/skills/impeccable/reference/mode-operate.md",
+      "source_file": ".agent/skills/impeccable/reference/mode-operate.md",
       "source_location": "L1"
     },
     {
@@ -30877,88 +30786,52 @@
       "source_location": "L1"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_doctor_monorepo_notes",
-      "label": "Monorepo notes",
+      "id": "d_bunno_agent_skills_impeccable_reference_degraded_documenter_impeccable_documenter",
+      "label": "Impeccable Documenter",
       "_origin": "ast",
       "community": 20,
       "community_name": ".agent/skills/impeccable/reference/new-work.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "monorepo notes",
-      "source_file": ".agent/skills/impeccable/reference/doctor.md",
-      "source_location": "L45"
+      "norm_label": "impeccable documenter",
+      "source_file": ".agent/skills/impeccable/reference/degraded/documenter.md",
+      "source_location": "L4"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_doctor_opting_out_of_the_boot_check",
-      "label": "Opting out of the boot check",
+      "id": "d_bunno_agent_skills_impeccable_reference_degraded_documenter_input_contract",
+      "label": "Input Contract",
       "_origin": "ast",
       "community": 20,
       "community_name": ".agent/skills/impeccable/reference/new-work.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "opting out of the boot check",
-      "source_file": ".agent/skills/impeccable/reference/doctor.md",
-      "source_location": "L52"
+      "norm_label": "input contract",
+      "source_file": ".agent/skills/impeccable/reference/degraded/documenter.md",
+      "source_location": "L10"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_doctor_step_1_run_the_pass",
-      "label": "Step 1: Run the pass",
+      "id": "d_bunno_agent_skills_impeccable_reference_degraded_documenter_output_contract",
+      "label": "Output Contract",
       "_origin": "ast",
       "community": 20,
       "community_name": ".agent/skills/impeccable/reference/new-work.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 1: run the pass",
-      "source_file": ".agent/skills/impeccable/reference/doctor.md",
-      "source_location": "L13"
+      "norm_label": "output contract",
+      "source_file": ".agent/skills/impeccable/reference/degraded/documenter.md",
+      "source_location": "L22"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_doctor_step_2_act_by_severity",
-      "label": "Step 2: Act by severity",
+      "id": "d_bunno_agent_skills_impeccable_reference_degraded_documenter_workflow",
+      "label": "Workflow",
       "_origin": "ast",
       "community": 20,
       "community_name": ".agent/skills/impeccable/reference/new-work.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 2: act by severity",
-      "source_file": ".agent/skills/impeccable/reference/doctor.md",
-      "source_location": "L25"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_doctor_step_3_deprecated_fields_are_binding",
-      "label": "Step 3: Deprecated fields are binding",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": ".agent/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "step 3: deprecated fields are binding",
-      "source_file": ".agent/skills/impeccable/reference/doctor.md",
-      "source_location": "L35"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_doctor_step_4_do_not_overclaim_on_truth_drift",
-      "label": "Step 4: Do not overclaim on truth drift",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": ".agent/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "step 4: do not overclaim on truth drift",
-      "source_file": ".agent/skills/impeccable/reference/doctor.md",
-      "source_location": "L39"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_doctor_what_this_owns_and_what_it_does_not",
-      "label": "What this owns, and what it does not",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": ".agent/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "what this owns, and what it does not",
-      "source_file": ".agent/skills/impeccable/reference/doctor.md",
-      "source_location": "L5"
+      "norm_label": "workflow",
+      "source_file": ".agent/skills/impeccable/reference/degraded/documenter.md",
+      "source_location": "L14"
     },
     {
       "id": "d_bunno_agent_skills_impeccable_reference_layout_apply",
@@ -31033,7 +30906,7 @@
       "source_location": "L5"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_mode_persuade_comps",
+      "id": "d_bunno_agent_skills_impeccable_reference_mode_operate_comps",
       "label": "Comps",
       "_origin": "ast",
       "community": 20,
@@ -31041,47 +30914,11 @@
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "comps",
-      "source_file": ".agent/skills/impeccable/reference/mode-persuade.md",
-      "source_location": "L11"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_mode_persuade_directions",
-      "label": "Directions",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": ".agent/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "directions",
-      "source_file": ".agent/skills/impeccable/reference/mode-persuade.md",
-      "source_location": "L5"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_mode_persuade_persuade_and_experience",
-      "label": "Persuade and Experience",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": ".agent/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "persuade and experience",
-      "source_file": ".agent/skills/impeccable/reference/mode-persuade.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_mode_read_comps",
-      "label": "Comps",
-      "_origin": "ast",
-      "community": 20,
-      "community_name": ".agent/skills/impeccable/reference/new-work.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "comps",
-      "source_file": ".agent/skills/impeccable/reference/mode-read.md",
+      "source_file": ".agent/skills/impeccable/reference/mode-operate.md",
       "source_location": "L13"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_mode_read_directions",
+      "id": "d_bunno_agent_skills_impeccable_reference_mode_operate_directions",
       "label": "Directions",
       "_origin": "ast",
       "community": 20,
@@ -31089,19 +30926,19 @@
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "directions",
-      "source_file": ".agent/skills/impeccable/reference/mode-read.md",
+      "source_file": ".agent/skills/impeccable/reference/mode-operate.md",
       "source_location": "L5"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_mode_read_read",
-      "label": "Read",
+      "id": "d_bunno_agent_skills_impeccable_reference_mode_operate_operate",
+      "label": "Operate",
       "_origin": "ast",
       "community": 20,
       "community_name": ".agent/skills/impeccable/reference/new-work.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "read",
-      "source_file": ".agent/skills/impeccable/reference/mode-read.md",
+      "norm_label": "operate",
+      "source_file": ".agent/skills/impeccable/reference/mode-operate.md",
       "source_location": "L1"
     },
     {
@@ -33100,6 +32937,105 @@
       "source_location": "L1"
     },
     {
+      "id": "apps_web_package_devdependencies",
+      "label": "devDependencies",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "devdependencies",
+      "source_file": "apps/web/package.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "apps_web_package_devdependencies_autoprefixer",
+      "label": "autoprefixer",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "autoprefixer",
+      "source_file": "apps/web/package.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "apps_web_package_devdependencies_postcss",
+      "label": "postcss",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "postcss",
+      "source_file": "apps/web/package.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "apps_web_package_devdependencies_tailwindcss",
+      "label": "tailwindcss",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "tailwindcss",
+      "source_file": "apps/web/package.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "apps_web_package_devdependencies_types_node",
+      "label": "@types/node",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "@types/node",
+      "source_file": "apps/web/package.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "apps_web_package_devdependencies_types_react",
+      "label": "@types/react",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "@types/react",
+      "source_file": "apps/web/package.json",
+      "source_location": "L32"
+    },
+    {
+      "id": "apps_web_package_devdependencies_types_react_dom",
+      "label": "@types/react-dom",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "@types/react-dom",
+      "source_file": "apps/web/package.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "apps_web_package_devdependencies_typescript",
+      "label": "typescript",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "typescript",
+      "source_file": "apps/web/package.json",
+      "source_location": "L37"
+    },
+    {
+      "id": "apps_web_package_devdependencies_vitest",
+      "label": "vitest",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "vitest",
+      "source_file": "apps/web/package.json",
+      "source_location": "L38"
+    },
+    {
       "id": "apps_web_package_name",
       "label": "name",
       "_origin": "ast",
@@ -33141,6 +33077,28 @@
       "file_type": "code",
       "norm_label": "version",
       "source_file": "apps/web/package.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "apps_web_tailwind_config",
+      "label": "tailwind.config.ts",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "tailwind.config.ts",
+      "source_file": "apps/web/tailwind.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "apps_web_tailwind_config_config",
+      "label": "config",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "config",
+      "source_file": "apps/web/tailwind.config.ts",
       "source_location": "L3"
     },
     {
@@ -33254,6 +33212,17 @@
       "source_location": "L35"
     },
     {
+      "id": "ref_razorpay",
+      "label": "razorpay",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "razorpay",
+      "source_file": "apps/web/package.json",
+      "source_location": "L22"
+    },
+    {
       "id": "ref_react_dom",
       "label": "react-dom",
       "_origin": "ast",
@@ -33285,6 +33254,17 @@
       "norm_label": "tailwind-merge",
       "source_file": "apps/web/package.json",
       "source_location": "L27"
+    },
+    {
+      "id": "ref_tailwindcss",
+      "label": "tailwindcss",
+      "_origin": "ast",
+      "community": 229,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "tailwindcss",
+      "source_file": "apps/web/package.json",
+      "source_location": "L36"
     },
     {
       "id": "ref_types_react",
@@ -33971,6 +33951,17 @@
       "source_location": "L1"
     },
     {
+      "id": "apps_web_components_heroradialdispersion",
+      "label": "HeroRadialDispersion.tsx",
+      "_origin": "ast",
+      "community": 231,
+      "community_name": "page.tsx",
+      "file_type": "code",
+      "norm_label": "heroradialdispersion.tsx",
+      "source_file": "apps/web/components/HeroRadialDispersion.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "apps_web_components_navigationoverlay",
       "label": "NavigationOverlay.tsx",
       "_origin": "ast",
@@ -34037,6 +34028,17 @@
       "source_location": "L21"
     },
     {
+      "id": "apps_web_hooks_usescrollprogress",
+      "label": "useScrollProgress.ts",
+      "_origin": "ast",
+      "community": 231,
+      "community_name": "page.tsx",
+      "file_type": "code",
+      "norm_label": "usescrollprogress.ts",
+      "source_file": "apps/web/hooks/useScrollProgress.ts",
+      "source_location": "L1"
+    },
+    {
       "id": "apps_web_hooks_usetoast",
       "label": "useToast.tsx",
       "_origin": "ast",
@@ -34090,7 +34092,7 @@
       "node_kind": "heading",
       "norm_label": "6.14 `apps/web/app/layout.tsx` & `apps/web/app/page.tsx`",
       "source_file": "Explanation.md",
-      "source_location": "L379"
+      "source_location": "L387"
     },
     {
       "id": "packages_shared_src_types_index",
@@ -34113,7 +34115,7 @@
       "node_kind": "heading",
       "norm_label": "3.1 `packages/shared/src/types/index.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L142"
+      "source_location": "L149"
     },
     {
       "id": "packages_shared_tsconfig",
@@ -34523,17 +34525,6 @@
       "source_location": "L21"
     },
     {
-      "id": "ref_razorpay",
-      "label": "razorpay",
-      "_origin": "ast",
-      "community": 234,
-      "community_name": "routeHandlers.test.ts",
-      "file_type": "concept",
-      "norm_label": "razorpay",
-      "source_file": "apps/web/package.json",
-      "source_location": "L22"
-    },
-    {
       "id": "ref_server_only",
       "label": "server-only",
       "_origin": "ast",
@@ -34545,18 +34536,6 @@
       "source_location": "L26"
     },
     {
-      "id": "explanation_7_10_apps_web_app_api_checkout_create_order_route_ts",
-      "label": "7.10 `apps/web/app/api/checkout/create-order/route.ts`",
-      "_origin": "ast",
-      "community": 234,
-      "community_name": "routeHandlers.test.ts",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "7.10 `apps/web/app/api/checkout/create-order/route.ts`",
-      "source_file": "Explanation.md",
-      "source_location": "L479"
-    },
-    {
       "id": "explanation_6_10_apps_web_components_productdetailmodal_tsx",
       "label": "6.10 `apps/web/components/ProductDetailModal.tsx`",
       "_origin": "ast",
@@ -34566,7 +34545,7 @@
       "node_kind": "heading",
       "norm_label": "6.10 `apps/web/components/productdetailmodal.tsx`",
       "source_file": "Explanation.md",
-      "source_location": "L351"
+      "source_location": "L359"
     },
     {
       "id": "explanation_6_11_apps_web_components_cartdrawer_tsx",
@@ -34578,7 +34557,7 @@
       "node_kind": "heading",
       "norm_label": "6.11 `apps/web/components/cartdrawer.tsx`",
       "source_file": "Explanation.md",
-      "source_location": "L358"
+      "source_location": "L366"
     },
     {
       "id": "explanation_6_12_apps_web_components_ourwoolsection_tsx",
@@ -34590,7 +34569,7 @@
       "node_kind": "heading",
       "norm_label": "6.12 `apps/web/components/ourwoolsection.tsx`",
       "source_file": "Explanation.md",
-      "source_location": "L367"
+      "source_location": "L375"
     },
     {
       "id": "explanation_6_13_apps_web_components_footer_tsx",
@@ -34602,7 +34581,7 @@
       "node_kind": "heading",
       "norm_label": "6.13 `apps/web/components/footer.tsx`",
       "source_file": "Explanation.md",
-      "source_location": "L373"
+      "source_location": "L381"
     },
     {
       "id": "explanation_6_15_apps_web_public_images_tuto_jpeg",
@@ -34614,7 +34593,7 @@
       "node_kind": "heading",
       "norm_label": "6.15 `apps/web/public/images/tuto.jpeg`",
       "source_file": "Explanation.md",
-      "source_location": "L387"
+      "source_location": "L395"
     },
     {
       "id": "explanation_6_1_apps_web_package_json",
@@ -34626,7 +34605,7 @@
       "node_kind": "heading",
       "norm_label": "6.1 `apps/web/package.json`",
       "source_file": "Explanation.md",
-      "source_location": "L279"
+      "source_location": "L286"
     },
     {
       "id": "explanation_6_2_apps_web_app_globals_css",
@@ -34638,7 +34617,7 @@
       "node_kind": "heading",
       "norm_label": "6.2 `apps/web/app/globals.css`",
       "source_file": "Explanation.md",
-      "source_location": "L294"
+      "source_location": "L302"
     },
     {
       "id": "explanation_6_2_apps_web_next_config_mjs",
@@ -34650,7 +34629,7 @@
       "node_kind": "heading",
       "norm_label": "6.2 `apps/web/next.config.mjs`",
       "source_file": "Explanation.md",
-      "source_location": "L286"
+      "source_location": "L294"
     },
     {
       "id": "explanation_6_3_apps_web_hooks_usescrollprogress_ts",
@@ -34662,7 +34641,7 @@
       "node_kind": "heading",
       "norm_label": "6.3 `apps/web/hooks/usescrollprogress.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L301"
+      "source_location": "L309"
     },
     {
       "id": "explanation_6_4_apps_web_hooks_usetoast_tsx_apps_web_components_toast_tsx",
@@ -34674,7 +34653,7 @@
       "node_kind": "heading",
       "norm_label": "6.4 `apps/web/hooks/usetoast.tsx` & `apps/web/components/toast.tsx`",
       "source_file": "Explanation.md",
-      "source_location": "L307"
+      "source_location": "L315"
     },
     {
       "id": "explanation_6_5_apps_web_hooks_usecart_tsx",
@@ -34686,7 +34665,7 @@
       "node_kind": "heading",
       "norm_label": "6.5 `apps/web/hooks/usecart.tsx`",
       "source_file": "Explanation.md",
-      "source_location": "L313"
+      "source_location": "L321"
     },
     {
       "id": "explanation_6_6_apps_web_components_header_tsx",
@@ -34698,7 +34677,7 @@
       "node_kind": "heading",
       "norm_label": "6.6 `apps/web/components/header.tsx`",
       "source_file": "Explanation.md",
-      "source_location": "L319"
+      "source_location": "L327"
     },
     {
       "id": "explanation_6_7_apps_web_components_navigationoverlay_tsx",
@@ -34710,7 +34689,7 @@
       "node_kind": "heading",
       "norm_label": "6.7 `apps/web/components/navigationoverlay.tsx`",
       "source_file": "Explanation.md",
-      "source_location": "L327"
+      "source_location": "L335"
     },
     {
       "id": "explanation_6_8_apps_web_components_heroradialdispersion_tsx",
@@ -34722,7 +34701,7 @@
       "node_kind": "heading",
       "norm_label": "6.8 `apps/web/components/heroradialdispersion.tsx`",
       "source_file": "Explanation.md",
-      "source_location": "L335"
+      "source_location": "L343"
     },
     {
       "id": "explanation_6_9_apps_web_components_collectiongrid_tsx",
@@ -34734,7 +34713,7 @@
       "node_kind": "heading",
       "norm_label": "6.9 `apps/web/components/collectiongrid.tsx`",
       "source_file": "Explanation.md",
-      "source_location": "L343"
+      "source_location": "L351"
     },
     {
       "id": "explanation_6_frontend_storefront_application_apps_web",
@@ -34746,7 +34725,7 @@
       "node_kind": "heading",
       "norm_label": "6. frontend storefront application (`apps/web/`)",
       "source_file": "Explanation.md",
-      "source_location": "L277"
+      "source_location": "L284"
     },
     {
       "id": "apps_api_package_dependencies",
@@ -35297,7 +35276,7 @@
       "node_kind": "heading",
       "norm_label": "7.3 `apps/web/lib/server/razorpay.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L417"
+      "source_location": "L425"
     },
     {
       "id": "agent_skills_impeccable_reference_extract",
@@ -35405,7 +35384,7 @@
       "node_kind": "heading",
       "norm_label": "5.10 `apps/api/tests/security.test.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L269"
+      "source_location": "L276"
     },
     {
       "id": "explanation_5_1_apps_api_src_config_env_ts",
@@ -35417,7 +35396,7 @@
       "node_kind": "heading",
       "norm_label": "5.1 `apps/api/src/config/env.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L202"
+      "source_location": "L209"
     },
     {
       "id": "explanation_5_2_apps_api_src_utils_logger_ts",
@@ -35429,7 +35408,7 @@
       "node_kind": "heading",
       "norm_label": "5.2 `apps/api/src/utils/logger.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L209"
+      "source_location": "L216"
     },
     {
       "id": "explanation_5_3_apps_api_src_services_supabase_ts",
@@ -35441,7 +35420,7 @@
       "node_kind": "heading",
       "norm_label": "5.3 `apps/api/src/services/supabase.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L215"
+      "source_location": "L222"
     },
     {
       "id": "explanation_5_4_apps_api_src_services_razorpay_ts",
@@ -35453,7 +35432,7 @@
       "node_kind": "heading",
       "norm_label": "5.4 `apps/api/src/services/razorpay.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L223"
+      "source_location": "L230"
     },
     {
       "id": "explanation_5_5_apps_api_src_services_resend_ts",
@@ -35465,7 +35444,7 @@
       "node_kind": "heading",
       "norm_label": "5.5 `apps/api/src/services/resend.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L231"
+      "source_location": "L238"
     },
     {
       "id": "explanation_5_6_apps_api_src_middleware_security_ts",
@@ -35477,7 +35456,7 @@
       "node_kind": "heading",
       "norm_label": "5.6 `apps/api/src/middleware/security.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L237"
+      "source_location": "L244"
     },
     {
       "id": "explanation_5_7_apps_api_src_modules_checkout_checkoutcontroller_ts_checkoutroutes_ts",
@@ -35489,7 +35468,7 @@
       "node_kind": "heading",
       "norm_label": "5.7 `apps/api/src/modules/checkout/checkoutcontroller.ts` & `checkoutroutes.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L246"
+      "source_location": "L253"
     },
     {
       "id": "explanation_5_8_apps_api_src_modules_webhooks_razorpaywebhook_ts",
@@ -35501,7 +35480,7 @@
       "node_kind": "heading",
       "norm_label": "5.8 `apps/api/src/modules/webhooks/razorpaywebhook.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L254"
+      "source_location": "L261"
     },
     {
       "id": "explanation_5_9_apps_api_src_app_ts_apps_api_src_index_ts",
@@ -35513,7 +35492,7 @@
       "node_kind": "heading",
       "norm_label": "5.9 `apps/api/src/app.ts` & `apps/api/src/index.ts`",
       "source_file": "Explanation.md",
-      "source_location": "L262"
+      "source_location": "L269"
     },
     {
       "id": "explanation_5_backend_api_service_apps_api",
@@ -35525,7 +35504,7 @@
       "node_kind": "heading",
       "norm_label": "5. backend api service (`apps/api/`)",
       "source_file": "Explanation.md",
-      "source_location": "L200"
+      "source_location": "L207"
     },
     {
       "id": "apps_api_package_devdependencies",
@@ -35781,103 +35760,64 @@
       "source_location": "L28"
     },
     {
-      "id": "apps_web_package_devdependencies",
-      "label": "devDependencies",
+      "id": "agents_skills_impeccable_reference_degraded_documenter",
+      "label": ".agents/skills/impeccable/reference/degraded/documenter.md",
       "_origin": "ast",
       "community": 246,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "devdependencies",
-      "source_file": "apps/web/package.json",
-      "source_location": "L30"
+      "community_name": "Impeccable Documenter",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": ".agents/skills/impeccable/reference/degraded/documenter.md",
+      "source_file": ".agents/skills/impeccable/reference/degraded/documenter.md",
+      "source_location": "L1"
     },
     {
-      "id": "apps_web_package_devdependencies_autoprefixer",
-      "label": "autoprefixer",
+      "id": "agents_skills_impeccable_reference_degraded_documenter_impeccable_documenter",
+      "label": "Impeccable Documenter",
       "_origin": "ast",
       "community": 246,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "autoprefixer",
-      "source_file": "apps/web/package.json",
-      "source_location": "L34"
+      "community_name": "Impeccable Documenter",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "impeccable documenter",
+      "source_file": ".agents/skills/impeccable/reference/degraded/documenter.md",
+      "source_location": "L4"
     },
     {
-      "id": "apps_web_package_devdependencies_postcss",
-      "label": "postcss",
+      "id": "agents_skills_impeccable_reference_degraded_documenter_input_contract",
+      "label": "Input Contract",
       "_origin": "ast",
       "community": 246,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "postcss",
-      "source_file": "apps/web/package.json",
-      "source_location": "L35"
+      "community_name": "Impeccable Documenter",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "input contract",
+      "source_file": ".agents/skills/impeccable/reference/degraded/documenter.md",
+      "source_location": "L10"
     },
     {
-      "id": "apps_web_package_devdependencies_tailwindcss",
-      "label": "tailwindcss",
+      "id": "agents_skills_impeccable_reference_degraded_documenter_output_contract",
+      "label": "Output Contract",
       "_origin": "ast",
       "community": 246,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "tailwindcss",
-      "source_file": "apps/web/package.json",
-      "source_location": "L36"
+      "community_name": "Impeccable Documenter",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "output contract",
+      "source_file": ".agents/skills/impeccable/reference/degraded/documenter.md",
+      "source_location": "L22"
     },
     {
-      "id": "apps_web_package_devdependencies_types_node",
-      "label": "@types/node",
+      "id": "agents_skills_impeccable_reference_degraded_documenter_workflow",
+      "label": "Workflow",
       "_origin": "ast",
       "community": 246,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "@types/node",
-      "source_file": "apps/web/package.json",
-      "source_location": "L31"
-    },
-    {
-      "id": "apps_web_package_devdependencies_types_react",
-      "label": "@types/react",
-      "_origin": "ast",
-      "community": 246,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "@types/react",
-      "source_file": "apps/web/package.json",
-      "source_location": "L32"
-    },
-    {
-      "id": "apps_web_package_devdependencies_types_react_dom",
-      "label": "@types/react-dom",
-      "_origin": "ast",
-      "community": 246,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "@types/react-dom",
-      "source_file": "apps/web/package.json",
-      "source_location": "L33"
-    },
-    {
-      "id": "apps_web_package_devdependencies_typescript",
-      "label": "typescript",
-      "_origin": "ast",
-      "community": 246,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "typescript",
-      "source_file": "apps/web/package.json",
-      "source_location": "L37"
-    },
-    {
-      "id": "apps_web_package_devdependencies_vitest",
-      "label": "vitest",
-      "_origin": "ast",
-      "community": 246,
-      "community_name": "devDependencies",
-      "file_type": "code",
-      "norm_label": "vitest",
-      "source_file": "apps/web/package.json",
-      "source_location": "L38"
+      "community_name": "Impeccable Documenter",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "workflow",
+      "source_file": ".agents/skills/impeccable/reference/degraded/documenter.md",
+      "source_location": "L14"
     },
     {
       "id": "d_bunno_agent_skills_impeccable_reference_audit_native_1_accessibility_voiceover_talkback",
@@ -35952,73 +35892,99 @@
       "source_location": "L5"
     },
     {
-      "id": "agent_skills_impeccable_reference_mode_operate",
-      "label": ".agent/skills/impeccable/reference/mode-operate.md",
+      "id": "agent_skills_impeccable_reference_mode_persuade",
+      "label": ".agent/skills/impeccable/reference/mode-persuade.md",
       "_origin": "ast",
       "community": 248,
-      "community_name": "Operate",
+      "community_name": "Persuade and Experience",
       "file_type": "document",
       "node_kind": "page",
-      "norm_label": ".agent/skills/impeccable/reference/mode-operate.md",
-      "source_file": ".agent/skills/impeccable/reference/mode-operate.md",
+      "norm_label": ".agent/skills/impeccable/reference/mode-persuade.md",
+      "source_file": ".agent/skills/impeccable/reference/mode-persuade.md",
       "source_location": "L1"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_mode_operate_comps",
+      "id": "d_bunno_agent_skills_impeccable_reference_mode_persuade_comps",
       "label": "Comps",
       "_origin": "ast",
       "community": 248,
-      "community_name": "Operate",
+      "community_name": "Persuade and Experience",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "comps",
-      "source_file": ".agent/skills/impeccable/reference/mode-operate.md",
-      "source_location": "L13"
+      "source_file": ".agent/skills/impeccable/reference/mode-persuade.md",
+      "source_location": "L11"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_mode_operate_directions",
+      "id": "d_bunno_agent_skills_impeccable_reference_mode_persuade_directions",
       "label": "Directions",
       "_origin": "ast",
       "community": 248,
-      "community_name": "Operate",
+      "community_name": "Persuade and Experience",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "directions",
-      "source_file": ".agent/skills/impeccable/reference/mode-operate.md",
+      "source_file": ".agent/skills/impeccable/reference/mode-persuade.md",
       "source_location": "L5"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_mode_operate_operate",
-      "label": "Operate",
+      "id": "d_bunno_agent_skills_impeccable_reference_mode_persuade_persuade_and_experience",
+      "label": "Persuade and Experience",
       "_origin": "ast",
       "community": 248,
-      "community_name": "Operate",
+      "community_name": "Persuade and Experience",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "operate",
-      "source_file": ".agent/skills/impeccable/reference/mode-operate.md",
+      "norm_label": "persuade and experience",
+      "source_file": ".agent/skills/impeccable/reference/mode-persuade.md",
       "source_location": "L1"
     },
     {
-      "id": "apps_web_components_heroradialdispersion",
-      "label": "HeroRadialDispersion.tsx",
+      "id": "agent_skills_impeccable_reference_mode_read",
+      "label": ".agent/skills/impeccable/reference/mode-read.md",
       "_origin": "ast",
       "community": 249,
-      "community_name": "HeroRadialDispersion.tsx",
-      "file_type": "code",
-      "norm_label": "heroradialdispersion.tsx",
-      "source_file": "apps/web/components/HeroRadialDispersion.tsx",
+      "community_name": "Read",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": ".agent/skills/impeccable/reference/mode-read.md",
+      "source_file": ".agent/skills/impeccable/reference/mode-read.md",
       "source_location": "L1"
     },
     {
-      "id": "apps_web_hooks_usescrollprogress",
-      "label": "useScrollProgress.ts",
+      "id": "d_bunno_agent_skills_impeccable_reference_mode_read_comps",
+      "label": "Comps",
       "_origin": "ast",
       "community": 249,
-      "community_name": "HeroRadialDispersion.tsx",
-      "file_type": "code",
-      "norm_label": "usescrollprogress.ts",
-      "source_file": "apps/web/hooks/useScrollProgress.ts",
+      "community_name": "Read",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "comps",
+      "source_file": ".agent/skills/impeccable/reference/mode-read.md",
+      "source_location": "L13"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_mode_read_directions",
+      "label": "Directions",
+      "_origin": "ast",
+      "community": 249,
+      "community_name": "Read",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "directions",
+      "source_file": ".agent/skills/impeccable/reference/mode-read.md",
+      "source_location": "L5"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_mode_read_read",
+      "label": "Read",
+      "_origin": "ast",
+      "community": 249,
+      "community_name": "Read",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "read",
+      "source_file": ".agent/skills/impeccable/reference/mode-read.md",
       "source_location": "L1"
     },
     {
@@ -36153,37 +36119,52 @@
       "source_location": "L1"
     },
     {
-      "id": "apps_web_tailwind_config",
-      "label": "tailwind.config.ts",
+      "id": "agents_skills_impeccable_reference_mode_read",
+      "label": ".agents/skills/impeccable/reference/mode-read.md",
       "_origin": "ast",
       "community": 252,
-      "community_name": "tailwind.config.ts",
-      "file_type": "code",
-      "norm_label": "tailwind.config.ts",
-      "source_file": "apps/web/tailwind.config.ts",
+      "community_name": "Read",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": ".agents/skills/impeccable/reference/mode-read.md",
+      "source_file": ".agents/skills/impeccable/reference/mode-read.md",
       "source_location": "L1"
     },
     {
-      "id": "apps_web_tailwind_config_config",
-      "label": "config",
+      "id": "agents_skills_impeccable_reference_mode_read_comps",
+      "label": "Comps",
       "_origin": "ast",
       "community": 252,
-      "community_name": "tailwind.config.ts",
-      "file_type": "code",
-      "norm_label": "config",
-      "source_file": "apps/web/tailwind.config.ts",
-      "source_location": "L3"
+      "community_name": "Read",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "comps",
+      "source_file": ".agents/skills/impeccable/reference/mode-read.md",
+      "source_location": "L13"
     },
     {
-      "id": "ref_tailwindcss",
-      "label": "tailwindcss",
+      "id": "agents_skills_impeccable_reference_mode_read_directions",
+      "label": "Directions",
       "_origin": "ast",
       "community": 252,
-      "community_name": "tailwind.config.ts",
-      "file_type": "concept",
-      "norm_label": "tailwindcss",
-      "source_file": "apps/web/package.json",
-      "source_location": "L36"
+      "community_name": "Read",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "directions",
+      "source_file": ".agents/skills/impeccable/reference/mode-read.md",
+      "source_location": "L5"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_mode_read_read",
+      "label": "Read",
+      "_origin": "ast",
+      "community": 252,
+      "community_name": "Read",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "read",
+      "source_file": ".agents/skills/impeccable/reference/mode-read.md",
+      "source_location": "L1"
     },
     {
       "id": "apps_web_package_scripts",
@@ -36448,66 +36429,6 @@
       "norm_label": "supertest",
       "source_file": "apps/api/package.json",
       "source_location": "L34"
-    },
-    {
-      "id": "agent_skills_impeccable_reference_degraded_documenter",
-      "label": ".agent/skills/impeccable/reference/degraded/documenter.md",
-      "_origin": "ast",
-      "community": 258,
-      "community_name": "Impeccable Documenter",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": ".agent/skills/impeccable/reference/degraded/documenter.md",
-      "source_file": ".agent/skills/impeccable/reference/degraded/documenter.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_degraded_documenter_impeccable_documenter",
-      "label": "Impeccable Documenter",
-      "_origin": "ast",
-      "community": 258,
-      "community_name": "Impeccable Documenter",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "impeccable documenter",
-      "source_file": ".agent/skills/impeccable/reference/degraded/documenter.md",
-      "source_location": "L4"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_degraded_documenter_input_contract",
-      "label": "Input Contract",
-      "_origin": "ast",
-      "community": 258,
-      "community_name": "Impeccable Documenter",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "input contract",
-      "source_file": ".agent/skills/impeccable/reference/degraded/documenter.md",
-      "source_location": "L10"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_degraded_documenter_output_contract",
-      "label": "Output Contract",
-      "_origin": "ast",
-      "community": 258,
-      "community_name": "Impeccable Documenter",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "output contract",
-      "source_file": ".agent/skills/impeccable/reference/degraded/documenter.md",
-      "source_location": "L22"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_degraded_documenter_workflow",
-      "label": "Workflow",
-      "_origin": "ast",
-      "community": 258,
-      "community_name": "Impeccable Documenter",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "workflow",
-      "source_file": ".agent/skills/impeccable/reference/degraded/documenter.md",
-      "source_location": "L14"
     },
     {
       "id": "agents_skills_review_animations_skill",
@@ -36882,54 +36803,6 @@
       "norm_label": "nextconfig",
       "source_file": "apps/web/next.config.mjs",
       "source_location": "L2"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_mode_operate",
-      "label": ".agents/skills/impeccable/reference/mode-operate.md",
-      "_origin": "ast",
-      "community": 262,
-      "community_name": "Operate",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": ".agents/skills/impeccable/reference/mode-operate.md",
-      "source_file": ".agents/skills/impeccable/reference/mode-operate.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_mode_operate_comps",
-      "label": "Comps",
-      "_origin": "ast",
-      "community": 262,
-      "community_name": "Operate",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "comps",
-      "source_file": ".agents/skills/impeccable/reference/mode-operate.md",
-      "source_location": "L13"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_mode_operate_directions",
-      "label": "Directions",
-      "_origin": "ast",
-      "community": 262,
-      "community_name": "Operate",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "directions",
-      "source_file": ".agents/skills/impeccable/reference/mode-operate.md",
-      "source_location": "L5"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_mode_operate_operate",
-      "label": "Operate",
-      "_origin": "ast",
-      "community": 262,
-      "community_name": "Operate",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "operate",
-      "source_file": ".agents/skills/impeccable/reference/mode-operate.md",
-      "source_location": "L1"
     },
     {
       "id": "apps_web_postcss_config",
@@ -37965,7 +37838,7 @@
       "label": ".agents/skills/impeccable/reference/adapt.md",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "page",
       "norm_label": ".agents/skills/impeccable/reference/adapt.md",
@@ -37977,7 +37850,7 @@
       "label": "Assess Adaptation Challenge",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "assess adaptation challenge",
@@ -37985,23 +37858,11 @@
       "source_location": "L9"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_breakpoints_content_driven",
-      "label": "Breakpoints: Content-Driven",
-      "_origin": "ast",
-      "community": 32,
-      "community_name": "Responsive Design",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "breakpoints: content-driven",
-      "source_file": ".agents/skills/impeccable/reference/adapt.md",
-      "source_location": "L211"
-    },
-    {
       "id": "agents_skills_impeccable_reference_adapt_content_adaptation",
       "label": "Content Adaptation",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "content adaptation",
@@ -38013,7 +37874,7 @@
       "label": "Desktop Adaptation (Mobile \u2192 Desktop)",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "desktop adaptation (mobile \u2192 desktop)",
@@ -38021,23 +37882,11 @@
       "source_location": "L78"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_detect_input_method_not_just_screen_size",
-      "label": "Detect Input Method, Not Just Screen Size",
-      "_origin": "ast",
-      "community": 32,
-      "community_name": "Responsive Design",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "detect input method, not just screen size",
-      "source_file": ".agents/skills/impeccable/reference/adapt.md",
-      "source_location": "L215"
-    },
-    {
       "id": "agents_skills_impeccable_reference_adapt_email_adaptation_web_email",
       "label": "Email Adaptation (Web \u2192 Email)",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "email adaptation (web \u2192 email)",
@@ -38049,7 +37898,7 @@
       "label": "Implement Adaptations",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "implement adaptations",
@@ -38057,23 +37906,11 @@
       "source_location": "L126"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_layout_adaptation_patterns",
-      "label": "Layout Adaptation Patterns",
-      "_origin": "ast",
-      "community": 32,
-      "community_name": "Responsive Design",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "layout adaptation patterns",
-      "source_file": ".agents/skills/impeccable/reference/adapt.md",
-      "source_location": "L300"
-    },
-    {
       "id": "agents_skills_impeccable_reference_adapt_layout_adaptation_techniques",
       "label": "Layout Adaptation Techniques",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "layout adaptation techniques",
@@ -38085,7 +37922,7 @@
       "label": "Mobile Adaptation (Desktop \u2192 Mobile)",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "mobile adaptation (desktop \u2192 mobile)",
@@ -38093,23 +37930,107 @@
       "source_location": "L37"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_mobile_first_write_it_right",
-      "label": "Mobile-First: Write It Right",
+      "id": "agents_skills_impeccable_reference_adapt_native",
+      "label": ".agents/skills/impeccable/reference/adapt.native.md",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": ".agents/skills/impeccable/reference/adapt.native.md",
+      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_adapt_native_adaptation_strategies",
+      "label": "Adaptation Strategies",
+      "_origin": "ast",
+      "community": 32,
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "mobile-first: write it right",
-      "source_file": ".agents/skills/impeccable/reference/adapt.md",
-      "source_location": "L207"
+      "norm_label": "adaptation strategies",
+      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L11"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_adapt_native_assess_adaptation_challenge",
+      "label": "Assess Adaptation Challenge",
+      "_origin": "ast",
+      "community": 32,
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "assess adaptation challenge",
+      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L5"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_adapt_native_implement_verify",
+      "label": "Implement & Verify",
+      "_origin": "ast",
+      "community": 32,
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "implement & verify",
+      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L45"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_adapt_native_orientation_foldables",
+      "label": "Orientation & foldables",
+      "_origin": "ast",
+      "community": 32,
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "orientation & foldables",
+      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L20"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_adapt_native_phone_tablet_ipad_large_screens",
+      "label": "Phone \u2192 Tablet (iPad / large screens)",
+      "_origin": "ast",
+      "community": 32,
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "phone \u2192 tablet (ipad / large screens)",
+      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L13"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_adapt_native_platform_platform_ios_android",
+      "label": "Platform \u2192 platform (iOS \u2194 Android)",
+      "_origin": "ast",
+      "community": 32,
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "platform \u2192 platform (ios \u2194 android)",
+      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L25"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_adapt_native_web_native_porting_a_website_or_web_app",
+      "label": "Web \u2192 native (porting a website or web app)",
+      "_origin": "ast",
+      "community": 32,
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "web \u2192 native (porting a website or web app)",
+      "source_file": ".agents/skills/impeccable/reference/adapt.native.md",
+      "source_location": "L41"
     },
     {
       "id": "agents_skills_impeccable_reference_adapt_navigation_adaptation",
       "label": "Navigation Adaptation",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "navigation adaptation",
@@ -38117,23 +38038,11 @@
       "source_location": "L161"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_picture_element_for_art_direction",
-      "label": "Picture Element for Art Direction",
-      "_origin": "ast",
-      "community": 32,
-      "community_name": "Responsive Design",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "picture element for art direction",
-      "source_file": ".agents/skills/impeccable/reference/adapt.md",
-      "source_location": "L288"
-    },
-    {
       "id": "agents_skills_impeccable_reference_adapt_plan_adaptation_strategy",
       "label": "Plan Adaptation Strategy",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "plan adaptation strategy",
@@ -38145,7 +38054,7 @@
       "label": "Print Adaptation (Screen \u2192 Print)",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "print adaptation (screen \u2192 print)",
@@ -38157,7 +38066,7 @@
       "label": "Reference Material",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "reference material",
@@ -38169,7 +38078,7 @@
       "label": "Responsive Breakpoints",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "responsive breakpoints",
@@ -38177,59 +38086,11 @@
       "source_location": "L130"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_responsive_design",
-      "label": "Responsive Design",
-      "_origin": "ast",
-      "community": 32,
-      "community_name": "Responsive Design",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "responsive design",
-      "source_file": ".agents/skills/impeccable/reference/adapt.md",
-      "source_location": "L205"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_adapt_responsive_images_get_it_right",
-      "label": "Responsive Images: Get It Right",
-      "_origin": "ast",
-      "community": 32,
-      "community_name": "Responsive Design",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "responsive images: get it right",
-      "source_file": ".agents/skills/impeccable/reference/adapt.md",
-      "source_location": "L266"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_adapt_safe_areas_handle_the_notch",
-      "label": "Safe Areas: Handle the Notch",
-      "_origin": "ast",
-      "community": 32,
-      "community_name": "Responsive Design",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "safe areas: handle the notch",
-      "source_file": ".agents/skills/impeccable/reference/adapt.md",
-      "source_location": "L243"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_adapt_srcset_with_width_descriptors",
-      "label": "srcset with Width Descriptors",
-      "_origin": "ast",
-      "community": 32,
-      "community_name": "Responsive Design",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "srcset with width descriptors",
-      "source_file": ".agents/skills/impeccable/reference/adapt.md",
-      "source_location": "L268"
-    },
-    {
       "id": "agents_skills_impeccable_reference_adapt_tablet_adaptation_hybrid_approach",
       "label": "Tablet Adaptation (Hybrid Approach)",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "tablet adaptation (hybrid approach)",
@@ -38237,23 +38098,11 @@
       "source_location": "L64"
     },
     {
-      "id": "agents_skills_impeccable_reference_adapt_testing_don_t_trust_devtools_alone",
-      "label": "Testing: Don't Trust DevTools Alone",
-      "_origin": "ast",
-      "community": 32,
-      "community_name": "Responsive Design",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "testing: don't trust devtools alone",
-      "source_file": ".agents/skills/impeccable/reference/adapt.md",
-      "source_location": "L304"
-    },
-    {
       "id": "agents_skills_impeccable_reference_adapt_touch_adaptation",
       "label": "Touch Adaptation",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "touch adaptation",
@@ -38265,7 +38114,7 @@
       "label": "Verify Adaptations",
       "_origin": "ast",
       "community": 32,
-      "community_name": "Responsive Design",
+      "community_name": ".agents/skills/impeccable/reference/adapt.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "verify adaptations",
@@ -39189,7 +39038,7 @@
       "label": ".agent/skills/impeccable/reference/adapt.md",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "page",
       "norm_label": ".agent/skills/impeccable/reference/adapt.md",
@@ -39197,23 +39046,11 @@
       "source_location": "L1"
     },
     {
-      "id": "agent_skills_impeccable_reference_adapt_native",
-      "label": ".agent/skills/impeccable/reference/adapt.native.md",
-      "_origin": "ast",
-      "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": ".agent/skills/impeccable/reference/adapt.native.md",
-      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L1"
-    },
-    {
       "id": "d_bunno_agent_skills_impeccable_reference_adapt_assess_adaptation_challenge",
       "label": "Assess Adaptation Challenge",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "assess adaptation challenge",
@@ -39221,11 +39058,23 @@
       "source_location": "L9"
     },
     {
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_breakpoints_content_driven",
+      "label": "Breakpoints: Content-Driven",
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "breakpoints: content-driven",
+      "source_file": ".agent/skills/impeccable/reference/adapt.md",
+      "source_location": "L211"
+    },
+    {
       "id": "d_bunno_agent_skills_impeccable_reference_adapt_content_adaptation",
       "label": "Content Adaptation",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "content adaptation",
@@ -39237,7 +39086,7 @@
       "label": "Desktop Adaptation (Mobile \u2192 Desktop)",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "desktop adaptation (mobile \u2192 desktop)",
@@ -39245,11 +39094,23 @@
       "source_location": "L78"
     },
     {
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_detect_input_method_not_just_screen_size",
+      "label": "Detect Input Method, Not Just Screen Size",
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "detect input method, not just screen size",
+      "source_file": ".agent/skills/impeccable/reference/adapt.md",
+      "source_location": "L215"
+    },
+    {
       "id": "d_bunno_agent_skills_impeccable_reference_adapt_email_adaptation_web_email",
       "label": "Email Adaptation (Web \u2192 Email)",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "email adaptation (web \u2192 email)",
@@ -39261,7 +39122,7 @@
       "label": "Implement Adaptations",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "implement adaptations",
@@ -39269,11 +39130,23 @@
       "source_location": "L126"
     },
     {
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_layout_adaptation_patterns",
+      "label": "Layout Adaptation Patterns",
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "layout adaptation patterns",
+      "source_file": ".agent/skills/impeccable/reference/adapt.md",
+      "source_location": "L300"
+    },
+    {
       "id": "d_bunno_agent_skills_impeccable_reference_adapt_layout_adaptation_techniques",
       "label": "Layout Adaptation Techniques",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "layout adaptation techniques",
@@ -39285,7 +39158,7 @@
       "label": "Mobile Adaptation (Desktop \u2192 Mobile)",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "mobile adaptation (desktop \u2192 mobile)",
@@ -39293,95 +39166,23 @@
       "source_location": "L37"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_adaptation_strategies",
-      "label": "Adaptation Strategies",
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_mobile_first_write_it_right",
+      "label": "Mobile-First: Write It Right",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "adaptation strategies",
-      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L11"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_assess_adaptation_challenge",
-      "label": "Assess Adaptation Challenge",
-      "_origin": "ast",
-      "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "assess adaptation challenge",
-      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L5"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_implement_verify",
-      "label": "Implement & Verify",
-      "_origin": "ast",
-      "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "implement & verify",
-      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L45"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_orientation_foldables",
-      "label": "Orientation & foldables",
-      "_origin": "ast",
-      "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "orientation & foldables",
-      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L20"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_phone_tablet_ipad_large_screens",
-      "label": "Phone \u2192 Tablet (iPad / large screens)",
-      "_origin": "ast",
-      "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "phone \u2192 tablet (ipad / large screens)",
-      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L13"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_platform_platform_ios_android",
-      "label": "Platform \u2192 platform (iOS \u2194 Android)",
-      "_origin": "ast",
-      "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "platform \u2192 platform (ios \u2194 android)",
-      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L25"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_adapt_native_web_native_porting_a_website_or_web_app",
-      "label": "Web \u2192 native (porting a website or web app)",
-      "_origin": "ast",
-      "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "web \u2192 native (porting a website or web app)",
-      "source_file": ".agent/skills/impeccable/reference/adapt.native.md",
-      "source_location": "L41"
+      "norm_label": "mobile-first: write it right",
+      "source_file": ".agent/skills/impeccable/reference/adapt.md",
+      "source_location": "L207"
     },
     {
       "id": "d_bunno_agent_skills_impeccable_reference_adapt_navigation_adaptation",
       "label": "Navigation Adaptation",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "navigation adaptation",
@@ -39389,11 +39190,23 @@
       "source_location": "L161"
     },
     {
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_picture_element_for_art_direction",
+      "label": "Picture Element for Art Direction",
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "picture element for art direction",
+      "source_file": ".agent/skills/impeccable/reference/adapt.md",
+      "source_location": "L288"
+    },
+    {
       "id": "d_bunno_agent_skills_impeccable_reference_adapt_plan_adaptation_strategy",
       "label": "Plan Adaptation Strategy",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "plan adaptation strategy",
@@ -39405,7 +39218,7 @@
       "label": "Print Adaptation (Screen \u2192 Print)",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "print adaptation (screen \u2192 print)",
@@ -39417,7 +39230,7 @@
       "label": "Reference Material",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "reference material",
@@ -39429,7 +39242,7 @@
       "label": "Responsive Breakpoints",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "responsive breakpoints",
@@ -39437,11 +39250,59 @@
       "source_location": "L130"
     },
     {
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_responsive_design",
+      "label": "Responsive Design",
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "responsive design",
+      "source_file": ".agent/skills/impeccable/reference/adapt.md",
+      "source_location": "L205"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_responsive_images_get_it_right",
+      "label": "Responsive Images: Get It Right",
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "responsive images: get it right",
+      "source_file": ".agent/skills/impeccable/reference/adapt.md",
+      "source_location": "L266"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_safe_areas_handle_the_notch",
+      "label": "Safe Areas: Handle the Notch",
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "safe areas: handle the notch",
+      "source_file": ".agent/skills/impeccable/reference/adapt.md",
+      "source_location": "L243"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_srcset_with_width_descriptors",
+      "label": "srcset with Width Descriptors",
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "srcset with width descriptors",
+      "source_file": ".agent/skills/impeccable/reference/adapt.md",
+      "source_location": "L268"
+    },
+    {
       "id": "d_bunno_agent_skills_impeccable_reference_adapt_tablet_adaptation_hybrid_approach",
       "label": "Tablet Adaptation (Hybrid Approach)",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "tablet adaptation (hybrid approach)",
@@ -39449,11 +39310,23 @@
       "source_location": "L64"
     },
     {
+      "id": "d_bunno_agent_skills_impeccable_reference_adapt_testing_don_t_trust_devtools_alone",
+      "label": "Testing: Don't Trust DevTools Alone",
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "Responsive Design",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "testing: don't trust devtools alone",
+      "source_file": ".agent/skills/impeccable/reference/adapt.md",
+      "source_location": "L304"
+    },
+    {
       "id": "d_bunno_agent_skills_impeccable_reference_adapt_touch_adaptation",
       "label": "Touch Adaptation",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "touch adaptation",
@@ -39465,7 +39338,7 @@
       "label": "Verify Adaptations",
       "_origin": "ast",
       "community": 37,
-      "community_name": ".agent/skills/impeccable/reference/adapt.md",
+      "community_name": "Responsive Design",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "verify adaptations",
@@ -39473,15 +39346,15 @@
       "source_location": "L179"
     },
     {
-      "id": "agent_skills_impeccable_reference_generate",
-      "label": ".agent/skills/impeccable/reference/generate.md",
+      "id": "agent_skills_impeccable_reference_colorize",
+      "label": ".agent/skills/impeccable/reference/colorize.md",
       "_origin": "ast",
       "community": 38,
       "community_name": ".agent/skills/impeccable/reference/live.md",
       "file_type": "document",
       "node_kind": "page",
-      "norm_label": ".agent/skills/impeccable/reference/generate.md",
-      "source_file": ".agent/skills/impeccable/reference/generate.md",
+      "norm_label": ".agent/skills/impeccable/reference/colorize.md",
+      "source_file": ".agent/skills/impeccable/reference/colorize.md",
       "source_location": "L1"
     },
     {
@@ -39497,64 +39370,88 @@
       "source_location": "L1"
     },
     {
-      "id": "agent_skills_impeccable_reference_live_setup",
-      "label": ".agent/skills/impeccable/reference/live-setup.md",
-      "_origin": "ast",
-      "community": 38,
-      "community_name": ".agent/skills/impeccable/reference/live.md",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": ".agent/skills/impeccable/reference/live-setup.md",
-      "source_file": ".agent/skills/impeccable/reference/live-setup.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_generate_step_1_parse_the_request",
-      "label": "Step 1: Parse the request",
+      "id": "d_bunno_agent_skills_impeccable_reference_colorize_apply_at_system_scale",
+      "label": "Apply at system scale",
       "_origin": "ast",
       "community": 38,
       "community_name": ".agent/skills/impeccable/reference/live.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 1: parse the request",
-      "source_file": ".agent/skills/impeccable/reference/generate.md",
-      "source_location": "L15"
+      "norm_label": "apply at system scale",
+      "source_file": ".agent/skills/impeccable/reference/colorize.md",
+      "source_location": "L40"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_generate_step_2_reuse_the_page_then_start",
-      "label": "Step 2: Reuse the page, then start",
+      "id": "d_bunno_agent_skills_impeccable_reference_colorize_audit_before_choosing",
+      "label": "Audit before choosing",
       "_origin": "ast",
       "community": 38,
       "community_name": ".agent/skills/impeccable/reference/live.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 2: reuse the page, then start",
-      "source_file": ".agent/skills/impeccable/reference/generate.md",
-      "source_location": "L39"
+      "norm_label": "audit before choosing",
+      "source_file": ".agent/skills/impeccable/reference/colorize.md",
+      "source_location": "L12"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_generate_step_3_generate",
-      "label": "Step 3: Generate",
+      "id": "d_bunno_agent_skills_impeccable_reference_colorize_choose_a_strategy",
+      "label": "Choose a strategy",
       "_origin": "ast",
       "community": 38,
       "community_name": ".agent/skills/impeccable/reference/live.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 3: generate",
-      "source_file": ".agent/skills/impeccable/reference/generate.md",
-      "source_location": "L70"
+      "norm_label": "choose a strategy",
+      "source_file": ".agent/skills/impeccable/reference/colorize.md",
+      "source_location": "L25"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_generate_step_4_accept_and_close",
-      "label": "Step 4: Accept and close",
+      "id": "d_bunno_agent_skills_impeccable_reference_colorize_contrast_and_perception",
+      "label": "Contrast and perception",
       "_origin": "ast",
       "community": 38,
       "community_name": ".agent/skills/impeccable/reference/live.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 4: accept and close",
-      "source_file": ".agent/skills/impeccable/reference/generate.md",
-      "source_location": "L86"
+      "norm_label": "contrast and perception",
+      "source_file": ".agent/skills/impeccable/reference/colorize.md",
+      "source_location": "L53"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_colorize_live_mode_signature_params",
+      "label": "Live-mode signature params",
+      "_origin": "ast",
+      "community": 38,
+      "community_name": ".agent/skills/impeccable/reference/live.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "live-mode signature params",
+      "source_file": ".agent/skills/impeccable/reference/colorize.md",
+      "source_location": "L78"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_colorize_verify",
+      "label": "Verify",
+      "_origin": "ast",
+      "community": 38,
+      "community_name": ".agent/skills/impeccable/reference/live.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "verify",
+      "source_file": ".agent/skills/impeccable/reference/colorize.md",
+      "source_location": "L67"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_colorize_visitor_mode",
+      "label": "Visitor mode",
+      "_origin": "ast",
+      "community": 38,
+      "community_name": ".agent/skills/impeccable/reference/live.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "visitor mode",
+      "source_file": ".agent/skills/impeccable/reference/colorize.md",
+      "source_location": "L7"
     },
     {
       "id": "d_bunno_agent_skills_impeccable_reference_live_cleanup",
@@ -39713,42 +39610,6 @@
       "source_location": "L277"
     },
     {
-      "id": "d_bunno_agent_skills_impeccable_reference_live_setup_config_drift",
-      "label": "Config drift",
-      "_origin": "ast",
-      "community": 38,
-      "community_name": ".agent/skills/impeccable/reference/live.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "config drift",
-      "source_file": ".agent/skills/impeccable/reference/live-setup.md",
-      "source_location": "L39"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_live_setup_troubleshooting",
-      "label": "Troubleshooting",
-      "_origin": "ast",
-      "community": 38,
-      "community_name": ".agent/skills/impeccable/reference/live.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "troubleshooting",
-      "source_file": ".agent/skills/impeccable/reference/live-setup.md",
-      "source_location": "L100"
-    },
-    {
-      "id": "d_bunno_agent_skills_impeccable_reference_live_setup_write_the_config",
-      "label": "Write the config",
-      "_origin": "ast",
-      "community": 38,
-      "community_name": ".agent/skills/impeccable/reference/live.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "write the config",
-      "source_file": ".agent/skills/impeccable/reference/live-setup.md",
-      "source_location": "L3"
-    },
-    {
       "id": "d_bunno_agent_skills_impeccable_reference_live_start",
       "label": "Start",
       "_origin": "ast",
@@ -39773,64 +39634,100 @@
       "source_location": "L11"
     },
     {
-      "id": "agents_skills_impeccable_reference_generate",
-      "label": ".agents/skills/impeccable/reference/generate.md",
+      "id": "agents_skills_impeccable_reference_colorize",
+      "label": ".agents/skills/impeccable/reference/colorize.md",
       "_origin": "ast",
       "community": 39,
       "community_name": ".agents/skills/impeccable/reference/live.md",
       "file_type": "document",
       "node_kind": "page",
-      "norm_label": ".agents/skills/impeccable/reference/generate.md",
-      "source_file": ".agents/skills/impeccable/reference/generate.md",
+      "norm_label": ".agents/skills/impeccable/reference/colorize.md",
+      "source_file": ".agents/skills/impeccable/reference/colorize.md",
       "source_location": "L1"
     },
     {
-      "id": "agents_skills_impeccable_reference_generate_step_1_parse_the_request",
-      "label": "Step 1: Parse the request",
+      "id": "agents_skills_impeccable_reference_colorize_apply_at_system_scale",
+      "label": "Apply at system scale",
       "_origin": "ast",
       "community": 39,
       "community_name": ".agents/skills/impeccable/reference/live.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 1: parse the request",
-      "source_file": ".agents/skills/impeccable/reference/generate.md",
-      "source_location": "L15"
+      "norm_label": "apply at system scale",
+      "source_file": ".agents/skills/impeccable/reference/colorize.md",
+      "source_location": "L40"
     },
     {
-      "id": "agents_skills_impeccable_reference_generate_step_2_reuse_the_page_then_start",
-      "label": "Step 2: Reuse the page, then start",
+      "id": "agents_skills_impeccable_reference_colorize_audit_before_choosing",
+      "label": "Audit before choosing",
       "_origin": "ast",
       "community": 39,
       "community_name": ".agents/skills/impeccable/reference/live.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 2: reuse the page, then start",
-      "source_file": ".agents/skills/impeccable/reference/generate.md",
-      "source_location": "L39"
+      "norm_label": "audit before choosing",
+      "source_file": ".agents/skills/impeccable/reference/colorize.md",
+      "source_location": "L12"
     },
     {
-      "id": "agents_skills_impeccable_reference_generate_step_3_generate",
-      "label": "Step 3: Generate",
+      "id": "agents_skills_impeccable_reference_colorize_choose_a_strategy",
+      "label": "Choose a strategy",
       "_origin": "ast",
       "community": 39,
       "community_name": ".agents/skills/impeccable/reference/live.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 3: generate",
-      "source_file": ".agents/skills/impeccable/reference/generate.md",
-      "source_location": "L70"
+      "norm_label": "choose a strategy",
+      "source_file": ".agents/skills/impeccable/reference/colorize.md",
+      "source_location": "L25"
     },
     {
-      "id": "agents_skills_impeccable_reference_generate_step_4_accept_and_close",
-      "label": "Step 4: Accept and close",
+      "id": "agents_skills_impeccable_reference_colorize_contrast_and_perception",
+      "label": "Contrast and perception",
       "_origin": "ast",
       "community": 39,
       "community_name": ".agents/skills/impeccable/reference/live.md",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "step 4: accept and close",
-      "source_file": ".agents/skills/impeccable/reference/generate.md",
-      "source_location": "L86"
+      "norm_label": "contrast and perception",
+      "source_file": ".agents/skills/impeccable/reference/colorize.md",
+      "source_location": "L53"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_colorize_live_mode_signature_params",
+      "label": "Live-mode signature params",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": ".agents/skills/impeccable/reference/live.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "live-mode signature params",
+      "source_file": ".agents/skills/impeccable/reference/colorize.md",
+      "source_location": "L78"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_colorize_verify",
+      "label": "Verify",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": ".agents/skills/impeccable/reference/live.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "verify",
+      "source_file": ".agents/skills/impeccable/reference/colorize.md",
+      "source_location": "L67"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_colorize_visitor_mode",
+      "label": "Visitor mode",
+      "_origin": "ast",
+      "community": 39,
+      "community_name": ".agents/skills/impeccable/reference/live.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "visitor mode",
+      "source_file": ".agents/skills/impeccable/reference/colorize.md",
+      "source_location": "L7"
     },
     {
       "id": "agents_skills_impeccable_reference_live",
@@ -39999,54 +39896,6 @@
       "norm_label": "required after accept (carbonize)",
       "source_file": ".agents/skills/impeccable/reference/live.md",
       "source_location": "L277"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_live_setup",
-      "label": ".agents/skills/impeccable/reference/live-setup.md",
-      "_origin": "ast",
-      "community": 39,
-      "community_name": ".agents/skills/impeccable/reference/live.md",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": ".agents/skills/impeccable/reference/live-setup.md",
-      "source_file": ".agents/skills/impeccable/reference/live-setup.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_live_setup_config_drift",
-      "label": "Config drift",
-      "_origin": "ast",
-      "community": 39,
-      "community_name": ".agents/skills/impeccable/reference/live.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "config drift",
-      "source_file": ".agents/skills/impeccable/reference/live-setup.md",
-      "source_location": "L39"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_live_setup_troubleshooting",
-      "label": "Troubleshooting",
-      "_origin": "ast",
-      "community": 39,
-      "community_name": ".agents/skills/impeccable/reference/live.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "troubleshooting",
-      "source_file": ".agents/skills/impeccable/reference/live-setup.md",
-      "source_location": "L100"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_live_setup_write_the_config",
-      "label": "Write the config",
-      "_origin": "ast",
-      "community": 39,
-      "community_name": ".agents/skills/impeccable/reference/live.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "write the config",
-      "source_file": ".agents/skills/impeccable/reference/live-setup.md",
-      "source_location": "L3"
     },
     {
       "id": "agents_skills_impeccable_reference_live_start",
@@ -42754,6 +42603,102 @@
       "source_location": "L5"
     },
     {
+      "id": "agents_skills_impeccable_reference_extract",
+      "label": ".agents/skills/impeccable/reference/extract.md",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": ".agents/skills/impeccable/SKILL.md",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": ".agents/skills/impeccable/reference/extract.md",
+      "source_file": ".agents/skills/impeccable/reference/extract.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_extract_extract_flow",
+      "label": "Extract Flow",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": ".agents/skills/impeccable/SKILL.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "extract flow",
+      "source_file": ".agents/skills/impeccable/reference/extract.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_extract_step_1_discover_the_design_system",
+      "label": "Step 1: Discover the Design System",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": ".agents/skills/impeccable/SKILL.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 1: discover the design system",
+      "source_file": ".agents/skills/impeccable/reference/extract.md",
+      "source_location": "L5"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_extract_step_2_identify_patterns",
+      "label": "Step 2: Identify Patterns",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": ".agents/skills/impeccable/SKILL.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 2: identify patterns",
+      "source_file": ".agents/skills/impeccable/reference/extract.md",
+      "source_location": "L11"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_extract_step_3_plan_extraction",
+      "label": "Step 3: Plan Extraction",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": ".agents/skills/impeccable/SKILL.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 3: plan extraction",
+      "source_file": ".agents/skills/impeccable/reference/extract.md",
+      "source_location": "L24"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_extract_step_4_extract_enrich",
+      "label": "Step 4: Extract & Enrich",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": ".agents/skills/impeccable/SKILL.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 4: extract & enrich",
+      "source_file": ".agents/skills/impeccable/reference/extract.md",
+      "source_location": "L36"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_extract_step_5_migrate",
+      "label": "Step 5: Migrate",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": ".agents/skills/impeccable/SKILL.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 5: migrate",
+      "source_file": ".agents/skills/impeccable/reference/extract.md",
+      "source_location": "L44"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_extract_step_6_document",
+      "label": "Step 6: Document",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": ".agents/skills/impeccable/SKILL.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 6: document",
+      "source_file": ".agents/skills/impeccable/reference/extract.md",
+      "source_location": "L53"
+    },
+    {
       "id": "agents_skills_impeccable_reference_hooks",
       "label": ".agents/skills/impeccable/reference/hooks.md",
       "_origin": "ast",
@@ -42764,78 +42709,6 @@
       "norm_label": ".agents/skills/impeccable/reference/hooks.md",
       "source_file": ".agents/skills/impeccable/reference/hooks.md",
       "source_location": "L1"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_hooks_constraints",
-      "label": "Constraints",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": ".agents/skills/impeccable/SKILL.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "constraints",
-      "source_file": ".agents/skills/impeccable/reference/hooks.md",
-      "source_location": "L103"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_hooks_failure_modes",
-      "label": "Failure modes",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": ".agents/skills/impeccable/SKILL.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "failure modes",
-      "source_file": ".agents/skills/impeccable/reference/hooks.md",
-      "source_location": "L110"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_hooks_flow",
-      "label": "Flow",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": ".agents/skills/impeccable/SKILL.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "flow",
-      "source_file": ".agents/skills/impeccable/reference/hooks.md",
-      "source_location": "L39"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_hooks_impeccable_hooks",
-      "label": "$impeccable hooks",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": ".agents/skills/impeccable/SKILL.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "$impeccable hooks",
-      "source_file": ".agents/skills/impeccable/reference/hooks.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_hooks_routing",
-      "label": "Routing",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": ".agents/skills/impeccable/SKILL.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "routing",
-      "source_file": ".agents/skills/impeccable/reference/hooks.md",
-      "source_location": "L23"
-    },
-    {
-      "id": "agents_skills_impeccable_reference_hooks_triage_findings",
-      "label": "Triage findings",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": ".agents/skills/impeccable/SKILL.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "triage findings",
-      "source_file": ".agents/skills/impeccable/reference/hooks.md",
-      "source_location": "L53"
     },
     {
       "id": "agents_skills_impeccable_reference_operate",
@@ -46404,6 +46277,17 @@
       "source_location": "L27"
     },
     {
+      "id": "ref_cors",
+      "label": "cors",
+      "_origin": "ast",
+      "community": 75,
+      "community_name": "api/package.json",
+      "file_type": "concept",
+      "norm_label": "cors",
+      "source_file": "apps/api/package.json",
+      "source_location": "L18"
+    },
+    {
       "id": "ref_dotenv",
       "label": "dotenv",
       "_origin": "ast",
@@ -47832,11 +47716,83 @@
       "source_location": "L6"
     },
     {
+      "id": "agent_skills_impeccable_reference_generate",
+      "label": ".agent/skills/impeccable/reference/generate.md",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": ".agent/skills/impeccable/reference/generate.md",
+      "source_file": ".agent/skills/impeccable/reference/generate.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "agent_skills_impeccable_reference_live_setup",
+      "label": ".agent/skills/impeccable/reference/live-setup.md",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": ".agent/skills/impeccable/reference/live-setup.md",
+      "source_file": ".agent/skills/impeccable/reference/live-setup.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_generate_step_1_parse_the_request",
+      "label": "Step 1: Parse the request",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 1: parse the request",
+      "source_file": ".agent/skills/impeccable/reference/generate.md",
+      "source_location": "L15"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_generate_step_2_reuse_the_page_then_start",
+      "label": "Step 2: Reuse the page, then start",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 2: reuse the page, then start",
+      "source_file": ".agent/skills/impeccable/reference/generate.md",
+      "source_location": "L39"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_generate_step_3_generate",
+      "label": "Step 3: Generate",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 3: generate",
+      "source_file": ".agent/skills/impeccable/reference/generate.md",
+      "source_location": "L70"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_generate_step_4_accept_and_close",
+      "label": "Step 4: Accept and close",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 4: accept and close",
+      "source_file": ".agent/skills/impeccable/reference/generate.md",
+      "source_location": "L86"
+    },
+    {
       "id": "d_bunno_agent_skills_impeccable_reference_live_setup_append_arrays",
       "label": "append-arrays",
       "_origin": "ast",
       "community": 85,
-      "community_name": "CSP detection (first-time only)",
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "append-arrays",
@@ -47848,7 +47804,7 @@
       "label": "append-string",
       "_origin": "ast",
       "community": 85,
-      "community_name": "CSP detection (first-time only)",
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "append-string",
@@ -47856,11 +47812,23 @@
       "source_location": "L85"
     },
     {
+      "id": "d_bunno_agent_skills_impeccable_reference_live_setup_config_drift",
+      "label": "Config drift",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "config drift",
+      "source_file": ".agent/skills/impeccable/reference/live-setup.md",
+      "source_location": "L39"
+    },
+    {
       "id": "d_bunno_agent_skills_impeccable_reference_live_setup_consent_prompt_use_this_phrasing",
       "label": "Consent prompt (use this phrasing)",
       "_origin": "ast",
       "community": 85,
-      "community_name": "CSP detection (first-time only)",
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "consent prompt (use this phrasing)",
@@ -47872,12 +47840,36 @@
       "label": "CSP detection (first-time only)",
       "_origin": "ast",
       "community": 85,
-      "community_name": "CSP detection (first-time only)",
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "csp detection (first-time only)",
       "source_file": ".agent/skills/impeccable/reference/live-setup.md",
       "source_location": "L43"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_live_setup_troubleshooting",
+      "label": "Troubleshooting",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "troubleshooting",
+      "source_file": ".agent/skills/impeccable/reference/live-setup.md",
+      "source_location": "L100"
+    },
+    {
+      "id": "d_bunno_agent_skills_impeccable_reference_live_setup_write_the_config",
+      "label": "Write the config",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": ".agent/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "write the config",
+      "source_file": ".agent/skills/impeccable/reference/live-setup.md",
+      "source_location": "L3"
     },
     {
       "id": "agents_skills_impeccable_reference_document_component_translation_rules",
@@ -48036,11 +48028,83 @@
       "source_location": "L316"
     },
     {
+      "id": "agents_skills_impeccable_reference_generate",
+      "label": ".agents/skills/impeccable/reference/generate.md",
+      "_origin": "ast",
+      "community": 87,
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": ".agents/skills/impeccable/reference/generate.md",
+      "source_file": ".agents/skills/impeccable/reference/generate.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_generate_step_1_parse_the_request",
+      "label": "Step 1: Parse the request",
+      "_origin": "ast",
+      "community": 87,
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 1: parse the request",
+      "source_file": ".agents/skills/impeccable/reference/generate.md",
+      "source_location": "L15"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_generate_step_2_reuse_the_page_then_start",
+      "label": "Step 2: Reuse the page, then start",
+      "_origin": "ast",
+      "community": 87,
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 2: reuse the page, then start",
+      "source_file": ".agents/skills/impeccable/reference/generate.md",
+      "source_location": "L39"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_generate_step_3_generate",
+      "label": "Step 3: Generate",
+      "_origin": "ast",
+      "community": 87,
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 3: generate",
+      "source_file": ".agents/skills/impeccable/reference/generate.md",
+      "source_location": "L70"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_generate_step_4_accept_and_close",
+      "label": "Step 4: Accept and close",
+      "_origin": "ast",
+      "community": 87,
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "step 4: accept and close",
+      "source_file": ".agents/skills/impeccable/reference/generate.md",
+      "source_location": "L86"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_live_setup",
+      "label": ".agents/skills/impeccable/reference/live-setup.md",
+      "_origin": "ast",
+      "community": 87,
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": ".agents/skills/impeccable/reference/live-setup.md",
+      "source_file": ".agents/skills/impeccable/reference/live-setup.md",
+      "source_location": "L1"
+    },
+    {
       "id": "agents_skills_impeccable_reference_live_setup_append_arrays",
       "label": "append-arrays",
       "_origin": "ast",
       "community": 87,
-      "community_name": "CSP detection (first-time only)",
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "append-arrays",
@@ -48052,7 +48116,7 @@
       "label": "append-string",
       "_origin": "ast",
       "community": 87,
-      "community_name": "CSP detection (first-time only)",
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "append-string",
@@ -48060,11 +48124,23 @@
       "source_location": "L85"
     },
     {
+      "id": "agents_skills_impeccable_reference_live_setup_config_drift",
+      "label": "Config drift",
+      "_origin": "ast",
+      "community": 87,
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "config drift",
+      "source_file": ".agents/skills/impeccable/reference/live-setup.md",
+      "source_location": "L39"
+    },
+    {
       "id": "agents_skills_impeccable_reference_live_setup_consent_prompt_use_this_phrasing",
       "label": "Consent prompt (use this phrasing)",
       "_origin": "ast",
       "community": 87,
-      "community_name": "CSP detection (first-time only)",
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "consent prompt (use this phrasing)",
@@ -48076,12 +48152,36 @@
       "label": "CSP detection (first-time only)",
       "_origin": "ast",
       "community": 87,
-      "community_name": "CSP detection (first-time only)",
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "csp detection (first-time only)",
       "source_file": ".agents/skills/impeccable/reference/live-setup.md",
       "source_location": "L43"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_live_setup_troubleshooting",
+      "label": "Troubleshooting",
+      "_origin": "ast",
+      "community": 87,
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "troubleshooting",
+      "source_file": ".agents/skills/impeccable/reference/live-setup.md",
+      "source_location": "L100"
+    },
+    {
+      "id": "agents_skills_impeccable_reference_live_setup_write_the_config",
+      "label": "Write the config",
+      "_origin": "ast",
+      "community": 87,
+      "community_name": ".agents/skills/impeccable/reference/generate.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "write the config",
+      "source_file": ".agents/skills/impeccable/reference/live-setup.md",
+      "source_location": "L3"
     },
     {
       "id": "agents_skills_taste_skill_references_layout",
@@ -49979,6 +50079,18 @@
       "type": "external"
     },
     {
+      "id": "packages_shared_dist_index_hero_perimeter_photos",
+      "label": "packages_shared_dist_index_hero_perimeter_photos",
+      "_origin": "semantic",
+      "community": 231,
+      "community_name": "page.tsx",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "packages_shared_dist_index_hero_perimeter_photos",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "packages_shared_dist_index_product",
       "label": "packages_shared_dist_index_product",
       "_origin": "semantic",
@@ -50059,18 +50171,6 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "ref_zod",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "packages_shared_dist_index_hero_perimeter_photos",
-      "label": "packages_shared_dist_index_hero_perimeter_photos",
-      "_origin": "semantic",
-      "community": 249,
-      "community_name": "HeroRadialDispersion.tsx",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "packages_shared_dist_index_hero_perimeter_photos",
       "source_file": "",
       "type": "external"
     },
@@ -133253,6 +133353,17 @@
     },
     {
       "source": "explanation_1_documentation_architecture_manifests",
+      "target": "explanation_1_7_vercel_json",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Explanation.md",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "explanation_1_documentation_architecture_manifests",
       "target": "explanation_1_2_prd_md_product_requirements_document",
       "relation": "contains",
       "_origin": "ast",
@@ -133314,7 +133425,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L117",
+      "source_location": "L124",
       "weight": 1.0
     },
     {
@@ -133325,7 +133436,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L125",
+      "source_location": "L132",
       "weight": 1.0
     },
     {
@@ -133336,7 +133447,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L132",
+      "source_location": "L139",
       "weight": 1.0
     },
     {
@@ -133347,7 +133458,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L142",
+      "source_location": "L149",
       "weight": 1.0
     },
     {
@@ -133358,7 +133469,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L155",
+      "source_location": "L162",
       "weight": 1.0
     },
     {
@@ -133369,7 +133480,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L165",
+      "source_location": "L172",
       "weight": 1.0
     },
     {
@@ -133380,7 +133491,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L179",
+      "source_location": "L186",
       "weight": 1.0
     },
     {
@@ -133391,7 +133502,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L191",
+      "source_location": "L198",
       "weight": 1.0
     },
     {
@@ -133402,7 +133513,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L202",
+      "source_location": "L209",
       "weight": 1.0
     },
     {
@@ -133413,7 +133524,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L209",
+      "source_location": "L216",
       "weight": 1.0
     },
     {
@@ -133424,7 +133535,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L215",
+      "source_location": "L222",
       "weight": 1.0
     },
     {
@@ -133435,7 +133546,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L223",
+      "source_location": "L230",
       "weight": 1.0
     },
     {
@@ -133446,7 +133557,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L231",
+      "source_location": "L238",
       "weight": 1.0
     },
     {
@@ -133457,7 +133568,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L237",
+      "source_location": "L244",
       "weight": 1.0
     },
     {
@@ -133468,7 +133579,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L246",
+      "source_location": "L253",
       "weight": 1.0
     },
     {
@@ -133479,7 +133590,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L254",
+      "source_location": "L261",
       "weight": 1.0
     },
     {
@@ -133490,7 +133601,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L262",
+      "source_location": "L269",
       "weight": 1.0
     },
     {
@@ -133501,7 +133612,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L269",
+      "source_location": "L276",
       "weight": 1.0
     },
     {
@@ -133512,7 +133623,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L279",
+      "source_location": "L286",
       "weight": 1.0
     },
     {
@@ -133523,7 +133634,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L286",
+      "source_location": "L294",
       "weight": 1.0
     },
     {
@@ -133534,7 +133645,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L294",
+      "source_location": "L302",
       "weight": 1.0
     },
     {
@@ -133545,7 +133656,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L301",
+      "source_location": "L309",
       "weight": 1.0
     },
     {
@@ -133556,7 +133667,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L307",
+      "source_location": "L315",
       "weight": 1.0
     },
     {
@@ -133567,7 +133678,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L313",
+      "source_location": "L321",
       "weight": 1.0
     },
     {
@@ -133578,7 +133689,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L319",
+      "source_location": "L327",
       "weight": 1.0
     },
     {
@@ -133589,7 +133700,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L327",
+      "source_location": "L335",
       "weight": 1.0
     },
     {
@@ -133600,7 +133711,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L335",
+      "source_location": "L343",
       "weight": 1.0
     },
     {
@@ -133611,7 +133722,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L343",
+      "source_location": "L351",
       "weight": 1.0
     },
     {
@@ -133622,7 +133733,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L351",
+      "source_location": "L359",
       "weight": 1.0
     },
     {
@@ -133633,7 +133744,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L358",
+      "source_location": "L366",
       "weight": 1.0
     },
     {
@@ -133644,7 +133755,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L367",
+      "source_location": "L375",
       "weight": 1.0
     },
     {
@@ -133655,7 +133766,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L373",
+      "source_location": "L381",
       "weight": 1.0
     },
     {
@@ -133666,7 +133777,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L379",
+      "source_location": "L387",
       "weight": 1.0
     },
     {
@@ -133677,7 +133788,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L387",
+      "source_location": "L395",
       "weight": 1.0
     },
     {
@@ -133688,7 +133799,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L397",
+      "source_location": "L405",
       "weight": 1.0
     },
     {
@@ -133699,7 +133810,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L405",
+      "source_location": "L413",
       "weight": 1.0
     },
     {
@@ -133710,7 +133821,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L417",
+      "source_location": "L425",
       "weight": 1.0
     },
     {
@@ -133721,7 +133832,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L427",
+      "source_location": "L435",
       "weight": 1.0
     },
     {
@@ -133732,7 +133843,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L436",
+      "source_location": "L444",
       "weight": 1.0
     },
     {
@@ -133743,7 +133854,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L445",
+      "source_location": "L453",
       "weight": 1.0
     },
     {
@@ -133754,7 +133865,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L457",
+      "source_location": "L465",
       "weight": 1.0
     },
     {
@@ -133765,7 +133876,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L463",
+      "source_location": "L471",
       "weight": 1.0
     },
     {
@@ -133776,7 +133887,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L471",
+      "source_location": "L479",
       "weight": 1.0
     },
     {
@@ -133787,7 +133898,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L479",
+      "source_location": "L487",
       "weight": 1.0
     },
     {
@@ -133798,7 +133909,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L491",
+      "source_location": "L499",
       "weight": 1.0
     },
     {
@@ -133809,7 +133920,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L501",
+      "source_location": "L509",
       "weight": 1.0
     },
     {
@@ -133820,7 +133931,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L510",
+      "source_location": "L518",
       "weight": 1.0
     },
     {
@@ -133831,7 +133942,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L115",
+      "source_location": "L122",
       "weight": 1.0
     },
     {
@@ -133842,7 +133953,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L140",
+      "source_location": "L147",
       "weight": 1.0
     },
     {
@@ -133853,7 +133964,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L177",
+      "source_location": "L184",
       "weight": 1.0
     },
     {
@@ -133864,7 +133975,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L200",
+      "source_location": "L207",
       "weight": 1.0
     },
     {
@@ -133875,7 +133986,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L277",
+      "source_location": "L284",
       "weight": 1.0
     },
     {
@@ -133886,7 +133997,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "Explanation.md",
-      "source_location": "L395",
+      "source_location": "L403",
       "weight": 1.0
     },
     {
@@ -136153,6 +136264,83 @@
       "confidence_score": 1.0,
       "source_file": "tsconfig.json",
       "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "vercel",
+      "target": "vercel_rewrites",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "vercel.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "vercel",
+      "target": "vercel_schema",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "vercel.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "vercel",
+      "target": "vercel_services",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "vercel.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "vercel_services",
+      "target": "vercel_services_web",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "vercel.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "vercel_services_web",
+      "target": "vercel_web_root",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "vercel.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "vercel_services_web",
+      "target": "vercel_web_framework",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "vercel.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "vercel_services_web",
+      "target": "vercel_web_buildcommand",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "vercel.json",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -140932,7 +141120,7 @@
       "confidence_score": 0.95,
       "context": "CartLineItem",
       "source_file": "Explanation.md",
-      "source_location": "L148",
+      "source_location": "L155",
       "weight": 1.0
     },
     {
@@ -140944,7 +141132,7 @@
       "confidence_score": 0.95,
       "context": "CartProvider",
       "source_file": "Explanation.md",
-      "source_location": "L384",
+      "source_location": "L392",
       "weight": 1.0
     },
     {
@@ -140956,7 +141144,7 @@
       "confidence_score": 0.95,
       "context": "CartState",
       "source_file": "Explanation.md",
-      "source_location": "L148",
+      "source_location": "L155",
       "weight": 1.0
     },
     {
@@ -140968,7 +141156,7 @@
       "confidence_score": 0.95,
       "context": "Order",
       "source_file": "Explanation.md",
-      "source_location": "L148",
+      "source_location": "L155",
       "weight": 1.0
     },
     {
@@ -140980,7 +141168,7 @@
       "confidence_score": 0.95,
       "context": "OrderItem",
       "source_file": "Explanation.md",
-      "source_location": "L148",
+      "source_location": "L155",
       "weight": 1.0
     },
     {
@@ -140992,7 +141180,7 @@
       "confidence_score": 0.95,
       "context": "OrderStatus",
       "source_file": "Explanation.md",
-      "source_location": "L148",
+      "source_location": "L155",
       "weight": 1.0
     },
     {
@@ -141004,7 +141192,7 @@
       "confidence_score": 0.95,
       "context": "Product",
       "source_file": "Explanation.md",
-      "source_location": "L147",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -141016,7 +141204,7 @@
       "confidence_score": 0.95,
       "context": "ProductCategory",
       "source_file": "Explanation.md",
-      "source_location": "L147",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -141028,7 +141216,7 @@
       "confidence_score": 0.95,
       "context": "ProductImage",
       "source_file": "Explanation.md",
-      "source_location": "L147",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -141040,7 +141228,7 @@
       "confidence_score": 0.95,
       "context": "ProductSize",
       "source_file": "Explanation.md",
-      "source_location": "L147",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -141052,7 +141240,7 @@
       "confidence_score": 0.95,
       "context": "ProductVariant",
       "source_file": "Explanation.md",
-      "source_location": "L147",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -141064,7 +141252,7 @@
       "confidence_score": 0.95,
       "context": "RateLimitResult",
       "source_file": "Explanation.md",
-      "source_location": "L443",
+      "source_location": "L451",
       "weight": 1.0
     },
     {
@@ -141076,7 +141264,7 @@
       "confidence_score": 0.95,
       "context": "ToastProvider",
       "source_file": "Explanation.md",
-      "source_location": "L384",
+      "source_location": "L392",
       "weight": 1.0
     },
     {
@@ -141088,7 +141276,7 @@
       "confidence_score": 0.95,
       "context": "checkRateLimit",
       "source_file": "Explanation.md",
-      "source_location": "L483",
+      "source_location": "L491",
       "weight": 1.0
     },
     {
@@ -141124,7 +141312,7 @@
       "confidence_score": 0.95,
       "context": "updateOrderPayment",
       "source_file": "Explanation.md",
-      "source_location": "L413",
+      "source_location": "L421",
       "weight": 1.0
     },
     {
@@ -141136,7 +141324,7 @@
       "confidence_score": 0.95,
       "context": "verifyPaymentSignature",
       "source_file": "Explanation.md",
-      "source_location": "L424",
+      "source_location": "L432",
       "weight": 1.0
     },
     {
@@ -141148,10 +141336,10 @@
       "confidence_score": 0.95,
       "context": "verifyWebhookSignature",
       "source_file": "Explanation.md",
-      "source_location": "L425",
+      "source_location": "L433",
       "weight": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "73a80e5f736a7ee75e4d5b6ac85d8f32064a7611"
+  "built_at_commit": "59dd004c3565ca3234146c2bd90cc8fab8e11d3b"
 }

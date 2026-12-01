@@ -1446,9 +1446,9 @@
     "semantic_hash": ""
   },
   "Explanation.md": {
-    "mtime": 1793457728.567212,
-    "seen": 1793457760.800638,
-    "ast_hash": "95d957312a201c876e23b80afc7c8063",
+    "mtime": 1796141599.200988,
+    "seen": 1796141635.042927,
+    "ast_hash": "23f3269d2f92a6f992ed96bb0bbbb0d1",
     "semantic_hash": ""
   },
   "PRD.md": {
@@ -1614,9 +1614,9 @@
     "semantic_hash": ""
   },
   "apps/web/components/HeroRadialDispersion.tsx": {
-    "mtime": 1793007092.5856726,
-    "seen": 1793009592.7446263,
-    "ast_hash": "144166536cb2fc2bc1c550861fb2ccea",
+    "mtime": 1796140385.8263643,
+    "seen": 1796141634.9171133,
+    "ast_hash": "55d4a75f7c1d515e87afd8c65c24e239",
     "semantic_hash": ""
   },
   "apps/web/components/NavigationOverlay.tsx": {
@@ -1704,9 +1704,9 @@
     "semantic_hash": ""
   },
   "packages/shared/src/constants/products.ts": {
-    "mtime": 1793028644.0522172,
-    "seen": 1793029207.6897051,
-    "ast_hash": "bd14b99981fa3895b72d6b8a9936aba9",
+    "mtime": 1796141516.3441396,
+    "seen": 1796141634.9271333,
+    "ast_hash": "65dac8fe16dadd25e56adcfc0a01b53a",
     "semantic_hash": ""
   },
   "packages/shared/src/index.ts": {
@@ -1821,6 +1821,12 @@
     "mtime": 1793456534.8410573,
     "seen": 1793457760.7517018,
     "ast_hash": "95c276916e1f51f19fdcde631b55a2aa",
+    "semantic_hash": ""
+  },
+  "apps/web/public/images/tuto.jpeg": {
+    "mtime": 1796140082.9957829,
+    "seen": 1796141635.04523,
+    "ast_hash": "8845e8479ec7c14e976172ee0400f0c0",
     "semantic_hash": ""
   }
 }
